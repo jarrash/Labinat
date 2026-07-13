@@ -11,59 +11,72 @@
 @source inline("{,sm:}max-w-{xs,sm,md,lg,xl,2xl,3xl,4xl,5xl,6xl,7xl,full}");
 
 @theme {
-  /* Brand */
-  --color-brand: #00e6ca;
-  --color-brand-light: #00e6ca;
-  --color-brand-dark: #00c4b8;
+  /* Brand — Labinat */
+  --color-brand: #5b4be1;
+  --color-brand-light: #8b7df5;
+  --color-brand-dark: #4a3bd0;
 
-  --color-focus: var(--formbricks-focus, #1982fc);
-  --color-brandnew: var(--formbricks-brand, #038178);
+  --color-focus: var(--formbricks-focus, #5b4be1);
+  --color-brandnew: var(--formbricks-brand, #5b4be1);
 
-  --color-primary: #0f172a;
-  --color-primary-foreground: #fefefe;
+  --color-primary: #5b4be1;
+  --color-primary-foreground: #ffffff;
 
   --color-destructive: #ff6b6b;
   --color-destructive-foreground: #fff5f5;
 
-  --color-secondary: #f1f5f9;
-  --color-secondary-foreground: #0f172a;
+  --color-secondary: #f1eee7;
+  --color-secondary-foreground: #171425;
 
-  --color-accent: #f4f6f8;
-  --color-accent-foreground: #0f172a;
+  --color-accent: #f3f1fb;
+  --color-accent-foreground: #4a3bd0;
 
-  /* info — Tailwind v3 blue palette */
+  /* ink — dark surfaces (sidebar, hero panels, footer) */
+  --color-ink: #171425;
+  --color-ink-foreground: #ffffff;
+  --color-ink-muted: #8b85a8;
+
+  /* lime — high-contrast accent for callouts on dark surfaces */
+  --color-lime: #d6ff6b;
+  --color-lime-foreground: #171425;
+
+  /* info — blue palette */
   --color-info: #2563eb;
   --color-info-foreground: #1e3a8a;
   --color-info-muted: #1d4ed8;
   --color-info-background: #eff6ff;
   --color-info-background-muted: #dbeafe;
 
-  /* warning — Tailwind v3 amber palette */
-  --color-warning: #f59e0b;
+  /* warning — amber palette */
+  --color-warning: #b7791f;
   --color-warning-foreground: #78350f;
   --color-warning-muted: #b45309;
-  --color-warning-background: #fffbeb;
+  --color-warning-background: #fef6e7;
   --color-warning-background-muted: #fef3c7;
 
-  /* success — Tailwind v3 green palette */
-  --color-success: #16a34a;
+  /* success — green palette */
+  --color-success: #0f9d58;
   --color-success-foreground: #14532d;
   --color-success-muted: #15803d;
-  --color-success-background: #f0fdf4;
+  --color-success-background: #eefbf3;
   --color-success-background-muted: #dcfce7;
 
-  /* error — Tailwind v3 red palette */
+  /* error — red palette */
   --color-error: #dc2626;
   --color-error-foreground: #7f1d1d;
   --color-error-muted: #b91c1c;
   --color-error-background: #fef2f2;
   --color-error-background-muted: #fee2e2;
 
+  /* Fonts — Labinat */
+  --font-sans: var(--font-ibm-plex-sans-arabic), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-camel), var(--font-ibm-plex-sans-arabic), ui-sans-serif, sans-serif;
+
   /* Box shadows */
-  --shadow-card-sm: 0px 0.5px 12px -5px rgba(30, 41, 59, 0.2);
-  --shadow-card-md: 0px 1px 25px -10px rgba(30, 41, 59, 0.3);
-  --shadow-card-lg: 0px 2px 51px -19px rgba(30, 41, 59, 0.4);
-  --shadow-card-xl: 0px 20px 25px -5px rgba(0, 0, 0, 0.1), 0px 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-card-sm: 0px 0.5px 12px -5px rgba(35, 25, 70, 0.2);
+  --shadow-card-md: 0px 1px 25px -10px rgba(35, 25, 70, 0.3);
+  --shadow-card-lg: 0px 2px 51px -19px rgba(35, 25, 70, 0.4);
+  --shadow-card-xl: 0px 20px 25px -5px rgba(35, 25, 70, 0.1), 0px 10px 10px -5px rgba(35, 25, 70, 0.04);
 
   /* Breakpoints */
   --breakpoint-xs: 430px;
@@ -237,49 +250,49 @@
 @layer utilities {
   :root {
     /* Brand Colors */
-    --formbricks-brand: #038178;
+    --formbricks-brand: #5b4be1;
 
     /* Fill Colors */
     --formbricks-fill-primary: #fefefe;
-    --formbricks-fill-secondary: #0f172a;
-    --formbricks-fill-disabled: #e0e0e0;
+    --formbricks-fill-secondary: #171425;
+    --formbricks-fill-disabled: #e4dfd4;
 
     /* Label Colors */
-    --formbricks-label-primary: #0f172a;
-    --formbricks-label-secondary: #384258;
+    --formbricks-label-primary: #171425;
+    --formbricks-label-secondary: #5a5468;
     --formbricks-label-disabled: #bdbdbd;
 
     /* Border Colors */
-    --formbricks-border-primary: #e0e0e0;
-    --formbricks-border-secondary: #0f172a;
+    --formbricks-border-primary: #e4dfd4;
+    --formbricks-border-secondary: #171425;
     --formbricks-border-disabled: #ececec;
 
     /* Functional Colors */
-    --formbricks-focus: #1982fc;
+    --formbricks-focus: #5b4be1;
     --formbricks-error: #d13a3a;
   }
 
   .dark {
     /* Brand Colors */
-    --formbricks-brand: #038178;
+    --formbricks-brand: #5b4be1;
 
     /* Fill Colors */
-    --formbricks-fill-primary: #0f172a;
-    --formbricks-fill-secondary: #e0e0e0;
+    --formbricks-fill-primary: #171425;
+    --formbricks-fill-secondary: #e4dfd4;
     --formbricks-fill-disabled: #394258;
 
     /* Label Colors */
     --formbricks-label-primary: #fefefe;
-    --formbricks-label-secondary: #f2f2f2;
+    --formbricks-label-secondary: #b0aac8;
     --formbricks-label-disabled: #bdbdbd;
 
     /* Border Colors */
     --formbricks-border-primary: #394258;
-    --formbricks-border-secondary: #e0e0e0;
+    --formbricks-border-secondary: #e4dfd4;
     --formbricks-border-disabled: #394258;
 
     /* Functional Colors */
-    --formbricks-focus: #1982fc;
+    --formbricks-focus: #5b4be1;
     --formbricks-error: #d13a3a;
   }
 }
@@ -287,6 +300,17 @@
 @layer base {
   [data-nextjs-scroll-focus-boundary] {
     display: contents;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
   }
 }
 
@@ -342,11 +366,11 @@ input[type="search"]::-ms-reveal {
 }
 
 .surveyFilterDropdown[data-state="open"] {
-  background-color: #0f172a;
+  background-color: #171425;
   color: white;
 }
 .surveyFilterDropdown:hover * {
-  background-color: #0f172a;
+  background-color: #171425;
   color: white;
 }
 
@@ -355,7 +379,7 @@ input[type="range"]::-webkit-slider-thumb {
   width: 20px;
   border-radius: 50%;
   -webkit-appearance: none;
-  background: #0f172a;
+  background: #5b4be1;
 }
 
 /* Respect prefers-reduced-motion for all CSS animations and transitions (tailwindcss-animate

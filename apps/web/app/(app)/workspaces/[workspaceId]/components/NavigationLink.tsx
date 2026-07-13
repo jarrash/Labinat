@@ -26,25 +26,24 @@ export const NavigationLink = ({
   disabledMessage,
 }: NavigationLinkProps) => {
   const tooltipText = disabled ? disabledMessage || linkText : linkText;
-  const activeClass = "bg-slate-50 border-r-4 border-brand-dark font-semibold text-slate-900";
+  const activeClass = "bg-primary text-primary-foreground font-semibold";
   const inactiveClass =
-    "hover:bg-slate-50 border-r-4 border-transparent hover:border-slate-300 transition-all duration-150 ease-in-out";
-  const disabledClass = "cursor-not-allowed border-r-4 border-transparent text-slate-400";
-  const getColorClass = (baseClass: string) => {
+    "text-ink-muted transition-colors duration-150 ease-in-out hover:bg-white/5 hover:text-white";
+  const disabledClass = "text-ink-muted/50 cursor-not-allowed";
+  const getColorClass = () => {
     if (disabled) {
       return disabledClass;
     }
 
-    return cn(baseClass, isActive ? activeClass : inactiveClass);
+    return isActive ? activeClass : inactiveClass;
   };
 
-  const collapsedColorClass = getColorClass("text-slate-700 hover:text-slate-900");
-  const expandedColorClass = getColorClass("text-slate-600 hover:text-slate-900");
+  const colorClass = getColorClass();
 
   const label = (
     <span
       className={cn(
-        "ml-2 flex transition-opacity duration-100",
+        "ms-2 flex transition-opacity duration-100",
         isTextVisible ? "opacity-0" : "opacity-100"
       )}>
       {linkText}
@@ -57,7 +56,7 @@ export const NavigationLink = ({
         <TooltipProvider delayDuration={0}>
           <Tooltip>
             <TooltipTrigger asChild>
-              <li className={cn("mb-1 ml-2 rounded-l-md py-2 pl-2 text-sm", collapsedColorClass)}>
+              <li className={cn("mx-2 mb-1 rounded-xl py-2 ps-2 text-sm", colorClass)}>
                 {disabled ? (
                   <div className="flex items-center">{children}</div>
                 ) : (
@@ -69,7 +68,7 @@ export const NavigationLink = ({
           </Tooltip>
         </TooltipProvider>
       ) : (
-        <li className={cn("mb-1 rounded-l-md py-2 pl-5 text-sm", expandedColorClass)}>
+        <li className={cn("mx-3 mb-1 rounded-xl py-2.5 ps-3 text-sm", colorClass)}>
           {disabled ? (
             <Popover>
               <PopoverTrigger asChild>

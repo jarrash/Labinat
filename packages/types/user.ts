@@ -1,6 +1,7 @@
 import { z } from "zod";
 
 export const ZUserLocale = z.enum([
+  "ar-EG",
   "de-DE",
   "en-US",
   "es-ES",

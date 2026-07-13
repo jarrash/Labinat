@@ -8,6 +8,7 @@
   "locale": {
     "source": "en-US",
     "targets": [
+      "ar-EG",
       "de-DE",
       "es-ES",
       "fr-FR",
