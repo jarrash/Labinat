@@ -31,7 +31,7 @@ import {
 import { NavigationLink } from "@/app/(app)/workspaces/[workspaceId]/components/NavigationLink";
 import { SettingsSidebarContent } from "@/app/(app)/workspaces/[workspaceId]/components/SettingsSidebarContent";
 import { isNewerVersion } from "@/app/(app)/workspaces/[workspaceId]/lib/utils";
-import FBLogo from "@/images/formbricks-wordmark.svg";
+import LabinatLogo from "@/images/labinat/logo-lockup-c.png";
 import { cn } from "@/lib/cn";
 import { getBillingFallbackPath } from "@/lib/membership/navigation";
 import { getAccessFlags } from "@/lib/membership/utils";
@@ -356,7 +356,8 @@ export const MainNavigation = ({
       {workspace && (
         <aside
           className={cn(
-            "z-40 flex flex-col justify-between rounded-r-xl border-r border-slate-200 bg-white pt-3 shadow-md transition-all duration-100",
+            "z-40 flex flex-col justify-between pt-3 shadow-md transition-all duration-100 ltr:rounded-r-xl rtl:rounded-l-xl",
+            isSettingsMode ? "border-e border-slate-200 bg-white" : "bg-ink",
             isSettingsMode || !isCollapsed ? "w-sidebar-collapsed" : "w-sidebar-expanded"
           )}>
           {isSettingsMode ? (
@@ -405,7 +406,13 @@ export const MainNavigation = ({
                       "flex items-center justify-center transition-opacity duration-100",
                       isTextVisible ? "opacity-0" : "opacity-100"
                     )}>
-                    <Image src={FBLogo} width={160} height={30} alt={t("workspace.formbricks_logo")} />
+                    <Image
+                      src={LabinatLogo}
+                      width={130}
+                      height={26}
+                      alt={t("workspace.formbricks_logo")}
+                      className="brightness-0 invert"
+                    />
                   </Link>
                 )}
                 <Button
@@ -413,7 +420,7 @@ export const MainNavigation = ({
                   size="icon"
                   onClick={toggleSidebar}
                   className={cn(
-                    "rounded-xl bg-slate-50 p-1 text-slate-600 transition-all hover:bg-slate-100 focus:ring-0 focus:ring-transparent focus:outline-hidden"
+                    "rounded-xl bg-white/5 p-1 text-ink-muted transition-all hover:bg-white/10 hover:text-white focus:ring-0 focus:ring-transparent focus:outline-hidden"
                   )}>
                   {isCollapsed ? (
                     <PanelLeftOpenIcon strokeWidth={1.5} />
@@ -428,7 +435,7 @@ export const MainNavigation = ({
                 {mainNavigationSections.map((section) => (
                   <li key={section.id}>
                     {!isCollapsed && !isTextVisible && (
-                      <p className="px-4 pt-2 pb-1 text-xs font-semibold tracking-wide text-slate-400 uppercase">
+                      <p className="px-4 pt-2 pb-1 text-xs font-semibold tracking-wide text-ink-muted uppercase">
                         {section.name}
                       </p>
                     )}
@@ -454,7 +461,7 @@ export const MainNavigation = ({
                   </li>
                 ))}
 
-                <li className={cn("mt-2 border-t border-slate-100 pt-2", isCollapsed && "border-t-0 pt-0")}>
+                <li className={cn("mt-2 border-t border-white/10 pt-2", isCollapsed && "border-t-0 pt-0")}>
                   <ul>
                     <NavigationLink
                       href={settingsNavigationItem.href}
@@ -518,7 +525,11 @@ export const MainNavigation = ({
               </>
             )}
 
-            <div className="flex flex-col">
+            <div
+              className={cn(
+                "flex flex-col",
+                !isSettingsMode && "m-2 overflow-hidden rounded-xl bg-white/95"
+              )}>
               {!isSettingsMode && (
                 <>
                   <DropdownMenu onOpenChange={setIsWorkspaceDropdownOpen}>

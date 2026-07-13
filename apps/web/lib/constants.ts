@@ -176,6 +176,7 @@ export const MAX_ATTRIBUTE_CLASSES_PER_ENVIRONMENT = 150;
 
 export const DEFAULT_LOCALE = "en-US";
 export const AVAILABLE_LOCALES: TUserLocale[] = [
+  "ar-EG",
   "de-DE",
   "en-US",
   "es-ES",
@@ -192,6 +193,11 @@ export const AVAILABLE_LOCALES: TUserLocale[] = [
   "zh-Hans-CN",
   "zh-Hant-TW",
 ];
+
+const RTL_LOCALE_PREFIXES = ["ar", "he", "fa", "ur"];
+
+export const isRTLLocale = (locale: TUserLocale): boolean =>
+  RTL_LOCALE_PREFIXES.some((prefix) => locale.toLowerCase().startsWith(prefix));
 
 export const CHATWOOT_WEBSITE_TOKEN = env.CHATWOOT_WEBSITE_TOKEN;
 export const CHATWOOT_BASE_URL = env.CHATWOOT_BASE_URL || "https://app.chatwoot.com";
