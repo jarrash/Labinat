@@ -84,7 +84,7 @@ export const SurveyPlacementCard = ({ localSurvey, setLocalSurvey }: SurveyPlace
         asChild
         className="h-full w-full cursor-pointer rounded-lg hover:bg-slate-50">
         <div className="inline-flex px-4 py-4">
-          <div className="flex items-center pr-5 pl-2">
+          <div className="flex items-center ps-2 pe-5">
             <CheckIcon
               strokeWidth={3}
               className="size-7 rounded-full border border-green-300 bg-green-100 p-1.5 text-green-600"
@@ -106,7 +106,7 @@ export const SurveyPlacementCard = ({ localSurvey, setLocalSurvey }: SurveyPlace
             <div className="flex items-center gap-x-1">
               <Switch id="surveyDeadline" checked={!!placement} onCheckedChange={togglePlacement} />
               <Label htmlFor="surveyDeadline" className="cursor-pointer">
-                <div className="ml-2">
+                <div className="ms-2">
                   <div className="flex items-center gap-2">
                     <h3 className="text-sm font-semibold text-slate-700">
                       {t("workspace.surveys.edit.overwrite_placement")}

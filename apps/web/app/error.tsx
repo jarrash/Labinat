@@ -44,7 +44,7 @@ const ErrorBoundary = ({ error, reset }: { error: Error; reset: () => void }) =>
       <ErrorComponent title={title} description={description} />
       {errorData.showButtons && (
         <div className="mt-2">
-          <Button variant="secondary" onClick={() => reset()} className="mr-2">
+          <Button variant="secondary" onClick={() => reset()} className="me-2">
             {t("common.try_again")}
           </Button>
           <Button onClick={() => (window.location.href = "/")}>{t("common.go_to_dashboard")}</Button>

@@ -46,7 +46,7 @@ export const SurveyVariablesCard = ({
       <div
         className={cn(
           open ? "bg-slate-50" : "bg-white group-hover:bg-slate-50",
-          "flex w-10 items-center justify-center rounded-l-lg border-t border-b border-l group-aria-expanded:rounded-bl-none"
+          "flex w-10 items-center justify-center rounded-s-lg border-s border-t border-b group-aria-expanded:rounded-es-none"
         )}>
         <div className="flex w-full justify-center">
           <FileDigitIcon className="size-4" />
@@ -55,10 +55,10 @@ export const SurveyVariablesCard = ({
       <Collapsible.Root
         open={open}
         onOpenChange={setOpenState}
-        className="flex-1 rounded-r-lg border border-slate-200 transition-all duration-300 ease-in-out">
+        className="flex-1 rounded-e-lg border border-slate-200 transition-all duration-300 ease-in-out">
         <Collapsible.CollapsibleTrigger
           asChild
-          className="flex cursor-pointer justify-between rounded-r-lg p-4 hover:bg-slate-50">
+          className="flex cursor-pointer justify-between rounded-e-lg p-4 hover:bg-slate-50">
           <div>
             <div className="inline-flex">
               <div>

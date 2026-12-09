@@ -23,7 +23,7 @@ interface AutoMappedBadgeProps {
 export const AutoMappedBadge = ({ sourceColumn }: AutoMappedBadgeProps) => {
   const { t } = useTranslation();
   const className = cn(
-    "ml-1 inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium",
+    "ms-1 inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium",
     "bg-indigo-50 text-indigo-700"
   );
   const label = t("workspace.unify.csv_auto_mapped");

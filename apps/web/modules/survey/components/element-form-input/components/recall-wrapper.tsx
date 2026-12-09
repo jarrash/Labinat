@@ -278,7 +278,7 @@ export const RecallWrapper = ({
                   <Button
                     variant="ghost"
                     type="button"
-                    className="absolute top-full right-2 z-1 flex h-6 cursor-pointer items-center rounded-t-none rounded-b-lg bg-slate-100 px-2.5 py-0 text-xs hover:bg-slate-200">
+                    className="absolute end-2 top-full z-1 flex h-6 cursor-pointer items-center rounded-t-none rounded-b-lg bg-slate-100 px-2.5 py-0 text-xs hover:bg-slate-200">
                     {t("workspace.surveys.edit.edit_recall")}
                     <PencilIcon className="size-3" />
                   </Button>

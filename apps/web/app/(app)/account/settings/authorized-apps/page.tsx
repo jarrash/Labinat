@@ -80,7 +80,7 @@ const Page = async () => {
                 <TableHead>{t("auth.oauth.permissions")}</TableHead>
                 <TableHead>{t("common.created_at")}</TableHead>
                 <TableHead>{t("common.updated_at")}</TableHead>
-                <TableHead className="text-right">{t("common.action")}</TableHead>
+                <TableHead className="text-end">{t("common.action")}</TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
@@ -115,7 +115,7 @@ const Page = async () => {
                     <TableCell className="text-slate-600">
                       {formatDateTimeForDisplay(new Date(consent.updatedAt), locale)}
                     </TableCell>
-                    <TableCell className="text-right">
+                    <TableCell className="text-end">
                       <RevokeOAuthConsentButton consentId={consent.id} />
                     </TableCell>
                   </TableRow>

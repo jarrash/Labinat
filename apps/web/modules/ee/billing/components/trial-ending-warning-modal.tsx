@@ -57,7 +57,7 @@ export const TrialEndingWarningModal = ({ daysRemaining, billingHref }: TrialEnd
             </div>
           </div>
 
-          <ul className="w-full space-y-1.5 text-left">
+          <ul className="w-full space-y-1.5 text-start">
             {[
               { from: "2,000", to: t("workspace.settings.billing.hobby_confirm_feature_responses") },
               { from: "3", to: t("workspace.settings.billing.hobby_confirm_feature_workspaces") },

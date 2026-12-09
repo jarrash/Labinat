@@ -33,7 +33,7 @@ export function ChartDialogFooter({
           type="button"
           onClick={onAddToDashboardClick}
           disabled={isSaving || isDisabled}>
-          <PlusIcon className="mr-2 size-4" />
+          <PlusIcon className="me-2 size-4" />
           {t("workspace.analysis.charts.add_to_dashboard")}
         </Button>
       )}
@@ -42,7 +42,7 @@ export function ChartDialogFooter({
         form={formId}
         onClick={formId ? undefined : onSaveClick}
         disabled={isSaving || isDisabled}>
-        <SaveIcon className="mr-2 size-4" />
+        <SaveIcon className="me-2 size-4" />
         {saveLabel ?? t("workspace.analysis.charts.save_chart")}
       </Button>
     </DialogFooter>

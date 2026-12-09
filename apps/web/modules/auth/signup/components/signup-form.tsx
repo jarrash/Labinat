@@ -188,7 +188,7 @@ export const SignupForm = ({
                               placeholder="Full name"
                               className="bg-white"
                             />
-                            {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                            {error?.message && <FormError className="text-start">{error.message}</FormError>}
                           </div>
                         </FormControl>
                       </FormItem>
@@ -209,7 +209,7 @@ export const SignupForm = ({
                               placeholder="work@email.com"
                               className="bg-white"
                             />
-                            {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                            {error?.message && <FormError className="text-start">{error.message}</FormError>}
                           </div>
                         </FormControl>
                       </FormItem>
@@ -234,7 +234,7 @@ export const SignupForm = ({
                               required
                               className="block w-full rounded-md shadow-xs focus:border-brand-dark focus:ring-brand-dark sm:text-sm"
                             />
-                            {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                            {error?.message && <FormError className="text-start">{error.message}</FormError>}
                           </div>
                         </FormControl>
                       </FormItem>
@@ -261,7 +261,7 @@ export const SignupForm = ({
               (isFormbricksCloud ? (
                 <label
                   htmlFor="product-updates"
-                  className="my-4 flex cursor-pointer gap-x-2 rounded-md border border-slate-200 bg-slate-100 p-2 text-left">
+                  className="my-4 flex cursor-pointer gap-x-2 rounded-md border border-slate-200 bg-slate-100 p-2 text-start">
                   <Checkbox
                     id="product-updates"
                     checked={subscribeToProductUpdates}
@@ -278,7 +278,7 @@ export const SignupForm = ({
               ) : (
                 <label
                   htmlFor="security-updates"
-                  className="my-4 flex cursor-pointer gap-x-2 rounded-md border border-slate-200 bg-slate-100 p-2 text-left">
+                  className="my-4 flex cursor-pointer gap-x-2 rounded-md border border-slate-200 bg-slate-100 p-2 text-start">
                   <Checkbox
                     id="security-updates"
                     checked={subscribeToSecurityUpdates}

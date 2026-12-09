@@ -35,7 +35,7 @@ type ComparisonDisplayRow =
   | { type: "section"; label: string };
 
 // Vertical compartment line + horizontal padding shared by every plan-column cell.
-const PLAN_CELL = "border-l border-slate-100 px-3 sm:px-5";
+const PLAN_CELL = "border-s border-slate-100 px-3 sm:px-5";
 const LABEL_CELL = "px-3 sm:px-5";
 // Highlight band running down the most popular (Pro) plan.
 const HIGHLIGHT = "bg-[#D1EFED]/60";

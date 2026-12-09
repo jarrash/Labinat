@@ -9,14 +9,14 @@ const Loading = () => {
   return (
     <div className="mt-6 p-6">
       <GoBackButton />
-      <div className="mb-6 text-right">
-        <Button className="pointer-events-none animate-pulse cursor-not-allowed select-none bg-slate-200">
+      <div className="mb-6 text-end">
+        <Button className="pointer-events-none animate-pulse cursor-not-allowed bg-slate-200 select-none">
           {t("workspace.integrations.notion.link_database")}
         </Button>
       </div>
 
       <div className="rounded-lg border border-slate-200">
-        <div className="grid h-12 grid-cols-6 content-center rounded-lg bg-slate-100 text-left text-sm font-semibold text-slate-900">
+        <div className="grid h-12 grid-cols-6 content-center rounded-lg bg-slate-100 text-start text-sm font-semibold text-slate-900">
           <div className="col-span-2 text-center">{t("common.survey")}</div>
           <div className="col-span-2 text-center">{t("workspace.integrations.notion.database_name")}</div>
           <div className="col-span-2 text-center">{t("common.updated_at")}</div>
@@ -26,8 +26,8 @@ const Loading = () => {
             <div
               key={`${index.toString()}-notion-loading`}
               className="mt-2 grid h-16 grid-cols-12 content-center rounded-lg hover:bg-slate-100">
-              <div className="col-span-3 flex items-center pl-6 text-sm">
-                <div className="text-left">
+              <div className="col-span-3 flex items-center ps-6 text-sm">
+                <div className="text-start">
                   <div className="font-medium text-slate-900">
                     <div className="mt-0 h-4 w-48 animate-pulse rounded-full bg-slate-200"></div>
                   </div>
@@ -48,7 +48,7 @@ const Loading = () => {
                   <div className="mt-0 h-4 w-24 animate-pulse rounded-full bg-slate-200"></div>
                 </div>
               </div>
-              <div className="col-span-2 my-auto flex items-center justify-center whitespace-nowrap text-center text-sm text-slate-500">
+              <div className="col-span-2 my-auto flex items-center justify-center text-center text-sm whitespace-nowrap text-slate-500">
                 <div className="h-4 w-16 animate-pulse rounded-full bg-slate-200"></div>
               </div>
               <div className="text-center"></div>

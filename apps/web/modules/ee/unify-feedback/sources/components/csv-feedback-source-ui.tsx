@@ -224,7 +224,7 @@ export function CsvFeedbackSourceUI({
             <button
               type="button"
               onClick={() => setPreviewOpen((v) => !v)}
-              className="flex w-full items-center gap-1 bg-slate-50 px-3 py-2 text-left text-xs font-medium text-slate-700 hover:bg-slate-100">
+              className="flex w-full items-center gap-1 bg-slate-50 px-3 py-2 text-start text-xs font-medium text-slate-700 hover:bg-slate-100">
               {previewOpen ? <ChevronDownIcon className="size-3" /> : <ChevronRightIcon className="size-3" />}
               {t("workspace.unify.csv_data_preview")}
               {(() => {
@@ -245,7 +245,7 @@ export function CsvFeedbackSourceUI({
                       {csvPreview[0]?.map((header, i) => (
                         <th
                           key={`${header}-${i}`}
-                          className={`${CSV_PREVIEW_COLUMN_WIDTH_CLASS} px-3 py-2 text-left font-medium text-slate-700`}>
+                          className={`${CSV_PREVIEW_COLUMN_WIDTH_CLASS} px-3 py-2 text-start font-medium text-slate-700`}>
                           <span className={CSV_PREVIEW_CELL_TRUNCATE_CLASS}>{header}</span>
                         </th>
                       ))}

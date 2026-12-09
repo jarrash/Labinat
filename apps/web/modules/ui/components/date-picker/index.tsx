@@ -93,23 +93,23 @@ export const DatePicker = ({
             <Button
               variant={"ghost"}
               className={cn(
-                "w-[280px] justify-start border border-slate-300 bg-white text-left font-normal",
+                "w-[280px] justify-start border border-slate-300 bg-white text-start font-normal",
                 !formattedDate && "text-muted-foreground bg-slate-800"
               )}
               ref={btnRef}>
-              <CalendarCheckIcon className="mr-2 size-4" />
+              <CalendarCheckIcon className="me-2 size-4" />
               {formattedDate}
             </Button>
           ) : (
             <Button
               variant={"ghost"}
               className={cn(
-                "w-[280px] justify-start border border-slate-300 bg-white text-left font-normal",
+                "w-[280px] justify-start border border-slate-300 bg-white text-start font-normal",
                 !formattedDate && "text-muted-foreground"
               )}
               onClick={() => setIsOpen(true)}
               ref={btnRef}>
-              <CalendarIcon className="mr-2 size-4" />
+              <CalendarIcon className="me-2 size-4" />
               <span>{t("common.pick_a_date")}</span>
             </Button>
           )}

@@ -27,13 +27,13 @@ const ResponsePricingTable = ({
   const { t } = useTranslation();
 
   return (
-    <table className="w-full text-left text-xs">
+    <table className="w-full text-start text-xs">
       <thead>
         <tr className="border-b border-slate-200 text-slate-500">
-          <th className="pr-4 pb-2 font-medium">
+          <th className="pe-4 pb-2 font-medium">
             {t("workspace.settings.billing.dynamic_pricing_first_unit")}
           </th>
-          <th className="pr-4 pb-2 font-medium">
+          <th className="pe-4 pb-2 font-medium">
             {t("workspace.settings.billing.dynamic_pricing_last_unit")}
           </th>
           <th className="pb-2 font-medium">{t("workspace.settings.billing.dynamic_pricing_per_unit")}</th>
@@ -42,8 +42,8 @@ const ResponsePricingTable = ({
       <tbody>
         {overage.tiers.map((tier) => (
           <tr key={`${tier.firstUnit}-${tier.lastUnit ?? "unlimited"}`} className="text-slate-700">
-            <td className="py-1 pr-4 tabular-nums">{formatTierUnit(tier.firstUnit, locale)}</td>
-            <td className="py-1 pr-4 tabular-nums">
+            <td className="py-1 pe-4 tabular-nums">{formatTierUnit(tier.firstUnit, locale)}</td>
+            <td className="py-1 pe-4 tabular-nums">
               {tier.lastUnit === null
                 ? t("workspace.settings.billing.dynamic_pricing_unlimited")
                 : formatTierUnit(tier.lastUnit, locale)}

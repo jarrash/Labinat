@@ -432,7 +432,7 @@ export const FeedbackRecordsTable = ({
                 <col className="w-44" />
               </colgroup>
               <thead>
-                <tr className="border-b border-slate-200 text-left text-sm text-slate-900 [&>th]:font-semibold">
+                <tr className="border-b border-slate-200 text-start text-sm text-slate-900 [&>th]:font-semibold">
                   <th className="w-10 px-4 py-3">
                     <Checkbox
                       aria-label={t("common.select_all")}

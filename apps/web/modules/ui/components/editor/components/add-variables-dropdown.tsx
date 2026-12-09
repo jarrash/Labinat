@@ -21,21 +21,21 @@ export const AddVariablesDropdown: React.FC<IAddVariablesDropdown> = (props) => 
             <>
               <div className="hidden sm:flex">
                 add_variable
-                <ChevronDownIcon className="ml-1 mt-[2px] size-4" />
+                <ChevronDownIcon className="ms-1 mt-[2px] size-4" />
               </div>
               <div className="block sm:hidden">+</div>
             </>
           ) : (
             <div className="flex">
               add_variable
-              <ChevronDownIcon className="ml-1 mt-[2px] size-4" />
+              <ChevronDownIcon className="ms-1 mt-[2px] size-4" />
             </div>
           )}
         </div>
       </DropdownMenuTrigger>
       <DropdownMenuContent>
-        <div className="pb-1 pt-4">
-          <div className="text-subtle mb-2 px-4 text-left text-xs">
+        <div className="pt-4 pb-1">
+          <div className="text-subtle mb-2 px-4 text-start text-xs">
             {"add_dynamic_variables".toLocaleUpperCase()}
           </div>
           <div className="h-64 overflow-scroll md:h-80">
@@ -47,10 +47,10 @@ export const AddVariablesDropdown: React.FC<IAddVariablesDropdown> = (props) => 
                   className="w-full px-4 py-2"
                   onClick={() => props.addVariable(`${variable}_variable`)}>
                   <div className="sm:grid sm:grid-cols-2">
-                    <div className="mr-3 text-left md:col-span-1">
+                    <div className="me-3 text-start md:col-span-1">
                       {`{${`${variable}_variable`.toUpperCase().replace(/ /g, "_")}}`}
                     </div>
-                    <div className="text-default hidden text-left sm:col-span-1 sm:flex">
+                    <div className="text-default hidden text-start sm:col-span-1 sm:flex">
                       {`${variable}_info`}
                     </div>
                   </div>

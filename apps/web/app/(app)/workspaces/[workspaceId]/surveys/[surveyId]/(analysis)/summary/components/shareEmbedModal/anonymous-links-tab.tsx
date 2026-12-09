@@ -254,7 +254,7 @@ export const AnonymousLinksTab = ({
             onToggle={handleMultiUseToggle}
             title={t("workspace.surveys.share.anonymous_links.multi_use_link")}
             description={t("workspace.surveys.share.anonymous_links.multi_use_link_description")}
-            customContainerClass="pl-1 pr-0 py-0"
+            customContainerClass="ps-1 pe-0 py-0"
             childBorder>
             <div className="flex w-full flex-col gap-4 overflow-hidden bg-white p-4">
               <ShareSurveyLink
@@ -285,7 +285,7 @@ export const AnonymousLinksTab = ({
             onToggle={handleSingleUseToggle}
             title={t("workspace.surveys.share.anonymous_links.single_use_link")}
             description={t("workspace.surveys.share.anonymous_links.single_use_link_description")}
-            customContainerClass="pl-1 pr-0 py-0"
+            customContainerClass="ps-1 pe-0 py-0"
             childBorder>
             <div className="flex w-full flex-col gap-4 bg-white p-4">
               <AdvancedOptionToggle
@@ -294,7 +294,7 @@ export const AnonymousLinksTab = ({
                 onToggle={handleSingleUseEncryptionToggle}
                 title={t("workspace.surveys.share.anonymous_links.url_encryption_label")}
                 description={t("workspace.surveys.share.anonymous_links.url_encryption_description")}
-                customContainerClass="pl-1 pr-0 py-0"
+                customContainerClass="ps-1 pe-0 py-0"
               />
 
               {!singleUseEncryption ? (

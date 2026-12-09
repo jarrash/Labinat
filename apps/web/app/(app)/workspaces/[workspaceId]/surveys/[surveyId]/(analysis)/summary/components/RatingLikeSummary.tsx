@@ -104,7 +104,7 @@ export const RatingLikeSummary = ({
                             )
                           }>
                           <div
-                            className={`h-full bg-brand-dark ${isFirst ? "rounded-tl-lg" : ""} ${isLast ? "rounded-tr-lg" : ""}`}
+                            className={`h-full bg-brand-dark ${isFirst ? "rounded-ss-lg" : ""} ${isLast ? "rounded-se-lg" : ""}`}
                             style={{ opacity }}
                           />
                         </ClickableBarSegment>
@@ -170,7 +170,7 @@ export const RatingLikeSummary = ({
                       )
                     }>
                     <div className="text flex justify-between px-2 pb-2">
-                      <div className="mr-8 flex items-center gap-x-1">
+                      <div className="me-8 flex items-center gap-x-1">
                         <div className="font-semibold text-slate-700">
                           <RatingResponse
                             scale={elementSummary.element.scale}

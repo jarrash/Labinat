@@ -97,7 +97,7 @@ export function ConditionsEditor({
     if (isConditionGroup(condition)) {
       return (
         <div key={condition.id} className="flex items-baseline gap-x-1">
-          <div className="w-10 shrink-0 text-right text-sm font-medium text-slate-900">
+          <div className="w-10 shrink-0 text-end text-sm font-medium text-slate-900">
             {index > 0 ? <div>{connector}</div> : <div />}
           </div>
           <div className="relative flex w-full items-center gap-x-1 rounded-lg border border-slate-400 p-3">
@@ -111,7 +111,7 @@ export function ConditionsEditor({
             </div>
 
             {condition.conditions.length > 1 && (
-              <div className="absolute right-3 top-3">
+              <div className="absolute end-3 top-3">
                 <DropdownMenu>
                   <DropdownMenuTrigger>
                     <Button
@@ -168,7 +168,7 @@ export function ConditionsEditor({
     return (
       <div key={condition.id} className="flex flex-col gap-x-2">
         <div className="flex items-center gap-x-2">
-          <div className="w-10 shrink-0 text-right text-sm font-medium text-slate-900">{getConnector()}</div>
+          <div className="w-10 shrink-0 text-end text-sm font-medium text-slate-900">{getConnector()}</div>
 
           <div className="grid w-full flex-1 grid-cols-12 gap-x-2">
             <div className="col-span-4">
@@ -258,9 +258,7 @@ export function ConditionsEditor({
             </DropdownMenuContent>
           </DropdownMenu>
         </div>
-        {quotaError && isSubmitted && (
-          <p className="mt-2 w-full text-right text-sm text-error">{quotaError}</p>
-        )}
+        {quotaError && isSubmitted && <p className="mt-2 w-full text-end text-sm text-error">{quotaError}</p>}
       </div>
     );
   };
@@ -281,7 +279,7 @@ export function ConditionsEditor({
             <SelectTrigger className="w-auto bg-white">
               <SelectValue />
             </SelectTrigger>
-            <SelectContent className="flex min-w-fit max-w-fit items-center justify-between">
+            <SelectContent className="flex max-w-fit min-w-fit items-center justify-between">
               <SelectItem value="and">{t("workspace.surveys.edit.all_are_true")}</SelectItem>
               <SelectItem value="or">{t("workspace.surveys.edit.any_is_true")}</SelectItem>
             </SelectContent>

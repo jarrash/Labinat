@@ -52,20 +52,20 @@ export function FeedbackSourceTypeSelector({
                 type="button"
                 disabled={option.disabled}
                 onClick={() => onSelectType(option.id)}
-                className={`flex w-full items-center justify-between rounded-lg border p-3.5 text-left text-sm transition-colors ${getOptionClassName(
+                className={`flex w-full items-center justify-between rounded-lg border p-3.5 text-start text-sm transition-colors ${getOptionClassName(
                   selectedType,
                   option.id,
                   option.disabled
                 )}`}>
                 <div className="flex-1">
                   <div className="flex items-center gap-2">
-                    <span className="font-medium leading-5 text-slate-900">{option.name}</span>
+                    <span className="leading-5 font-medium text-slate-900">{option.name}</span>
                     {option.badge && <Badge text={option.badge.text} type={option.badge.type} size="tiny" />}
                   </div>
                   <p className="mt-0.5 text-xs text-slate-500">{option.description}</p>
                 </div>
                 <div
-                  className={`ml-3 h-4 w-4 rounded-full border-2 ${
+                  className={`ms-3 h-4 w-4 rounded-full border-2 ${
                     selectedType === option.id ? "border-brand-dark bg-brand-dark" : "border-slate-300"
                   }`}>
                   {selectedType === option.id && (

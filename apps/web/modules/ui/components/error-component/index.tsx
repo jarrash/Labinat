@@ -19,7 +19,7 @@ export const ErrorComponent: React.FC<ErrorComponentProps> = ({ title, descripti
         <div className="shrink-0">
           <XCircleIcon className="size-12 text-red-400" aria-hidden="true" />
         </div>
-        <div className="ml-3">
+        <div className="ms-3">
           <h3 className="text-sm font-medium text-red-800" data-testid="error-title">
             {title || t("common.error_component_title")}
           </h3>

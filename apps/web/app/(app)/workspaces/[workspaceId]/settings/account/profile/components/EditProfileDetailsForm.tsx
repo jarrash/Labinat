@@ -214,7 +214,7 @@ export const EditProfileDetailsForm = ({
                         <Button
                           type="button"
                           variant="ghost"
-                          className="h-10 w-full border border-slate-300 px-3 text-left">
+                          className="h-10 w-full border border-slate-300 px-3 text-start">
                           <div className="flex w-full items-center justify-between">
                             {selectedLanguage ? (
                               <>

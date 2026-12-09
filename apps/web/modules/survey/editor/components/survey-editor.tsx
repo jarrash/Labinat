@@ -288,7 +288,7 @@ export const SurveyEditor = ({
           )}
         </main>
 
-        <aside className="group hidden w-1/3 shrink-0 items-center justify-center overflow-hidden border-l border-slate-200 bg-slate-100 shadow-inner md:flex md:flex-col">
+        <aside className="group hidden w-1/3 shrink-0 items-center justify-center overflow-hidden border-s border-slate-200 bg-slate-100 shadow-inner md:flex md:flex-col">
           <PreviewSurvey
             survey={localSurvey}
             elementId={activeElementId}

@@ -102,7 +102,7 @@ export const AnimatedSurveyBg = ({ handleBgChange, background }: AnimatedSurveyB
                 <source src={`${key}`} type="video/mp4" />
               </video>
               {isSelected && (
-                <span className="absolute top-2 right-2 flex size-5 items-center justify-center rounded-full bg-slate-800 text-white shadow">
+                <span className="absolute end-2 top-2 flex size-5 items-center justify-center rounded-full bg-slate-800 text-white shadow">
                   <CheckIcon className="size-3" strokeWidth={3} />
                 </span>
               )}

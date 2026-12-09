@@ -44,9 +44,9 @@ export function ChartRow({ chart, workspaceId, isReadOnly, directories }: Readon
         onClick={isReadOnly ? undefined : handleChartClick}
         onKeyDown={isReadOnly ? undefined : handleRowKeyDown}
         aria-label={isReadOnly ? undefined : t("workspace.analysis.charts.open_chart", { name: chart.name })}
-        className={`grid h-12 w-full grid-cols-7 content-center p-2 text-left transition-colors ease-in-out hover:bg-slate-100 ${isReadOnly ? "" : "cursor-pointer"}`}>
+        className={`grid h-12 w-full grid-cols-7 content-center p-2 text-start transition-colors ease-in-out hover:bg-slate-100 ${isReadOnly ? "" : "cursor-pointer"}`}>
         <div className="col-span-6 grid grid-cols-6 content-center">
-          <div className="col-span-3 flex items-center pl-6 text-sm">
+          <div className="col-span-3 flex items-center ps-6 text-sm">
             <div className="flex items-center gap-4">
               <div className="ph-no-capture w-8 shrink-0 text-slate-500">
                 <IconComponent className="size-5" />
@@ -67,7 +67,7 @@ export function ChartRow({ chart, workspaceId, isReadOnly, directories }: Readon
           </div>
         </div>
         <div // NOSONAR - stopPropagation wrapper to prevent row click when interacting with dropdown
-          className="col-span-1 my-auto flex items-center justify-end pr-6"
+          className="col-span-1 my-auto flex items-center justify-end pe-6"
           onClick={(e) => e.stopPropagation()}
           onKeyDown={(e) => e.stopPropagation()}>
           {!isReadOnly && (

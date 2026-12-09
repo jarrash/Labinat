@@ -51,7 +51,7 @@ export const CardlessPreviewLogo = ({
   // When the logo is clickable, render it inside a button with a non-linked logo variant to avoid
   // nesting interactive elements and to keep the action keyboard-accessible.
   const content = onLogoClick ? (
-    <button type="button" onClick={onLogoClick} className="cursor-pointer text-left">
+    <button type="button" onClick={onLogoClick} className="cursor-pointer text-start">
       <ClientLogo
         workspaceLogo={workspaceLogo}
         workspaceId={workspaceId}

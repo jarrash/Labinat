@@ -206,7 +206,7 @@ export function ConditionalLogic({
                         <Button
                           variant="secondary"
                           aria-label="More options"
-                          className="absolute top-3 right-3 flex size-10 items-center justify-center rounded-md">
+                          className="absolute end-3 top-3 flex size-10 items-center justify-center rounded-md">
                           <EllipsisVerticalIcon className="size-4 text-slate-700 hover:text-slate-950" />
                         </Button>
                       </DropdownMenuTrigger>

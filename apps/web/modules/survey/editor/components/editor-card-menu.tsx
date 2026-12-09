@@ -236,7 +236,7 @@ export const EditorCardMenu = ({
                   {t("workspace.surveys.edit.change_question_type")}
                 </DropdownMenuSubTrigger>
 
-                <DropdownMenuSubContent className="ml-2">
+                <DropdownMenuSubContent className="ms-2">
                   {Object.entries(availableElementTypes).map(([type, name]) => {
                     if (type === card.type) return null;
                     return (
@@ -252,7 +252,7 @@ export const EditorCardMenu = ({
                           changeElementType(type as TSurveyElementTypeEnum);
                         }}
                         icon={ELEMENTS_ICON_MAP[type as TSurveyElementTypeEnum]}>
-                        <span className="ml-2">{name}</span>
+                        <span className="ms-2">{name}</span>
                       </DropdownMenuItem>
                     );
                   })}
@@ -276,7 +276,7 @@ export const EditorCardMenu = ({
                   {t("workspace.surveys.edit.add_question_below")}
                 </DropdownMenuSubTrigger>
 
-                <DropdownMenuSubContent className="ml-2">
+                <DropdownMenuSubContent className="ms-2">
                   {Object.entries(availableElementTypes).map(([type, name]) => {
                     return (
                       <DropdownMenuItem
@@ -289,7 +289,7 @@ export const EditorCardMenu = ({
                           }
                         }}>
                         {ELEMENTS_ICON_MAP[type as TSurveyElementTypeEnum]}
-                        <span className="ml-2">{name}</span>
+                        <span className="ms-2">{name}</span>
                       </DropdownMenuItem>
                     );
                   })}
@@ -302,7 +302,7 @@ export const EditorCardMenu = ({
                   {t("workspace.surveys.edit.move_question_to_block")}
                 </DropdownMenuSubTrigger>
 
-                <DropdownMenuSubContent className="ml-2">
+                <DropdownMenuSubContent className="ms-2">
                   {survey.blocks.map((block) => {
                     // Don't show current block in the list
                     if (block.id === blockId) return null;
@@ -317,7 +317,7 @@ export const EditorCardMenu = ({
                           moveElementToBlock(card.id, block.id);
                         }}
                         icon={<ArrowRightIcon className="size-4" />}>
-                        <span className="ml-2">{blockName}</span>
+                        <span className="ms-2">{blockName}</span>
                       </DropdownMenuItem>
                     );
                   })}

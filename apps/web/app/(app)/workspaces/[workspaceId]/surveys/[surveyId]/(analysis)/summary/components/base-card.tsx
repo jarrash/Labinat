@@ -35,7 +35,7 @@ export const BaseCard = ({
         <TooltipTrigger onClick={onClick} data-testid={testId}>
           <div
             className={cn(
-              "flex h-full flex-col justify-between space-y-2 rounded-xl border border-slate-200 bg-white p-4 text-left shadow-xs",
+              "flex h-full flex-col justify-between space-y-2 rounded-xl border border-slate-200 bg-white p-4 text-start shadow-xs",
               isClickable ? "cursor-pointer" : "cursor-default",
               className
             )}
@@ -46,7 +46,7 @@ export const BaseCard = ({
                 !isNaN(percentage) &&
                 Number.isFinite(percentage) &&
                 !isLoading && (
-                  <span className="ml-1 rounded-xl bg-slate-100 px-2 py-1 text-xs">
+                  <span className="ms-1 rounded-xl bg-slate-100 px-2 py-1 text-xs">
                     {Math.round(percentage)}%
                   </span>
                 )}

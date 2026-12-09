@@ -22,7 +22,7 @@ export const EditTagsWrapper: React.FC<EditTagsWrapperProps> = (props) => {
 
   return (
     <div className="">
-      <div className="grid grid-cols-4 content-center rounded-lg bg-white text-left text-sm font-semibold text-slate-900">
+      <div className="grid grid-cols-4 content-center rounded-lg bg-white text-start text-sm font-semibold text-slate-900">
         <div className="col-span-2">{t("workspace.tags.tag")}</div>
         <div className="col-span-1 text-center">{t("workspace.tags.count")}</div>
         {!isReadOnly && (

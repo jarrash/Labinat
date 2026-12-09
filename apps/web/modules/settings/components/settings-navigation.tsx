@@ -77,7 +77,7 @@ export const SettingsNavigation = ({
   );
 
   return (
-    <aside className="z-40 flex w-sidebar-collapsed flex-col justify-between rounded-r-xl border-r border-slate-200 bg-white pt-3 shadow-md transition-all duration-100">
+    <aside className="z-40 flex w-sidebar-collapsed flex-col justify-between rounded-e-xl border-e border-slate-200 bg-white pt-3 shadow-md transition-all duration-100">
       <div className="flex flex-col overflow-hidden">
         <div className="mb-2 px-3">
           <GoBackButton url={backUrl} />

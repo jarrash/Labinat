@@ -201,7 +201,7 @@ export function CsvImportModal({
           <Button onClick={handleImport} disabled={parsedData.length === 0 || isImporting}>
             {isImporting ? (
               <>
-                <Loader2Icon className="mr-2 size-4 animate-spin" />
+                <Loader2Icon className="me-2 size-4 animate-spin" />
                 {t("workspace.unify.importing_data")}
               </>
             ) : (

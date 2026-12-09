@@ -59,14 +59,14 @@ export const LandingSidebar = ({
   };
 
   const switcherTriggerClasses =
-    "w-full border-t px-3 py-3 text-left transition-colors duration-200 hover:bg-slate-50 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-slate-500 focus-visible:ring-inset";
+    "w-full border-t px-3 py-3 text-start transition-colors duration-200 hover:bg-slate-50 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-slate-500 focus-visible:ring-inset";
   const switcherIconClasses =
     "flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-600";
 
   return (
     <aside
       className={cn(
-        "z-40 flex w-sidebar-collapsed flex-col justify-between rounded-r-xl border-r border-slate-200 bg-white pt-3 shadow-md transition-all duration-100"
+        "z-40 flex w-sidebar-collapsed flex-col justify-between rounded-e-xl border-e border-slate-200 bg-white pt-3 shadow-md transition-all duration-100"
       )}>
       <Image src={FBLogo} width={160} height={30} alt={t("workspace.formbricks_logo")} />
 
@@ -104,7 +104,7 @@ export const LandingSidebar = ({
           user={user}
           organizationId={organization.id}
           publicDomain={publicDomain}
-          className="rounded-br-xl"
+          className="rounded-ee-xl"
           isFormbricksSurveysConfigured={isFormbricksSurveysConfigured}
         />
       </div>

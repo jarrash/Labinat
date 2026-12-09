@@ -339,16 +339,16 @@ export const LanguageView = ({
               <table className="w-full text-sm">
                 <thead className="bg-slate-50">
                   <tr>
-                    <th className="px-4 py-2.5 text-left font-medium text-slate-600">
+                    <th className="px-4 py-2.5 text-start font-medium text-slate-600">
                       {t("common.language")}
                     </th>
-                    <th className="px-4 py-2.5 text-left font-medium text-slate-600">
+                    <th className="px-4 py-2.5 text-start font-medium text-slate-600">
                       {t("workspace.surveys.edit.code")}
                     </th>
-                    <th className="px-4 py-2.5 text-left font-medium text-slate-600">
+                    <th className="px-4 py-2.5 text-start font-medium text-slate-600">
                       {t("workspace.surveys.edit.translated")}
                     </th>
-                    <th className="px-4 py-2.5 text-left font-medium text-slate-600">
+                    <th className="px-4 py-2.5 text-start font-medium text-slate-600">
                       {t("workspace.surveys.edit.visible")}
                     </th>
                     <th className="w-12 px-4 py-2.5" />
@@ -472,7 +472,7 @@ export const LanguageView = ({
           <Button asChild size="sm" variant="secondary">
             <Link href={`/workspaces/${workspaceId}/settings/workspace/languages`} target="_blank">
               {t("workspace.surveys.edit.manage_languages")}
-              <ArrowUpRight className="ml-1 size-4" />
+              <ArrowUpRight className="ms-1 size-4" />
             </Link>
           </Button>
 
@@ -500,7 +500,7 @@ export const LanguageView = ({
           <Button asChild size="sm" variant="secondary" className="mt-3">
             <Link href={`/workspaces/${workspaceId}/settings/workspace/languages`} target="_blank">
               {t("workspace.surveys.edit.manage_languages")}
-              <ArrowUpRight className="ml-1 size-4" />
+              <ArrowUpRight className="ms-1 size-4" />
             </Link>
           </Button>
         </div>

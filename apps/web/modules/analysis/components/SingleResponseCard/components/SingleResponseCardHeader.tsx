@@ -49,7 +49,7 @@ export const SingleResponseCardHeader = ({
   const deleteSubmissionToolTip = <>{t("workspace.surveys.responses.this_response_is_in_progress")}</>;
 
   return (
-    <div className="space-y-2 border-b border-slate-200 px-6 pb-4 pt-4">
+    <div className="space-y-2 border-b border-slate-200 px-6 pt-4 pb-4">
       <div className="flex items-center justify-between">
         <div className="flex items-center justify-center gap-x-2">
           {pageType === "response" && (
@@ -60,14 +60,14 @@ export const SingleResponseCardHeader = ({
                     className="flex items-center gap-x-2"
                     href={`${workspaceBasePath}/contacts/${response.contact.id}`}>
                     <PersonAvatar personId={response.contact.id} />
-                    <h3 className="ph-no-capture ml-4 pb-1 font-semibold text-slate-600 hover:underline">
+                    <h3 className="ph-no-capture ms-4 pb-1 font-semibold text-slate-600 hover:underline">
                       {displayIdentifier}
                     </h3>
                   </Link>
                 ) : (
                   <div className="flex items-center gap-x-2">
                     <PersonAvatar personId={response.contact.id} />
-                    <h3 className="ph-no-capture ml-4 pb-1 font-semibold text-slate-600">
+                    <h3 className="ph-no-capture ms-4 pb-1 font-semibold text-slate-600">
                       {displayIdentifier}
                     </h3>
                   </div>
@@ -75,7 +75,7 @@ export const SingleResponseCardHeader = ({
               ) : (
                 <div className="flex items-center">
                   <PersonAvatar personId="anonymous" />
-                  <h3 className="ml-4 pb-1 font-semibold text-slate-600">{t("common.anonymous")}</h3>
+                  <h3 className="ms-4 pb-1 font-semibold text-slate-600">{t("common.anonymous")}</h3>
                 </div>
               )}
               {response.contact?.userId && <IdBadge id={response.contact.userId} />}

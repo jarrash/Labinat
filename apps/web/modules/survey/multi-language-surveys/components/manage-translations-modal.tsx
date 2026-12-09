@@ -246,7 +246,7 @@ export const ManageTranslationsModal = ({
                         onClick={handleTranslateWithAI}
                         disabled={!isAIAvailable || isTranslating || emptyFields.length === 0}
                         loading={isTranslating}>
-                        <SparklesIcon className="mr-1 size-3.5" />
+                        <SparklesIcon className="me-1 size-3.5" />
                         {t("workspace.surveys.edit.ai_translate")}
                       </Button>
                     </div>
@@ -275,7 +275,7 @@ export const ManageTranslationsModal = ({
                     {missingFirst
                       ? t("workspace.surveys.edit.missing_first")
                       : t("workspace.surveys.edit.show_in_order")}
-                    <ChevronDownIcon className="ml-1 size-3.5" />
+                    <ChevronDownIcon className="ms-1 size-3.5" />
                   </Button>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end" className="text-xs">
@@ -298,9 +298,9 @@ export const ManageTranslationsModal = ({
         <DialogBody>
           <table className="w-full text-sm">
             <thead>
-              <tr className="border-b text-left text-slate-500">
-                <th className="w-16 py-2 pr-2 font-medium">{t("common.id")}</th>
-                <th className="w-1/3 py-2 pr-2 font-medium">{defaultLanguageName}</th>
+              <tr className="border-b text-start text-slate-500">
+                <th className="w-16 py-2 pe-2 font-medium">{t("common.id")}</th>
+                <th className="w-1/3 py-2 pe-2 font-medium">{defaultLanguageName}</th>
                 <th className="py-2 font-medium">{languageName}</th>
               </tr>
             </thead>

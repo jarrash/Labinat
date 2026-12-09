@@ -216,7 +216,7 @@ export const WebhookSettingsTab = ({
                 type="button"
                 variant="secondary"
                 loading={hittingEndpoint}
-                className="ml-2 whitespace-nowrap"
+                className="ms-2 whitespace-nowrap"
                 onClick={() => {
                   handleTestEndpoint(true);
                 }}>
@@ -236,11 +236,11 @@ export const WebhookSettingsTab = ({
                   id="secret"
                   readOnly
                   value={webhook.secret}
-                  className="pr-10 font-mono text-sm"
+                  className="pe-10 font-mono text-sm"
                 />
                 <button
                   type="button"
-                  className="absolute top-1/2 right-3 -translate-y-1/2 transform"
+                  className="absolute end-3 top-1/2 -translate-y-1/2 transform"
                   onClick={() => setShowSecret(!showSecret)}>
                   {showSecret ? (
                     <EyeOff className="size-5 text-slate-400" />
@@ -252,7 +252,7 @@ export const WebhookSettingsTab = ({
               <Button
                 type="button"
                 variant="secondary"
-                className="ml-2 whitespace-nowrap"
+                className="ms-2 whitespace-nowrap"
                 onClick={() => copyToClipboard(webhook.secret ?? "")}>
                 {copied ? (
                   <>

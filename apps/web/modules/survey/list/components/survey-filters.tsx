@@ -164,7 +164,7 @@ export const SurveyFilters = ({
                     ? getSortOptions(t).find((option) => option.value === sortBy)?.label
                     : ""}
                 </span>
-                <ChevronDownIcon className="ml-2 size-4" />
+                <ChevronDownIcon className="ms-2 size-4" />
               </div>
             </div>
           </DropdownMenuTrigger>

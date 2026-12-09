@@ -9,7 +9,7 @@ export const TargetingIndicator = ({ segment }: { segment: TSegment | null }) =>
   const doFiltersExist = !!segment?.filters?.length;
 
   return (
-    <div className="ml-4 flex items-center gap-4">
+    <div className="ms-4 flex items-center gap-4">
       {doFiltersExist ? (
         <UsersIcon className="size-6 text-slate-800" />
       ) : (

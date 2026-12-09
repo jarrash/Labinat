@@ -12,12 +12,12 @@ export const ActionClassDataRow = ({
 }) => {
   return (
     <div className="m-2 grid grid-cols-6 content-center rounded-lg transition-colors ease-in-out hover:bg-slate-100">
-      <div className="col-span-4 flex items-start py-3 pl-6 text-sm">
+      <div className="col-span-4 flex items-start py-3 ps-6 text-sm">
         <div className="flex w-full items-center gap-4">
           <div className="mt-1 size-5 shrink-0 text-slate-500">
             {ACTION_TYPE_ICON_LOOKUP[actionClass.type]}
           </div>
-          <div className="text-left">
+          <div className="text-start">
             <div className="font-medium wrap-break-word text-slate-900">{actionClass.name}</div>
             <div className="text-xs wrap-break-word text-slate-400">{actionClass.description}</div>
           </div>

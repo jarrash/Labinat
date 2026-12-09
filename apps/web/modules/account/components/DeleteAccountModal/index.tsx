@@ -155,7 +155,7 @@ export const DeleteAccountModal = ({
           </Alert>
         ) : (
           <>
-            <ul className="list-disc pb-6 pl-6">
+            <ul className="list-disc ps-6 pb-6">
               <li>
                 {t(
                   "workspace.settings.profile.permanent_removal_of_all_of_your_personal_information_and_data"
@@ -170,7 +170,7 @@ export const DeleteAccountModal = ({
                 </li>
               )}
               {organizationsWithSingleOwner.length > 0 && (
-                <ul className="ml-4" style={{ listStyleType: "circle" }}>
+                <ul className="ms-4" style={{ listStyleType: "circle" }}>
                   {organizationsWithSingleOwner.map((organization) => {
                     if (organization.name) {
                       return <li key={organization.name}>{organization.name}</li>;
@@ -211,7 +211,7 @@ export const DeleteAccountModal = ({
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     autoComplete="current-password"
-                    className="pr-10"
+                    className="pe-10"
                     containerClassName="mt-2"
                     id="deleteAccountPassword"
                     name="deleteAccountPassword"

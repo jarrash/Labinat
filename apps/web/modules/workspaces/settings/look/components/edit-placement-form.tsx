@@ -121,7 +121,7 @@ export const EditPlacementForm = ({ workspace, isReadOnly }: EditPlacementProps)
             <div
               className={cn(
                 hasOverlay && !clickOutsideClose ? "cursor-not-allowed" : "",
-                "relative ml-8 h-40 w-full rounded-sm",
+                "relative ms-8 h-40 w-full rounded-sm",
                 getOverlayStyle()
               )}>
               <div

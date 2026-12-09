@@ -42,11 +42,11 @@ export const HalfCircle: React.FC<HalfCircleProps> = ({ value }: { value: number
   return (
     <div className="w-fit">
       <div className="relative flex h-28 w-52 items-end justify-center overflow-hidden">
-        <div className="absolute h-24 w-48 origin-bottom rounded-tl-full rounded-tr-full bg-slate-200"></div>
+        <div className="absolute h-24 w-48 origin-bottom rounded-ss-full rounded-se-full bg-slate-200"></div>
         <div
-          className="absolute h-24 w-48 origin-bottom rounded-tl-full rounded-tr-full bg-brand-dark"
+          className="absolute h-24 w-48 origin-bottom rounded-ss-full rounded-se-full bg-brand-dark"
           style={{ rotate: mappedValue }}></div>
-        <div className="absolute h-20 w-40 rounded-tl-full rounded-tr-full bg-white"></div>
+        <div className="absolute h-20 w-40 rounded-ss-full rounded-se-full bg-white"></div>
       </div>
       <div className="flex justify-between text-sm leading-10 text-slate-600">
         <p>-100</p>

@@ -193,7 +193,7 @@ export const LoginForm = ({
       <div className="text-center">
         <h1 className="mb-4 text-slate-700">{formLabel}</h1>
         {oauthAccountNotLinked && (
-          <Alert variant="error" className="mb-4 text-left">
+          <Alert variant="error" className="mb-4 text-start">
             <AlertTitle>{t("auth.login.oauth_account_not_linked_title")}</AlertTitle>
             <AlertDescription>
               <p>{t("auth.login.oauth_account_not_linked_description")}</p>
@@ -224,7 +224,7 @@ export const LoginForm = ({
                             placeholder="work@email.com"
                             className="block w-full rounded-md border-slate-300 shadow-xs focus:border-brand-dark focus:ring-brand-dark sm:text-sm"
                           />
-                          {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                          {error?.message && <FormError className="text-start">{error.message}</FormError>}
                         </div>
                       </FormControl>
                     </FormItem>
@@ -245,18 +245,18 @@ export const LoginForm = ({
                             aria-label="password"
                             aria-required="true"
                             required
-                            className="block w-full rounded-md border-slate-300 pr-8 shadow-xs focus:border-brand-dark focus:ring-brand-dark sm:text-sm"
+                            className="block w-full rounded-md border-slate-300 pe-8 shadow-xs focus:border-brand-dark focus:ring-brand-dark sm:text-sm"
                             value={field.value}
                             onChange={(password) => field.onChange(password)}
                           />
-                          {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                          {error?.message && <FormError className="text-start">{error.message}</FormError>}
                         </div>
                       </FormControl>
                     </FormItem>
                   )}
                 />
                 {passwordResetEnabled && (
-                  <div className="ml-1 text-right transition-all duration-500 ease-in-out">
+                  <div className="ms-1 text-end transition-all duration-500 ease-in-out">
                     <Link
                       href="/auth/forgot-password"
                       className="text-xs text-slate-500 hover:text-brand-dark">
@@ -282,7 +282,7 @@ export const LoginForm = ({
                 loading={form.formState.isSubmitting}>
                 {totpLogin ? t("common.submit") : t("auth.login.login_with_email")}
                 {lastLoggedInWith && lastLoggedInWith === "Email" ? (
-                  <span className="absolute right-3 text-xs opacity-50">{t("auth.last_used")}</span>
+                  <span className="absolute end-3 text-xs opacity-50">{t("auth.last_used")}</span>
                 ) : null}
               </Button>
             )}

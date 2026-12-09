@@ -658,7 +658,7 @@ export const FollowUpModal = ({
                               {emailSendToOptions.length === 0 && (
                                 <div className="mt-4 flex items-start text-yellow-600">
                                   <TriangleAlertIcon
-                                    className="mr-2 size-5 min-h-5 min-w-5"
+                                    className="me-2 size-5 min-h-5 min-w-5"
                                     aria-hidden="true"
                                   />
                                   <p className="text-sm">

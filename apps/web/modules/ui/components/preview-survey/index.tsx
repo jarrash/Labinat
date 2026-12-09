@@ -244,10 +244,10 @@ export const PreviewSurvey = ({
           )}>
           {previewMode === "mobile" && (
             <>
-              <p className="absolute top-0 left-0 m-2 rounded-sm bg-slate-100 px-2 py-1 text-xs text-slate-400">
+              <p className="absolute start-0 top-0 m-2 rounded-sm bg-slate-100 px-2 py-1 text-xs text-slate-400">
                 {t("common.preview")}
               </p>
-              <div className="absolute top-0 right-0 m-2 flex items-center gap-1">
+              <div className="absolute end-0 top-0 m-2 flex items-center gap-1">
                 {showLanguageSelector && (
                   <LanguageSelector
                     languages={enabledLanguages}
@@ -298,7 +298,7 @@ export const PreviewSurvey = ({
                       isCardless ? "min-h-0 overflow-hidden" : "justify-center"
                     )}>
                     {!styling.isLogoHidden && !isCardless && (
-                      <div className="absolute top-5 left-5">
+                      <div className="absolute start-5 top-5">
                         <ClientLogo
                           workspaceLogo={workspace.logo}
                           workspaceId={workspace.id}
@@ -345,7 +345,7 @@ export const PreviewSurvey = ({
           {previewMode === "desktop" && (
             <div className="flex h-full min-h-0 w-full flex-1 flex-col overflow-hidden">
               <div className="flex h-8 w-full items-center rounded-t-lg bg-slate-100">
-                <div className="ml-6 flex gap-x-2">
+                <div className="ms-6 flex gap-x-2">
                   <div className="size-3 rounded-full bg-red-500"></div>
                   <div className="size-3 rounded-full bg-amber-500"></div>
                   <button
@@ -364,7 +364,7 @@ export const PreviewSurvey = ({
                         : t("workspace.surveys.edit.expand_preview")
                     }></button>
                 </div>
-                <div className="ml-4 flex w-full justify-between font-mono text-sm text-slate-400">
+                <div className="ms-4 flex w-full justify-between font-mono text-sm text-slate-400">
                   <p>
                     {previewType === "modal" ? t("workspace.surveys.edit.your_web_app") : t("common.preview")}
                   </p>
@@ -380,14 +380,14 @@ export const PreviewSurvey = ({
                     )}
                     {isFullScreenPreview ? (
                       <ShrinkIcon
-                        className="mr-1 size-[22px] cursor-pointer rounded-md bg-white p-1 text-slate-500 hover:text-slate-700"
+                        className="me-1 size-[22px] cursor-pointer rounded-md bg-white p-1 text-slate-500 hover:text-slate-700"
                         onClick={() => {
                           setIsFullScreenPreview(false);
                         }}
                       />
                     ) : (
                       <ExpandIcon
-                        className="mr-1 size-[22px] cursor-pointer rounded-md bg-white p-1 text-slate-500 hover:text-slate-700"
+                        className="me-1 size-[22px] cursor-pointer rounded-md bg-white p-1 text-slate-500 hover:text-slate-700"
                         onClick={() => {
                           setIsFullScreenPreview(true);
                         }}
@@ -440,7 +440,7 @@ export const PreviewSurvey = ({
                         : "h-full items-center"
                     )}>
                     {!styling.isLogoHidden && !isCardless && (
-                      <div className="absolute top-5 left-5">
+                      <div className="absolute start-5 top-5">
                         <ClientLogo
                           workspaceLogo={workspace.logo}
                           workspaceId={workspace.id}
@@ -530,7 +530,7 @@ const LanguageSelector = ({
       <DropdownMenuTrigger asChild>
         <button
           type="button"
-          className="mr-1 flex size-[22px] cursor-pointer items-center justify-center rounded-md bg-white p-1 text-slate-500 hover:text-slate-700"
+          className="me-1 flex size-[22px] cursor-pointer items-center justify-center rounded-md bg-white p-1 text-slate-500 hover:text-slate-700"
           aria-label="Change preview language">
           <GlobeIcon className="h-full w-full" />
         </button>

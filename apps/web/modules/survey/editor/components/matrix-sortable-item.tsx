@@ -79,7 +79,7 @@ export const MatrixSortableItem = ({
             <Button
               variant="ghost"
               size="icon"
-              className="ml-2"
+              className="ms-2"
               onClick={(e) => {
                 e.preventDefault();
                 onDelete(index);

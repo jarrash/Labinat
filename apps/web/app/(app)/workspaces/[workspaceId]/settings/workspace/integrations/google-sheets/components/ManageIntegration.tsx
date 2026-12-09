@@ -85,8 +85,8 @@ export const ManageIntegration = ({
         </Alert>
       )}
       <div className="flex w-full justify-end gap-x-2">
-        <div className="mr-6 flex items-center">
-          <span className="mr-4 size-4 rounded-full bg-green-600"></span>
+        <div className="me-6 flex items-center">
+          <span className="me-4 size-4 rounded-full bg-green-600"></span>
           <span className="text-slate-500">
             {t("workspace.integrations.connected_with_email", {
               email: googleSheetIntegration.config.email,
@@ -97,7 +97,7 @@ export const ManageIntegration = ({
           <Tooltip>
             <TooltipTrigger asChild>
               <Button variant="outline" onClick={handleGoogleAuthorization}>
-                <RefreshCcwIcon className="mr-2 size-4" />
+                <RefreshCcwIcon className="me-2 size-4" />
                 {t("workspace.integrations.google_sheets.reconnect_button")}
               </Button>
             </TooltipTrigger>
@@ -121,7 +121,7 @@ export const ManageIntegration = ({
       ) : (
         <div className="mt-4 flex w-full flex-col items-center justify-center">
           <div className="mt-6 w-full rounded-lg border border-slate-200">
-            <div className="grid h-12 grid-cols-8 content-center rounded-lg bg-slate-100 text-left text-sm font-semibold text-slate-900">
+            <div className="grid h-12 grid-cols-8 content-center rounded-lg bg-slate-100 text-start text-sm font-semibold text-slate-900">
               <div className="col-span-2 hidden text-center sm:block">{t("common.survey")}</div>
               <div className="col-span-2 hidden text-center sm:block">
                 {t("workspace.integrations.google_sheets.google_sheet_name")}

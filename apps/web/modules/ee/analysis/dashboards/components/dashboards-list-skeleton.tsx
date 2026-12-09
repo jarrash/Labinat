@@ -4,7 +4,7 @@ const SkeletonRow = () => {
   return (
     <div className="grid h-12 w-full animate-pulse grid-cols-8 content-center">
       <div className="col-span-7 grid grid-cols-7 content-center p-2">
-        <div className="col-span-3 flex items-center gap-4 pl-6">
+        <div className="col-span-3 flex items-center gap-4 ps-6">
           <div className="size-5 rounded-sm bg-gray-200" />
           <div className="h-4 w-36 rounded-sm bg-gray-200" />
         </div>
@@ -33,8 +33,8 @@ interface DashboardsListSkeletonProps {
 export const DashboardsListSkeleton = ({ columnHeaders }: Readonly<DashboardsListSkeletonProps>) => {
   return (
     <div className="rounded-xl border border-slate-200 bg-white shadow-xs">
-      <div className="grid h-12 grid-cols-8 content-center border-b text-left text-sm font-semibold text-slate-900">
-        <div className="col-span-3 pl-6">{columnHeaders[0]}</div>
+      <div className="grid h-12 grid-cols-8 content-center border-b text-start text-sm font-semibold text-slate-900">
+        <div className="col-span-3 ps-6">{columnHeaders[0]}</div>
         <div className="col-span-1 hidden text-center sm:block">{columnHeaders[1]}</div>
         <div className="col-span-1 hidden text-center sm:block">{columnHeaders[2]}</div>
         <div className="col-span-1 hidden text-center sm:block">{columnHeaders[3]}</div>

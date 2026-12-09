@@ -54,7 +54,7 @@ export const SamlButton = ({ returnToUrl, lastUsed, source }: Readonly<SamlButto
       {t("auth.continue_with_saml")}
 
       <LockIcon />
-      {lastUsed && <span className="absolute right-3 text-xs opacity-50">{t("auth.last_used")}</span>}
+      {lastUsed && <span className="absolute end-3 text-xs opacity-50">{t("auth.last_used")}</span>}
     </Button>
   );
 };

@@ -72,11 +72,11 @@ export const WebhookRowData = ({ webhook, surveys }: { webhook: Webhook; surveys
 
   return (
     <div className="mt-2 grid h-auto grid-cols-12 content-center rounded-lg py-2 hover:bg-slate-100">
-      <div className="col-span-3 flex items-center truncate pl-6 text-sm">
+      <div className="col-span-3 flex items-center truncate ps-6 text-sm">
         <div className="flex items-center">
-          <div className="text-left">
+          <div className="text-start">
             {webhook.name ? (
-              <div className="text-left">
+              <div className="text-start">
                 <div className="font-medium text-slate-900">{webhook.name}</div>
                 <div className="text-xs text-slate-400">{webhook.url}</div>
               </div>
@@ -95,7 +95,7 @@ export const WebhookRowData = ({ webhook, surveys }: { webhook: Webhook; surveys
       <div className="col-span-2 my-auto text-center text-sm text-slate-800">
         {renderSelectedTriggersText(webhook, t)}
       </div>
-      <div className="col-span-2 my-auto whitespace-nowrap text-center text-sm text-slate-500">
+      <div className="col-span-2 my-auto text-center text-sm whitespace-nowrap text-slate-500">
         {timeSince(webhook.updatedAt.toString(), locale)}
       </div>
       <div className="text-center"></div>

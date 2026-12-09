@@ -113,7 +113,7 @@ export function EditMembershipRole({
             loading={loading}
             size="sm"
             variant="secondary">
-            <span className="ml-1 capitalize">{memberRole}</span>
+            <span className="ms-1 capitalize">{memberRole}</span>
             <ChevronDownIcon className="size-4" />
           </Button>
         </DropdownMenuTrigger>

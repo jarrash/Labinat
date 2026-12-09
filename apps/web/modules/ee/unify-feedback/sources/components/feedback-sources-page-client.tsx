@@ -246,7 +246,7 @@ export function FeedbackSourcesSection({
         cta={
           isReadOnly ? undefined : (
             <Button size="sm" onClick={() => setIsCreateModalOpen(true)}>
-              <PlusIcon className="mr-2 size-4" />
+              <PlusIcon className="me-2 size-4" />
               {t("workspace.unify.add_feedback_source")}
             </Button>
           )

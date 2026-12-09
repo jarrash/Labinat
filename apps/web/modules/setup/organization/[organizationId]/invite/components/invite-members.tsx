@@ -100,7 +100,7 @@ export const InviteMembers = ({ IS_SMTP_CONFIGURED, organizationId }: InviteMemb
                             isInvalid={Boolean(error?.message)}
                           />
                         </div>
-                        {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                        {error?.message && <FormError className="text-start">{error.message}</FormError>}
                       </div>
                     </FormControl>
                   </FormItem>
@@ -121,7 +121,7 @@ export const InviteMembers = ({ IS_SMTP_CONFIGURED, organizationId }: InviteMemb
                             isInvalid={Boolean(error?.message)}
                           />
                         </div>
-                        {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                        {error?.message && <FormError className="text-start">{error.message}</FormError>}
                       </div>
                     </FormControl>
                   </FormItem>

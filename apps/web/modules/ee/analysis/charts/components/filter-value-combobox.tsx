@@ -172,7 +172,7 @@ export function FilterValueCombobox({
                         setOpen(false);
                       }}>
                       <CheckIcon
-                        className={cn("mr-2 size-4", value === item ? "opacity-100" : "opacity-0")}
+                        className={cn("me-2 size-4", value === item ? "opacity-100" : "opacity-0")}
                       />
                       <span className="truncate" title={item}>
                         {item}

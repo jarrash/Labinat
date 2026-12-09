@@ -53,8 +53,8 @@ export const Template = ({
   const cardContent = (
     <>
       <TemplateTags template={template} selectedFilter={selectedFilter} />
-      <h3 className="text-md mt-3 mb-1 text-left font-bold text-slate-700">{template.name}</h3>
-      <p className="text-left text-xs text-slate-600">{template.description}</p>
+      <h3 className="text-md mt-3 mb-1 text-start font-bold text-slate-700">{template.name}</h3>
+      <p className="text-start text-xs text-slate-600">{template.description}</p>
       {showCreateSurveyButton && (
         <div className="flex justify-start">
           <Button

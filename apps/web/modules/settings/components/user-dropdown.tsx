@@ -68,7 +68,7 @@ export const UserDropdown = ({
   ];
 
   const triggerClasses = cn(
-    "w-full border-t px-3 py-3 text-left transition-colors duration-200 hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-500 focus-visible:ring-inset",
+    "w-full border-t px-3 py-3 text-start transition-colors duration-200 hover:bg-slate-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-500 focus-visible:ring-inset",
     isCollapsed ? "flex items-center justify-center" : "",
     className
   );
@@ -115,7 +115,7 @@ export const UserDropdown = ({
             key={link.label}
             rel={link.target === "_blank" ? "noopener noreferrer" : undefined}>
             <DropdownMenuItem>
-              <link.icon className="mr-2 size-4" strokeWidth={1.5} />
+              <link.icon className="me-2 size-4" strokeWidth={1.5} />
               {link.label}
             </DropdownMenuItem>
           </Link>
@@ -124,12 +124,12 @@ export const UserDropdown = ({
           <>
             <DropdownMenuItem
               onClick={() => formbricks.track("whats_new_clicked").catch(() => undefined)}
-              icon={<MegaphoneIcon className="mr-2 size-4" strokeWidth={1.5} />}>
+              icon={<MegaphoneIcon className="me-2 size-4" strokeWidth={1.5} />}>
               {t("common.whats_new")}
             </DropdownMenuItem>
             <DropdownMenuItem
               onClick={() => formbricks.track("share_feedback_clicked").catch(() => undefined)}
-              icon={<MessageSquareTextIcon className="mr-2 size-4" strokeWidth={1.5} />}>
+              icon={<MessageSquareTextIcon className="me-2 size-4" strokeWidth={1.5} />}>
               {t("common.share_feedback")}
             </DropdownMenuItem>
           </>
@@ -147,7 +147,7 @@ export const UserDropdown = ({
             });
             router.push(route?.url || loginUrl);
           }}
-          icon={<LogOutIcon className="mr-2 size-4" strokeWidth={1.5} />}>
+          icon={<LogOutIcon className="me-2 size-4" strokeWidth={1.5} />}>
           {t("common.logout")}
         </DropdownMenuItem>
       </DropdownMenuContent>

@@ -248,7 +248,7 @@ export const PersonalLinksTab = ({
             disabled={isButtonDisabled}
             loading={isGenerating}
             className="w-fit">
-            <DownloadIcon className="mr-2 size-4" />
+            <DownloadIcon className="me-2 size-4" />
             {buttonText}
           </Button>
         </div>

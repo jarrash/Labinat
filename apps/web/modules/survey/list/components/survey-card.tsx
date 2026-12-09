@@ -62,7 +62,7 @@ export const SurveyCard = ({
   const CardBody = (
     <div
       className={cn(
-        "grid w-full grid-cols-8 place-items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 pr-8 shadow-xs transition-colors ease-in-out",
+        "grid w-full grid-cols-8 place-items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 pe-8 shadow-xs transition-colors ease-in-out",
         !isDraftAndReadOnly && "hover:border-slate-400"
       )}>
       <div className="col-span-2 flex max-w-full items-center justify-self-start text-sm font-medium text-slate-900">
@@ -70,7 +70,7 @@ export const SurveyCard = ({
       </div>
       <div
         className={cn(
-          "col-span-1 flex w-fit items-center gap-2 rounded-full py-1 pr-2 pl-1 text-sm whitespace-nowrap text-slate-800",
+          "col-span-1 flex w-fit items-center gap-2 rounded-full py-1 ps-1 pe-2 text-sm whitespace-nowrap text-slate-800",
           survey.status === "inProgress" && "bg-emerald-50",
           survey.status === "completed" && "bg-slate-200",
           survey.status === "draft" && "bg-slate-100",
@@ -105,7 +105,7 @@ export const SurveyCard = ({
           {CardBody}
         </Link>
       )}
-      <div className="absolute top-3.5 right-3">
+      <div className="absolute end-3 top-3.5">
         <SurveyDropDownMenu
           survey={survey}
           key={`surveys-${survey.id}`}

@@ -43,7 +43,7 @@ export const MatrixElementSummary = ({ elementSummary, survey, setFilter }: Matr
       <ElementSummaryHeader elementSummary={elementSummary} survey={survey} />
       <div className="overflow-x-auto p-6">
         {/* Summary Table  */}
-        <table className="mx-auto border-collapse cursor-default text-left">
+        <table className="mx-auto border-collapse cursor-default text-start">
           <thead>
             <tr>
               <th className="p-4 pt-0 pb-3 font-medium text-slate-400 dark:border-slate-600 dark:text-slate-200"></th>

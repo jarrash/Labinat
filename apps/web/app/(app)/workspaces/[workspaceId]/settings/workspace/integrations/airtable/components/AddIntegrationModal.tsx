@@ -78,7 +78,7 @@ const ElementCheckbox = ({
           checked={field.value?.includes(element.id)}
           onCheckedChange={(checked) => (checked ? addElement() : removeElement())}
         />
-        <span className="ml-2">
+        <span className="ms-2">
           {getTextContent(recallToHeadline(element.headline, selectedSurvey, false, "default")["default"])}
         </span>
       </label>
@@ -145,7 +145,7 @@ const renderElementSelection = ({
       <div>
         <Label htmlFor="Surveys">{t("common.questions")}</Label>
         <div className="mt-1 max-h-[15vh] overflow-y-auto rounded-lg border border-slate-200">
-          <div className="grid content-center rounded-lg bg-slate-50 p-3 text-left text-sm text-slate-900">
+          <div className="grid content-center rounded-lg bg-slate-50 p-3 text-start text-sm text-slate-900">
             {elements.map((element) => (
               <Controller
                 key={element.id}

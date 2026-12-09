@@ -97,7 +97,7 @@ export const HowToSendCard = ({ localSurvey, setLocalSurvey, appSetupCompleted }
         className="h-full w-full cursor-pointer"
         id="howToSendCardTrigger">
         <div className="inline-flex px-4 py-4">
-          <div className="flex items-center pr-5 pl-2">
+          <div className="flex items-center ps-2 pe-5">
             <CheckIcon
               strokeWidth={3}
               className="size-7 rounded-full border border-green-300 bg-green-100 p-1.5 text-green-600"
@@ -149,7 +149,7 @@ export const HowToSendCard = ({ localSurvey, setLocalSurvey, appSetupCompleted }
                     disabled={option.comingSoon}
                   />
                   <div className="inline-flex items-center">
-                    <option.icon className="mr-4 size-8 text-slate-500" />
+                    <option.icon className="me-4 size-8 text-slate-500" />
                     <div>
                       <div className="inline-flex items-center">
                         <p
@@ -163,7 +163,7 @@ export const HowToSendCard = ({ localSurvey, setLocalSurvey, appSetupCompleted }
                           <Badge
                             size="normal"
                             type="success"
-                            className="ml-2"
+                            className="ms-2"
                             text={t("workspace.settings.enterprise.coming_soon")}
                           />
                         )}

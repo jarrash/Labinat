@@ -37,11 +37,11 @@ export const DropdownSelector = ({
               type="button"
               className="flex h-10 w-full rounded-md border border-slate-300 bg-transparent px-3 py-2 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-hidden disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-500 dark:text-slate-300">
               <span className="flex w-4/5 flex-1">
-                <span className="w-full truncate text-left">
+                <span className="w-full truncate text-start">
                   {selectedItem ? selectedItem.name || placeholder || label : `${placeholder || label}`}
                 </span>
               </span>
-              <span className="flex h-full items-center border-l pl-3">
+              <span className="flex h-full items-center border-s ps-3">
                 <ChevronDownIcon className="size-4 text-slate-500" />
               </span>
             </button>

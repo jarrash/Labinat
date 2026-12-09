@@ -63,7 +63,7 @@ export const ForgotPasswordForm = () => {
                       className="block w-full rounded-md border-slate-300 shadow-xs focus:border-brand-dark focus:ring-brand-dark sm:text-sm"
                     />
                   </FormControl>
-                  {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                  {error?.message && <FormError className="text-start">{error.message}</FormError>}
                 </FormItem>
               )}
             />

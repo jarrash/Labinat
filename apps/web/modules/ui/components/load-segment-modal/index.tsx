@@ -97,7 +97,7 @@ const SegmentDetail = ({
           <Loader2 className="size-6 animate-spin" />
         </div>
       )}
-      <div className="col-span-3 flex items-center pl-6 text-sm">
+      <div className="col-span-3 flex items-center ps-6 text-sm">
         <div className="flex items-center gap-4">
           <div className="ph-no-capture size-8 shrink-0 text-slate-700">
             <UsersIcon className="size-5" />
@@ -171,8 +171,8 @@ export const LoadSegmentModal = ({
           ) : (
             <div className="flex flex-col">
               <div>
-                <div className="grid h-12 grid-cols-5 content-center rounded-lg bg-slate-100 text-left text-sm font-semibold text-slate-900">
-                  <div className="col-span-3 pl-6">{t("common.segment")}</div>
+                <div className="grid h-12 grid-cols-5 content-center rounded-lg bg-slate-100 text-start text-sm font-semibold text-slate-900">
+                  <div className="col-span-3 ps-6">{t("common.segment")}</div>
                   <div className="col-span-1 hidden text-center sm:block">{t("common.updated_at")}</div>
                   <div className="col-span-1 hidden text-center sm:block">{t("common.created_at")}</div>
                 </div>

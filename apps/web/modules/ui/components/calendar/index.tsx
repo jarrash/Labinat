@@ -21,13 +21,13 @@ export const Calendar = ({ className, classNames, showOutsideDays = true, ...pro
         nav_button: cn(
           "hover:text-slate-700 hover:bg-slate-200 flex justify-center items-center rounded-md transition-colors duration-150 ease-in-out h-7 w-7 bg-transparent p-0 opacity-50 hover:opacity-100"
         ),
-        nav_button_previous: "absolute left-1",
-        nav_button_next: "absolute right-1",
+        nav_button_previous: "absolute start-1",
+        nav_button_next: "absolute end-1",
         table: "w-full border-collapse space-y-1",
         head_row: "flex",
         head_cell: "text-slate-500 rounded-md w-9 font-normal text-[0.8rem]",
         row: "flex w-full mt-2",
-        cell: "text-center text-sm p-0 relative has-aria-[selected]:bg-slate-200 first:has-aria-[selected]:rounded-l-md last:has-aria-[selected]:rounded-r-md focus-within:relative focus-within:z-20",
+        cell: "text-center text-sm p-0 relative has-aria-[selected]:bg-slate-200 first:has-aria-[selected]:rounded-s-md last:has-aria-[selected]:rounded-e-md focus-within:relative focus-within:z-20",
         day: cn(
           "hover:bg-slate-200 rounded-md p-0",
           "h-9 w-9 p-0 font-normal aria-selected:opacity-100 text-center"

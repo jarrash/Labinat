@@ -58,7 +58,7 @@ export const FormStylingSettings = ({
         )}>
         <div className="inline-flex px-4 py-4">
           {!isSettingsPage && (
-            <div className="flex items-center pr-5 pl-2">
+            <div className="flex items-center ps-2 pe-5">
               <CheckIcon
                 strokeWidth={3}
                 className="size-7 rounded-full border border-green-300 bg-green-100 p-1.5 text-green-600"
@@ -95,7 +95,7 @@ export const FormStylingSettings = ({
                 className="h-10 justify-center gap-1"
                 onClick={onSuggestColorsClick}
                 disabled={disabled || !onSuggestColorsClick}>
-                <SparklesIcon className="mr-2 size-4" />
+                <SparklesIcon className="me-2 size-4" />
                 {t("workspace.look.suggest_colors")}
               </Button>
             </div>

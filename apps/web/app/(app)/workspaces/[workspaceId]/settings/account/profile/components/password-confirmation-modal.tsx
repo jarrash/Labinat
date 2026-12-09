@@ -102,7 +102,7 @@ export const PasswordConfirmationModal = ({
                             value={field.value}
                             onChange={(password) => field.onChange(password)}
                           />
-                          {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                          {error?.message && <FormError className="text-start">{error.message}</FormError>}
                         </div>
                       </FormControl>
                     </FormItem>

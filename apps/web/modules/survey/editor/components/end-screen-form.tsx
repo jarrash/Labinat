@@ -103,7 +103,7 @@ export const EndScreenForm = ({
                 _forceUpdate: true,
               });
             }}>
-            <PlusIcon className="mr-1 size-4" />
+            <PlusIcon className="me-1 size-4" />
             {t("workspace.surveys.edit.add_description")}
           </Button>
         )}
@@ -126,7 +126,7 @@ export const EndScreenForm = ({
             }}
           />
           <Label htmlFor="showButton" className="cursor-pointer">
-            <div className="ml-2">
+            <div className="ms-2">
               <h3 className="text-sm font-semibold text-slate-700">
                 {t("workspace.surveys.edit.show_button")}
               </h3>
@@ -179,7 +179,7 @@ export const EndScreenForm = ({
                       <div className="group relative">
                         {/* The highlight container is absolutely positioned behind the input */}
                         <div
-                          className={`no-scrollbar absolute top-0 z-0 mt-0.5 flex h-10 w-full overflow-scroll whitespace-nowrap px-3 py-2 text-center text-sm text-transparent`}
+                          className={`absolute top-0 z-0 mt-0.5 flex h-10 w-full no-scrollbar overflow-scroll px-3 py-2 text-center text-sm whitespace-nowrap text-transparent`}
                           dir="auto"
                           key={highlightedJSX.toString()}>
                           {highlightedJSX}

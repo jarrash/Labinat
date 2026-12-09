@@ -37,7 +37,7 @@ export const TriggerCheckboxGroup: React.FC<TriggerCheckboxGroupProps> = ({
   ];
   return (
     <div className="mt-1 rounded-lg border border-slate-200">
-      <div className="grid content-center rounded-lg bg-slate-50 p-3 text-left text-sm text-slate-900">
+      <div className="grid content-center rounded-lg bg-slate-50 p-3 text-start text-sm text-slate-900">
         {triggers.map((trigger) => (
           <div key={trigger.value} className="my-1 flex items-center gap-x-2">
             <label
@@ -58,7 +58,7 @@ export const TriggerCheckboxGroup: React.FC<TriggerCheckboxGroupProps> = ({
                 }}
                 disabled={!allowChanges}
               />
-              <span className="ml-2">{trigger.title}</span>
+              <span className="ms-2">{trigger.title}</span>
             </label>
           </div>
         ))}

@@ -74,7 +74,7 @@ export const SwitcherDropdownBody = ({
   return (
     <>
       <div className="px-2 py-1.5 text-sm font-medium text-slate-500">
-        <Icon className="mr-2 inline size-4" strokeWidth={1.5} />
+        <Icon className="me-2 inline size-4" strokeWidth={1.5} />
         {headerLabel}
       </div>
       {isLoading && (
@@ -113,7 +113,7 @@ export const SwitcherDropdownBody = ({
         <>
           <DropdownMenuSeparator />
           <DropdownMenuCheckboxItem onClick={goToSettings} className="cursor-pointer">
-            <SettingsIcon className="mr-2 size-4" strokeWidth={1.5} />
+            <SettingsIcon className="me-2 size-4" strokeWidth={1.5} />
             {t("common.settings")}
           </DropdownMenuCheckboxItem>
         </>

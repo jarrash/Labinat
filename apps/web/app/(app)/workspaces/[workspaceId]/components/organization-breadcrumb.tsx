@@ -120,7 +120,7 @@ export const OrganizationBreadcrumb = ({
                   handleSettingChange(`/organizations/${currentOrganizationId}/settings/general`)
                 }
                 className="cursor-pointer">
-                <SettingsIcon className="mr-2 size-4" />
+                <SettingsIcon className="me-2 size-4" />
                 {t("common.settings")}
               </DropdownMenuCheckboxItem>
             </>

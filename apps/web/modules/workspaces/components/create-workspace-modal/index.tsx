@@ -136,7 +136,7 @@ export const CreateWorkspaceModal = ({
                     <FormControl>
                       <Input {...field} placeholder={t("common.workspace_name_placeholder")} autoFocus />
                     </FormControl>
-                    {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                    {error?.message && <FormError className="text-start">{error.message}</FormError>}
                   </FormItem>
                 )}
               />
@@ -156,7 +156,7 @@ export const CreateWorkspaceModal = ({
                           placeholder={t("common.select_teams")}
                         />
                       </FormControl>
-                      {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                      {error?.message && <FormError className="text-start">{error.message}</FormError>}
                     </FormItem>
                   )}
                 />

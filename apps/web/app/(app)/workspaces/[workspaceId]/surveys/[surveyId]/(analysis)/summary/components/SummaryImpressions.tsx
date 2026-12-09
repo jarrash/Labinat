@@ -74,7 +74,7 @@ export const SummaryImpressions = ({
             <div
               key={display.id}
               className="grid grid-cols-4 items-center border-b border-slate-100 py-2 text-xs text-slate-800 last:border-transparent md:text-sm">
-              <div className="col-span-2 pl-4 md:pl-6">
+              <div className="col-span-2 ps-4 md:ps-6">
                 {display.contact ? (
                   <Link
                     className="ph-no-capture break-all text-slate-600 hover:underline"

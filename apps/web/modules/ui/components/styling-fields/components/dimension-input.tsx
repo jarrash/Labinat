@@ -58,7 +58,7 @@ export const DimensionInput = ({ form, name, label, description, placeholder }: 
                   field.onChange(unit === "px" ? newVal : `${newVal}${unit}`);
                 }}
                 placeholder={placeholder}
-                className="flex-1 rounded-r-none border-0 shadow-none focus:ring-0 focus:ring-offset-0"
+                className="flex-1 rounded-e-none border-0 shadow-none focus:ring-0 focus:ring-offset-0"
               />
               <Select
                 value={unit}
@@ -70,7 +70,7 @@ export const DimensionInput = ({ form, name, label, description, placeholder }: 
                     field.onChange(`${currentVal}${newUnit}`);
                   }
                 }}>
-                <SelectTrigger className="h-full w-[70px] rounded-l-none border-0 border-l border-slate-300 text-sm font-medium shadow-none focus:ring-0 focus:ring-offset-0">
+                <SelectTrigger className="h-full w-[70px] rounded-s-none border-0 border-s border-slate-300 text-sm font-medium shadow-none focus:ring-0 focus:ring-offset-0">
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>

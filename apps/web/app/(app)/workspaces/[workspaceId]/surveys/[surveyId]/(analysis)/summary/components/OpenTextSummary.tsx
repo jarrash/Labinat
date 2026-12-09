@@ -82,7 +82,7 @@ export const OpenTextSummary = ({
                         <div className="hidden md:flex">
                           <PersonAvatar personId={response.contact.id} />
                         </div>
-                        <p className="ph-no-capture break-all text-slate-600 group-hover:underline md:ml-2">
+                        <p className="ph-no-capture break-all text-slate-600 group-hover:underline md:ms-2">
                           {getContactIdentifier(response.contact, response.contactAttributes)}
                         </p>
                       </Link>
@@ -91,7 +91,7 @@ export const OpenTextSummary = ({
                         <div className="hidden md:flex">
                           <PersonAvatar personId="anonymous" />
                         </div>
-                        <p className="break-normal text-slate-600 md:ml-2">{t("common.anonymous")}</p>
+                        <p className="break-normal text-slate-600 md:ms-2">{t("common.anonymous")}</p>
                       </div>
                     )}
                   </TableCell>

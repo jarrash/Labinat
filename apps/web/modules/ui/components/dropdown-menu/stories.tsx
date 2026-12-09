@@ -180,7 +180,7 @@ const renderDropdownMenu = (args: StoryProps) => {
               return (
                 <DropdownMenuRadioItem value={label} key={label}>
                   {IconComponent ? <IconComponent className="size-4" /> : undefined}
-                  <span className="ml-2">{label}</span>
+                  <span className="ms-2">{label}</span>
                 </DropdownMenuRadioItem>
               );
             })}
@@ -215,7 +215,7 @@ const renderDropdownMenu = (args: StoryProps) => {
                       checked={index === 0}
                       className={isDestructive ? "text-red-600 focus:text-red-600" : undefined}>
                       {IconComponent ? <IconComponent className="size-4" /> : undefined}
-                      <span className="ml-2">{label}</span>
+                      <span className="ms-2">{label}</span>
                     </DropdownMenuCheckboxItem>
                   )}
                 </div>

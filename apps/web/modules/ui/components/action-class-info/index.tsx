@@ -9,7 +9,7 @@ interface ActionClassInfoProps {
 }
 
 const InfoItem = ({ children }: { children: React.ReactNode }) => (
-  <span className="mr-1 border-l border-slate-400 pl-1 first:border-l-0 first:pl-0">{children}</span>
+  <span className="me-1 border-s border-slate-400 ps-1 first:border-s-0 first:ps-0">{children}</span>
 );
 
 export const ActionClassInfo = ({ actionClass, className = "" }: ActionClassInfoProps) => {
@@ -45,7 +45,7 @@ export const ActionClassInfo = ({ actionClass, className = "" }: ActionClassInfo
 
   return (
     <div className={`mt-1 text-xs text-slate-500 ${className}`}>
-      {actionClass.description && <span className="mr-1">{actionClass.description}</span>}
+      {actionClass.description && <span className="me-1">{actionClass.description}</span>}
 
       {actionClass.type === "code" && (
         <InfoItem>

@@ -42,7 +42,7 @@ export const WebhookOverviewTab = ({ webhook, surveys, locale }: ActivityTabProp
   const { t } = useTranslation();
   return (
     <div className="grid grid-cols-3 pb-2">
-      <div className="col-span-2 space-y-4 pr-6">
+      <div className="col-span-2 space-y-4 pe-6">
         <div>
           <Label className="text-slate-500">{t("common.name")}</Label>
           <p className="truncate text-sm text-slate-900">{webhook.name ? webhook.name : "-"}</p>
@@ -52,7 +52,7 @@ export const WebhookOverviewTab = ({ webhook, surveys, locale }: ActivityTabProp
           <Label className="text-slate-500">
             {t("workspace.integrations.webhooks.created_by_third_party")}
           </Label>
-          <p className="text-sm capitalize text-slate-900">
+          <p className="text-sm text-slate-900 capitalize">
             {webhook.source === "user" ? "No" : webhook.source}
           </p>
         </div>

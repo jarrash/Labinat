@@ -116,7 +116,7 @@ export const ViewPermissionModal = ({
                                 type="button"
                                 className="flex h-10 w-full rounded-md border border-slate-300 bg-transparent px-3 py-2 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-hidden">
                                 <span className="flex w-4/5 flex-1">
-                                  <span className="w-full truncate text-left">
+                                  <span className="w-full truncate text-start">
                                     {getWorkspaceName(permission.workspaceId)}
                                   </span>
                                 </span>
@@ -133,7 +133,7 @@ export const ViewPermissionModal = ({
                                 type="button"
                                 className="flex h-10 w-full rounded-md border border-slate-300 bg-transparent px-3 py-2 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-hidden">
                                 <span className="flex w-4/5 flex-1">
-                                  <span className="w-full truncate text-left capitalize">
+                                  <span className="w-full truncate text-start capitalize">
                                     {permission.permission}
                                   </span>
                                 </span>

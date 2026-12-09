@@ -25,7 +25,7 @@ export const SurveyCheckboxGroup: React.FC<SurveyCheckboxGroupProps> = ({
   const { t } = useTranslation();
   return (
     <div className="mt-1 max-h-[15vh] overflow-y-auto rounded-lg border border-slate-200">
-      <div className="grid content-center rounded-lg bg-slate-50 p-3 text-left text-sm text-slate-900">
+      <div className="grid content-center rounded-lg bg-slate-50 p-3 text-start text-sm text-slate-900">
         <div className="my-1 flex items-center gap-x-2">
           <label
             htmlFor="allSurveys"
@@ -41,7 +41,7 @@ export const SurveyCheckboxGroup: React.FC<SurveyCheckboxGroupProps> = ({
               onCheckedChange={onSelectAllSurveys}
               disabled={!allowChanges}
             />
-            <span className="ml-2">{t("workspace.integrations.webhooks.all_current_and_new_surveys")}</span>
+            <span className="ms-2">{t("workspace.integrations.webhooks.all_current_and_new_surveys")}</span>
           </label>
         </div>
         {surveys.map((survey) => (
@@ -64,7 +64,7 @@ export const SurveyCheckboxGroup: React.FC<SurveyCheckboxGroupProps> = ({
                   }
                 }}
               />
-              <span className="ml-2">{survey.name}</span>
+              <span className="ms-2">{survey.name}</span>
             </label>
           </div>
         ))}
