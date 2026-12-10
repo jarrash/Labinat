@@ -362,7 +362,7 @@ function AttributeSegmentFilter({
         />
 
         {valueError ? (
-          <p className="absolute right-2 -mt-1 rounded-md bg-white px-2 text-xs text-red-500">{valueError}</p>
+          <p className="absolute end-2 -mt-1 rounded-md bg-white px-2 text-xs text-red-500">{valueError}</p>
         ) : null}
       </div>
     );
@@ -386,7 +386,7 @@ function AttributeSegmentFilter({
         }}
         value={attrKeyValue}>
         <SelectTrigger
-          className="flex w-auto items-center justify-center whitespace-nowrap bg-white"
+          className="flex w-auto items-center justify-center bg-white whitespace-nowrap"
           hideArrow>
           <SelectValue>
             <div className="flex items-center gap-2">
@@ -553,7 +553,7 @@ function PersonSegmentFilter({
         }}
         value={personIdentifier}>
         <SelectTrigger
-          className="flex w-auto items-center justify-center whitespace-nowrap bg-white"
+          className="flex w-auto items-center justify-center bg-white whitespace-nowrap"
           hideArrow>
           <SelectValue>
             <div className="flex items-center gap-1 lowercase">
@@ -604,9 +604,7 @@ function PersonSegmentFilter({
           />
 
           {valueError ? (
-            <p className="absolute right-2 -mt-1 rounded-md bg-white px-2 text-xs text-red-500">
-              {valueError}
-            </p>
+            <p className="absolute end-2 -mt-1 rounded-md bg-white px-2 text-xs text-red-500">{valueError}</p>
           ) : null}
         </div>
       )}
@@ -705,7 +703,7 @@ function SegmentSegmentFilter({
         }}
         value={currentSegment?.id}>
         <SelectTrigger
-          className="flex w-auto items-center justify-center whitespace-nowrap bg-white"
+          className="flex w-auto items-center justify-center bg-white whitespace-nowrap"
           hideArrow>
           <div className="flex items-center gap-1">
             <Users2Icon className="size-4 text-sm" />

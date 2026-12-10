@@ -261,7 +261,7 @@ export const FeedbackDirectorySettingsModal = ({
                       />
                     </FormControl>
                     {error?.message && (
-                      <FormError className="text-left">
+                      <FormError className="text-start">
                         {getTranslatedFeedbackDirectoryError(error.message, t)}
                       </FormError>
                     )}
@@ -294,7 +294,7 @@ export const FeedbackDirectorySettingsModal = ({
                         <p>
                           {t("workspace.settings.feedback_directories.no_unassigned_workspaces_description")}
                         </p>
-                        <ul className="mt-1 list-disc space-y-0.5 pl-4">
+                        <ul className="mt-1 list-disc space-y-0.5 ps-4">
                           {workspaceConflictState.conflictDetails.map((conflict) => (
                             <li key={conflict.workspaceId}>
                               {t("workspace.settings.feedback_directories.workspace_assigned_to_directory", {
@@ -318,7 +318,7 @@ export const FeedbackDirectorySettingsModal = ({
                         <p>
                           {t("workspace.settings.feedback_directories.workspace_removal_blocked_description")}
                         </p>
-                        <ul className="mt-1 list-disc space-y-0.5 pl-4">
+                        <ul className="mt-1 list-disc space-y-0.5 ps-4">
                           {blockedRemovals.map((source) => (
                             <li key={source.id}>
                               {source.name} · {source.workspaceName}{" "}
@@ -424,7 +424,7 @@ export const FeedbackDirectorySettingsModal = ({
                 <p className="text-sm font-medium text-slate-900">
                   {t("workspace.settings.feedback_directories.workspaces_being_added")}
                 </p>
-                <ul className="list-disc space-y-0.5 pl-5 text-sm text-slate-700">
+                <ul className="list-disc space-y-0.5 ps-5 text-sm text-slate-700">
                   {addedWorkspaceIds.map((id) => (
                     <li key={id}>{workspaceNameById.get(id) ?? id}</li>
                   ))}
@@ -435,7 +435,7 @@ export const FeedbackDirectorySettingsModal = ({
                   <p className="text-sm font-medium text-slate-900">
                     {t("workspace.settings.feedback_directories.workspaces_already_linked")}
                   </p>
-                  <ul className="list-disc space-y-0.5 pl-5 text-sm text-slate-700">
+                  <ul className="list-disc space-y-0.5 ps-5 text-sm text-slate-700">
                     {initialWorkspaceIds.map((id) => (
                       <li key={id}>{workspaceNameById.get(id) ?? id}</li>
                     ))}

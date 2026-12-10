@@ -177,7 +177,7 @@ export const ThemeStylingPreviewSurvey = ({
           isCardless ? "h-full min-h-0 flex-1 flex-col items-stretch overflow-hidden" : "h-full items-center"
         )}>
         {!workspace.styling?.isLogoHidden && !isCardless && (
-          <button type="button" className="absolute top-5 left-5" onClick={scrollToEditLogoSection}>
+          <button type="button" className="absolute start-5 top-5" onClick={scrollToEditLogoSection}>
             <ClientLogo
               workspaceLogo={workspace.logo ?? null}
               workspaceId={workspace.id}
@@ -238,12 +238,12 @@ export const ThemeStylingPreviewSurvey = ({
             isAppSurvey ? "bg-slate-200" : "overflow-y-auto bg-white"
           )}>
           <div className="flex h-auto w-full items-center rounded-t-lg bg-slate-100 py-2">
-            <div className="ml-6 flex gap-x-2">
+            <div className="ms-6 flex gap-x-2">
               <div className="size-3 rounded-full bg-red-500"></div>
               <div className="size-3 rounded-full bg-amber-500"></div>
               <div className="size-3 rounded-full bg-emerald-500"></div>
             </div>
-            <div className="ml-4 flex w-full justify-between font-mono text-sm text-slate-400">
+            <div className="ms-4 flex w-full justify-between font-mono text-sm text-slate-400">
               <p>{isAppSurvey ? t("workspace.surveys.edit.your_web_app") : t("common.preview")}</p>
 
               <div className="flex items-center">

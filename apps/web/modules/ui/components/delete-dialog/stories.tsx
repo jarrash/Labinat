@@ -192,7 +192,7 @@ const RenderDeleteDialog = (args: StoryProps) => {
     <div className="mt-4 space-y-2">
       <p className="text-sm text-slate-600">{childrenContent}</p>
       {numberOfListItems > 0 && (
-        <ul className="list-disc pl-4 text-sm text-slate-600">
+        <ul className="list-disc ps-4 text-sm text-slate-600">
           {Array.from({ length: numberOfListItems }, (_, i) => (
             <li key={i}>Related item {i + 1} will also be affected</li>
           ))}

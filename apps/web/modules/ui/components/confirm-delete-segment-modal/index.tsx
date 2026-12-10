@@ -48,7 +48,7 @@ export const ConfirmDeleteSegmentModal = ({
           <DialogBody>
             <div className="space-y-2">
               <p>{t("workspace.segments.cannot_delete_segment_used_in_surveys")}</p>
-              <ol className="my-2 ml-4 list-decimal">
+              <ol className="my-2 ms-4 list-decimal">
                 {allSurveys.map((surveyName) => (
                   <li key={surveyName}>{surveyName}</li>
                 ))}

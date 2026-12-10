@@ -31,7 +31,7 @@ export const LimitsReachedBanner = ({ organization, responseCount }: LimitsReach
                   <div className="shrink-0">
                     <TriangleAlertIcon className="size-6 text-error" aria-hidden="true" />
                   </div>
-                  <div className="ml-3 w-0 flex-1">
+                  <div className="ms-3 w-0 flex-1">
                     <p className="text-base font-medium text-slate-900">{t("common.limits_reached")}</p>
                     <p className="mt-1 text-sm text-slate-500">
                       {isResponseLimitReached
@@ -46,7 +46,7 @@ export const LimitsReachedBanner = ({ organization, responseCount }: LimitsReach
                   </div>
                 </div>
 
-                <div className="absolute top-0 right-0 ml-4 flex shrink-0">
+                <div className="absolute end-0 top-0 ms-4 flex shrink-0">
                   <button
                     type="button"
                     className="inline-flex rounded-md bg-white text-slate-400 hover:text-slate-500 focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:outline-hidden"

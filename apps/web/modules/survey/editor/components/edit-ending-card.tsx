@@ -202,7 +202,7 @@ export const EditEndingCard = ({
         {...attributes}
         className={cn(
           open ? "bg-slate-50" : "",
-          "flex w-10 flex-col items-center justify-between rounded-l-lg border-b border-l border-t py-2 group-aria-expanded:rounded-bl-none",
+          "flex w-10 flex-col items-center justify-between rounded-s-lg border-s border-t border-b py-2 group-aria-expanded:rounded-es-none",
           isInvalid ? "bg-red-400" : "bg-white group-hover:bg-slate-50"
         )}>
         <div className="mt-3 flex w-full justify-center">
@@ -214,17 +214,17 @@ export const EditEndingCard = ({
         </div>
         <button
           type="button"
-          className="opacity-0 transition-all duration-300 hover:cursor-move group-hover:opacity-100">
+          className="opacity-0 transition-all duration-300 group-hover:opacity-100 hover:cursor-move">
           <GripIcon className="size-4" />
         </button>
       </div>
       <Collapsible.Root
         open={open}
         onOpenChange={setOpen}
-        className="flex-1 rounded-r-lg border border-slate-200 transition-all duration-300 ease-in-out">
+        className="flex-1 rounded-e-lg border border-slate-200 transition-all duration-300 ease-in-out">
         <Collapsible.CollapsibleTrigger
           asChild
-          className="flex cursor-pointer justify-between rounded-r-lg p-5 hover:bg-slate-50">
+          className="flex cursor-pointer justify-between rounded-e-lg p-5 hover:bg-slate-50">
           <div>
             <div className="inline-flex">
               <div>

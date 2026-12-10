@@ -142,7 +142,7 @@ export const WorkspaceBreadcrumb = ({
             <span>{workspaceName}</span>
             {isPending && <Loader2 className="size-3 animate-spin" strokeWidth={1.5} />}
             {isEnvironmentBreadcrumbVisible && !isWorkspaceDropdownOpen ? (
-              <ChevronRightIcon className="size-3" strokeWidth={1.5} />
+              <ChevronRightIcon className="size-3 rtl:-scale-x-100" strokeWidth={1.5} />
             ) : (
               <ChevronDownIcon className="size-3" strokeWidth={1.5} />
             )}
@@ -164,9 +164,9 @@ export const WorkspaceBreadcrumb = ({
                   <button
                     type="button"
                     aria-disabled="true"
-                    className="relative flex w-full cursor-not-allowed items-center justify-between rounded-lg py-1.5 pr-2 pl-8 text-sm font-medium text-slate-400 select-none">
+                    className="relative flex w-full cursor-not-allowed items-center justify-between rounded-lg py-1.5 ps-8 pe-2 text-sm font-medium text-slate-400 select-none">
                     <span>{t("common.add_new_workspace")}</span>
-                    <PlusIcon className="ml-2 size-4" strokeWidth={1.5} />
+                    <PlusIcon className="ms-2 size-4" strokeWidth={1.5} />
                   </button>
                 </PopoverTrigger>
                 <PopoverContent className="w-fit max-w-72 px-3 py-2 text-sm text-slate-700">
@@ -180,7 +180,7 @@ export const WorkspaceBreadcrumb = ({
                 onClick={handleAddWorkspace}
                 className="w-full cursor-pointer justify-between">
                 <span>{t("common.add_new_workspace")}</span>
-                <PlusIcon className="ml-2 size-4" strokeWidth={1.5} />
+                <PlusIcon className="ms-2 size-4" strokeWidth={1.5} />
               </DropdownMenuCheckboxItem>
             )}
           </SwitcherDropdownBody>

@@ -499,7 +499,7 @@ export const CreateFeedbackSourceModal = ({
       {showTrigger && (
         <Button onClick={() => onOpenChange(true)} size="sm">
           {t("workspace.unify.add_source")}
-          <PlusIcon className="ml-2 size-4" />
+          <PlusIcon className="ms-2 size-4" />
         </Button>
       )}
 
@@ -736,7 +736,7 @@ export const CreateFeedbackSourceModal = ({
                       !isCsvValid ||
                       !areCsvRequiredFieldsMapped)
                 }>
-                {isCreating && <Loader2Icon className="mr-2 size-4 animate-spin" />}
+                {isCreating && <Loader2Icon className="me-2 size-4 animate-spin" />}
                 {t("workspace.unify.setup_connection")}
               </Button>
             )}

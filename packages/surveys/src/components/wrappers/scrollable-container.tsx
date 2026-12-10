@@ -81,7 +81,7 @@ export const ScrollableContainer = forwardRef<ScrollableContainerHandle, Scrolla
     return (
       <div className="relative">
         {!disableInternalScroll && !isAtTop && (
-          <div className="from-survey-bg absolute top-0 right-2 left-0 z-10 h-4 bg-linear-to-b to-transparent" />
+          <div className="from-survey-bg absolute start-0 end-2 top-0 z-10 h-4 bg-linear-to-b to-transparent" />
         )}
         <div
           ref={containerRef}
@@ -93,7 +93,7 @@ export const ScrollableContainer = forwardRef<ScrollableContainerHandle, Scrolla
         </div>
         {!disableInternalScroll && !isAtBottom && (
           <>
-            <div className="from-survey-bg absolute right-4 bottom-0 left-4 h-4 bg-linear-to-t to-transparent" />
+            <div className="from-survey-bg absolute start-4 end-4 bottom-0 h-4 bg-linear-to-t to-transparent" />
             <button
               type="button"
               onClick={scrollToBottom}

@@ -199,7 +199,7 @@ export const SurveyDropDownMenu = ({
                   className="flex w-full items-center"
                   href={editHref}
                   onClick={survey.responseCount > 0 ? handleEditforActiveSurvey : undefined}>
-                  <SquarePenIcon className="mr-2 size-4" />
+                  <SquarePenIcon className="me-2 size-4" />
                   {t("common.edit")}
                 </Link>
               </DropdownMenuItem>
@@ -215,7 +215,7 @@ export const SurveyDropDownMenu = ({
                     e.preventDefault();
                     void handleDuplicateSurvey();
                   }}>
-                  <CopyIcon className="mr-2 size-4" />
+                  <CopyIcon className="me-2 size-4" />
                   {t("common.duplicate")}
                 </button>
               </DropdownMenuItem>
@@ -279,7 +279,7 @@ export const SurveyDropDownMenu = ({
                     previewUrl.searchParams.set("preview", "true");
                     globalThis.window.open(previewUrl.toString(), "_blank");
                   }}>
-                  <EyeIcon className="mr-2 size-4" />
+                  <EyeIcon className="me-2 size-4" />
                   {t("common.preview")}
                 </button>
               </DropdownMenuItem>
@@ -295,7 +295,7 @@ export const SurveyDropDownMenu = ({
                   )}
                   disabled={isSingleUseEnabled}
                   onClick={handleCopyLink}>
-                  <LinkIcon className="mr-2 size-4" />
+                  <LinkIcon className="me-2 size-4" />
                   {t("common.copy_link")}
                 </button>
               </DropdownMenuItem>
@@ -310,7 +310,7 @@ export const SurveyDropDownMenu = ({
                     setIsDropDownOpen(false);
                     setDeleteDialogOpen(true);
                   }}>
-                  <TrashIcon className="mr-2 size-4" />
+                  <TrashIcon className="me-2 size-4" />
                   {t("common.delete")}
                 </button>
               </DropdownMenuItem>

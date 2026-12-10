@@ -88,7 +88,7 @@ export const CTAElementForm = ({
                 subheader: createI18nString("", surveyLanguageCodes),
               });
             }}>
-            <PlusIcon className="mr-1 size-4" />
+            <PlusIcon className="me-1 size-4" />
             {t("workspace.surveys.edit.add_description")}
           </Button>
         )}
@@ -103,7 +103,7 @@ export const CTAElementForm = ({
           description={t("workspace.surveys.edit.button_external_description")}
           childBorder
           customContainerClass="p-0 mt-4">
-          <div className="flex flex-1 flex-col gap-2 px-4 pb-4 pt-1">
+          <div className="flex flex-1 flex-col gap-2 px-4 pt-1 pb-4">
             <ElementFormInput
               id="ctaButtonLabel"
               value={element.ctaButtonLabel}

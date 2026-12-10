@@ -304,7 +304,7 @@ export const MultipleChoiceElementForm = ({
                 subheader: createI18nString("", surveyLanguageCodes),
               });
             }}>
-            <PlusIcon className="mr-1 size-4" />
+            <PlusIcon className="me-1 size-4" />
             {t("workspace.surveys.edit.add_description")}
           </Button>
         )}
@@ -342,7 +342,7 @@ export const MultipleChoiceElementForm = ({
               updateElement(elementIdx, { choices: newChoices });
             }}>
             <SortableContext items={element.choices} strategy={verticalListSortingStrategy}>
-              <div className="flex max-h-[25dvh] flex-col gap-2 overflow-y-auto py-1 pr-1" ref={parent}>
+              <div className="flex max-h-[25dvh] flex-col gap-2 overflow-y-auto py-1 pe-1" ref={parent}>
                 {element.choices?.map((choice, choiceIdx) => (
                   <ElementOptionChoice
                     key={choice.id}

@@ -214,7 +214,7 @@ export const RecallItemSelect = ({
                     document.getElementById("recallItemSearchInput")?.focus();
                   }
                 }}>
-                <div>{IconComponent && <IconComponent className="mr-2 w-4" />}</div>
+                <div>{IconComponent && <IconComponent className="me-2 w-4" />}</div>
                 <p className="max-w-full overflow-hidden text-sm text-ellipsis whitespace-nowrap">
                   {getTextContentWithRecallTruncated(recallItem.label).trim() || t("common.no_text_found")}
                 </p>

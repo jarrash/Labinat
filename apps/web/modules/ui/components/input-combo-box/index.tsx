@@ -281,7 +281,7 @@ export const InputCombobox: React.FC<InputComboboxProps> = ({
           id={`${id}-input`}
           {...inputProps}
           className={cn(
-            "min-w-0 rounded-none border-0 border-r border-slate-300 bg-white focus:border-r-slate-400 focus-visible:ring-0 focus-visible:ring-offset-0",
+            "min-w-0 rounded-none border-0 border-e border-slate-300 bg-white focus:border-e-slate-400 focus-visible:ring-0 focus-visible:ring-offset-0",
             inputProps?.className
           )}
           value={localValue ?? ""}
@@ -298,9 +298,9 @@ export const InputCombobox: React.FC<InputComboboxProps> = ({
             aria-controls="options"
             aria-expanded={open}
             className={cn(
-              "flex h-10 w-full min-w-0 cursor-pointer items-center overflow-hidden bg-white pr-2 text-sm",
+              "flex h-10 w-full min-w-0 cursor-pointer items-center overflow-hidden bg-white pe-2 text-sm",
               {
-                "w-10 shrink-0 justify-center pr-0": withInput && inputType !== "dropdown",
+                "w-10 shrink-0 justify-center pe-0": withInput && inputType !== "dropdown",
                 "pointer-events-none": isClearing,
               }
             )}>
@@ -396,7 +396,7 @@ export const InputCombobox: React.FC<InputComboboxProps> = ({
                               }}>
                               <div className="flex w-full items-center gap-2 truncate">
                                 {showCheckIcon && isSelected(opt) && (
-                                  <CheckIcon className="mr-2 size-4 text-slate-300 hover:text-slate-400" />
+                                  <CheckIcon className="me-2 size-4 text-slate-300 hover:text-slate-400" />
                                 )}
                                 {opt.icon && <opt.icon className={iconClassName} />}
                                 {opt.imgSrc && (

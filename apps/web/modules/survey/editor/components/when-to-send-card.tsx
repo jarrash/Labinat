@@ -178,7 +178,7 @@ export const WhenToSendCard = ({
           className="h-full w-full cursor-pointer rounded-lg hover:bg-slate-50"
           id="whenToSendCardTrigger">
           <div className="inline-flex px-4 py-4">
-            <div className="flex items-center pr-5 pl-2">
+            <div className="flex items-center ps-2 pe-5">
               {containsEmptyTriggers ? (
                 <div className="size-7 rounded-full border border-amber-500 bg-amber-50" />
               ) : (
@@ -210,13 +210,13 @@ export const WhenToSendCard = ({
               {localSurvey.triggers.filter(Boolean).map((trigger, idx) => {
                 return (
                   <div className="flex items-center gap-2" key={trigger.actionClass.id}>
-                    {idx !== 0 && <p className="ml-1 text-sm font-bold text-slate-700">or</p>}
+                    {idx !== 0 && <p className="ms-1 text-sm font-bold text-slate-700">or</p>}
                     <div
                       key={trigger.actionClass.id}
                       className="flex grow items-center justify-between rounded-md border border-slate-300 bg-white p-2 px-3">
                       <div>
                         <div className="mt-1 flex items-center">
-                          <div className="mr-1.5 size-4 text-slate-600">
+                          <div className="me-1.5 size-4 text-slate-600">
                             {ACTION_TYPE_ICON_LOOKUP[trigger.actionClass.type]}
                           </div>
 
@@ -257,7 +257,7 @@ export const WhenToSendCard = ({
                   onClick={() => {
                     setAddActionModalOpen(true);
                   }}>
-                  <PlusIcon className="mr-2 size-4" />
+                  <PlusIcon className="me-2 size-4" />
                   {t("common.add_action")}
                 </Button>
               </div>
@@ -294,7 +294,7 @@ export const WhenToSendCard = ({
                             id="triggerDelay"
                             value={localSurvey.delay.toString()}
                             onChange={(e) => handleTriggerDelay(e)}
-                            className="mr-2 ml-2 inline w-16 bg-white text-center text-sm"
+                            className="ms-2 me-2 inline w-16 bg-white text-center text-sm"
                           />
                         ),
                       }}

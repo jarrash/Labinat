@@ -119,7 +119,7 @@ const DeleteOrganizationModal = ({
       disabled={inputValue !== organizationData?.name}
       isDeleting={isDeleting}>
       <div className="py-5" data-i18n="[html]content.body">
-        <ul className="list-disc pb-6 pl-6">
+        <ul className="list-disc ps-6 pb-6">
           <li>{t("workspace.settings.general.delete_organization_warning_1")}</li>
           <li>{t("workspace.settings.general.delete_organization_warning_2")}</li>
         </ul>

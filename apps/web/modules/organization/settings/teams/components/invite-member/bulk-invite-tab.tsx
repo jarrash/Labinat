@@ -298,7 +298,7 @@ export const BulkInviteTab = ({
 
         {!isAccessControlAllowed && (
           <Alert variant="default" className="mt-1.5 flex items-start bg-slate-50">
-            <AlertDescription className="ml-2">
+            <AlertDescription className="ms-2">
               <p className="text-sm">
                 <strong>{t("common.warning")}: </strong>
                 {t("workspace.settings.general.bulk_invite_warning_description")}

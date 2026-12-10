@@ -89,10 +89,10 @@ const SettingsNavLink = ({
   isTextVisible: boolean;
   disabledMessage?: string;
 }) => {
-  const activeClass = "bg-slate-50 border-r-4 border-brand-dark font-semibold text-slate-900";
+  const activeClass = "bg-slate-50 border-e-4 border-brand-dark font-semibold text-slate-900";
   const inactiveClass =
-    "hover:bg-slate-50 border-r-4 border-transparent hover:border-slate-300 transition-all duration-150 ease-in-out";
-  const disabledClass = "cursor-not-allowed border-r-4 border-transparent text-slate-400";
+    "hover:bg-slate-50 border-e-4 border-transparent hover:border-slate-300 transition-all duration-150 ease-in-out";
+  const disabledClass = "cursor-not-allowed border-e-4 border-transparent text-slate-400";
 
   const isDisabled = item.disabled;
 
@@ -106,7 +106,7 @@ const SettingsNavLink = ({
       <TooltipProvider delayDuration={0}>
         <Tooltip>
           <TooltipTrigger asChild>
-            <li className={cn("rounded-l-md py-1.5 pl-2 text-sm", getStateClass())}>
+            <li className={cn("rounded-s-md py-1.5 ps-2 text-sm", getStateClass())}>
               {isDisabled ? (
                 <div className="flex items-center">{item.icon}</div>
               ) : (
@@ -126,14 +126,14 @@ const SettingsNavLink = ({
 
   if (isDisabled) {
     return (
-      <li className={cn("rounded-l-md py-1.5 pl-8 text-sm", disabledClass)}>
+      <li className={cn("rounded-s-md py-1.5 ps-8 text-sm", disabledClass)}>
         <Popover>
           <PopoverTrigger asChild>
             <div className="flex items-center">
               {item.icon}
               <span
                 className={cn(
-                  "ml-2 transition-opacity duration-100",
+                  "ms-2 transition-opacity duration-100",
                   isTextVisible ? "opacity-0" : "opacity-100"
                 )}>
                 {item.label}
@@ -151,14 +151,14 @@ const SettingsNavLink = ({
   return (
     <li
       className={cn(
-        "rounded-l-md py-1.5 pl-8 text-sm",
+        "rounded-s-md py-1.5 ps-8 text-sm",
         isActive ? activeClass : inactiveClass,
         "text-slate-600 hover:text-slate-900"
       )}>
       <Link href={item.href} className="flex items-center">
         {item.icon}
         <span
-          className={cn("ml-2 transition-opacity duration-100", isTextVisible ? "opacity-0" : "opacity-100")}>
+          className={cn("ms-2 transition-opacity duration-100", isTextVisible ? "opacity-0" : "opacity-100")}>
           {item.label}
         </span>
       </Link>
@@ -244,7 +244,7 @@ const SectionHeader = ({
       <span className="shrink-0 text-xs font-semibold tracking-wider text-slate-500 uppercase">{label}</span>
       {switcherName && switcherItems && onSwitcherChange && (
         <DropdownMenu onOpenChange={(open) => open && onSwitcherOpen?.()}>
-          <DropdownMenuTrigger className="ml-auto flex max-w-[50%] min-w-0 items-center gap-1 rounded-md border border-slate-200 px-2 py-0.5 text-xs text-slate-600 hover:bg-slate-50">
+          <DropdownMenuTrigger className="ms-auto flex max-w-[50%] min-w-0 items-center gap-1 rounded-md border border-slate-200 px-2 py-0.5 text-xs text-slate-600 hover:bg-slate-50">
             <span className="truncate">{switcherName}</span>
             <ChevronDownIcon className="size-3" />
           </DropdownMenuTrigger>

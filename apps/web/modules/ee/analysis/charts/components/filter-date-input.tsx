@@ -36,8 +36,8 @@ export function FilterDateInput({ value, onChange }: Readonly<FilterDateInputPro
         <Button
           type="button"
           variant="outline"
-          className="w-[200px] justify-start bg-white text-left font-normal">
-          <CalendarIcon className="mr-2 size-4 shrink-0" />
+          className="w-[200px] justify-start bg-white text-start font-normal">
+          <CalendarIcon className="me-2 size-4 shrink-0" />
           <span className={selectedDate ? "truncate" : "truncate text-slate-500"}>
             {selectedDate
               ? formatDateForDisplay(selectedDate, locale, DISPLAY_OPTIONS)

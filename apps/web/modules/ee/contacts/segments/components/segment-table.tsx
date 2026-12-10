@@ -63,11 +63,11 @@ export function SegmentTable({
                   const isLastHeader = index === headerGroup.headers.length - 1;
                   const getHeaderClass = () => {
                     if (isFirstHeader) {
-                      return "rounded-tl-lg";
+                      return "rounded-ss-lg";
                     }
 
                     if (isLastHeader) {
-                      return "rounded-tr-lg";
+                      return "rounded-se-lg";
                     }
 
                     return "";
@@ -102,11 +102,11 @@ export function SegmentTable({
                         }
 
                         if (isFirstCell) {
-                          return "rounded-bl-lg";
+                          return "rounded-es-lg";
                         }
 
                         if (isLastCell) {
-                          return "rounded-br-lg";
+                          return "rounded-ee-lg";
                         }
 
                         return "";

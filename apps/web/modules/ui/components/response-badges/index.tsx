@@ -20,7 +20,7 @@ export const ResponseBadges: React.FC<ResponseBadgesProps> = ({
       {items.map((item, index) => (
         <div key={`${item.value}-${index}`} className={cn("flex items-center gap-2")}>
           <span className="flex items-center rounded-md bg-slate-200 px-2 py-1 font-medium">
-            {icon && <span className="mr-1.5">{icon}</span>}
+            {icon && <span className="me-1.5">{icon}</span>}
             {item.value}
           </span>
           {item.id && showId && <IdBadge id={item.id} />}

@@ -111,7 +111,7 @@ export const DisableTwoFactorModal = ({ open, setOpen }: DisableTwoFactorModalPr
                             value={field.value}
                             className="block w-full rounded-md border-slate-300 shadow-xs focus:border-brand-dark focus:ring-brand-dark sm:text-sm"
                           />
-                          {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                          {error?.message && <FormError className="text-start">{error.message}</FormError>}
                         </FormItem>
                       </FormControl>
                     </FormItem>
@@ -147,7 +147,7 @@ export const DisableTwoFactorModal = ({ open, setOpen }: DisableTwoFactorModalPr
                         <FormControl>
                           <FormItem>
                             <Input {...field} placeholder="XXXXX-XXXXX" className="mt-2" />
-                            {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                            {error?.message && <FormError className="text-start">{error.message}</FormError>}
                           </FormItem>
                         </FormControl>
                       </FormItem>
@@ -167,7 +167,7 @@ export const DisableTwoFactorModal = ({ open, setOpen }: DisableTwoFactorModalPr
                               onChange={field.onChange}
                               containerClassName="justify-start mt-4"
                             />
-                            {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                            {error?.message && <FormError className="text-start">{error.message}</FormError>}
                           </FormItem>
                         </FormControl>
                       </FormItem>

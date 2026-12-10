@@ -36,7 +36,7 @@ export const AddElementButton = ({ addElement, workspace, isCxMode }: AddElement
       )}>
       <Collapsible.CollapsibleTrigger asChild className="group h-full w-full">
         <div className="inline-flex">
-          <div className="flex w-10 items-center justify-center rounded-l-lg bg-brand-dark group-aria-expanded:rounded-br group-aria-expanded:rounded-bl-none">
+          <div className="flex w-10 items-center justify-center rounded-s-lg bg-brand-dark group-aria-expanded:rounded-ee group-aria-expanded:rounded-es-none">
             <PlusIcon className="size-5 text-white" />
           </div>
           <div className="px-4 py-3">
@@ -65,11 +65,11 @@ export const AddElementButton = ({ addElement, workspace, isCxMode }: AddElement
             onMouseEnter={() => setHoveredElementId(elementType.id)}
             onMouseLeave={() => setHoveredElementId(null)}>
             <div className="flex items-center">
-              <elementType.icon className="mr-2 -ml-0.5 size-4 text-brand-dark" aria-hidden="true" />
+              <elementType.icon className="-ms-0.5 me-2 size-4 text-brand-dark" aria-hidden="true" />
               {elementType.label}
             </div>
             <div
-              className={`absolute right-4 text-xs font-light text-slate-500 transition-opacity duration-200 ${
+              className={`absolute end-4 text-xs font-light text-slate-500 transition-opacity duration-200 ${
                 hoveredElementId === elementType.id ? "opacity-100" : "opacity-0"
               }`}>
               {elementType.description}

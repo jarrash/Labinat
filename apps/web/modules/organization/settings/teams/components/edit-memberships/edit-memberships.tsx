@@ -28,7 +28,7 @@ export const EditMemberships = async ({
   return (
     <div>
       <div className="rounded-lg border border-slate-200">
-        <div className="grid h-12 w-full max-w-full grid-cols-12 items-center gap-x-4 rounded-t-lg bg-slate-100 px-4 text-left text-sm font-semibold text-slate-900">
+        <div className="grid h-12 w-full max-w-full grid-cols-12 items-center gap-x-4 rounded-t-lg bg-slate-100 px-4 text-start text-sm font-semibold text-slate-900">
           <div className="col-span-2 overflow-hidden">{t("common.full_name")}</div>
           <div className="col-span-3 overflow-hidden">{t("common.email")}</div>
 
@@ -37,7 +37,7 @@ export const EditMemberships = async ({
           <div className="col-span-2 whitespace-nowrap">{t("common.status")}</div>
 
           {!isUserManagementDisabledFromUi && (
-            <div className="col-span-3 whitespace-nowrap text-center">{t("common.actions")}</div>
+            <div className="col-span-3 text-center whitespace-nowrap">{t("common.actions")}</div>
           )}
         </div>
 

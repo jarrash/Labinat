@@ -123,14 +123,14 @@ export const ResponseCardModal = ({
             disabled={currentIndex === 0 || isNavigating}
             variant="outline"
             size="icon">
-            <ChevronLeft />
+            <ChevronLeft className="rtl:-scale-x-100" />
           </Button>
           <Button
             onClick={handleNext}
             disabled={currentIndex === responses.length - 1 || isNavigating}
             variant="outline"
             size="icon">
-            <ChevronRight />
+            <ChevronRight className="rtl:-scale-x-100" />
           </Button>
         </DialogFooter>
       </DialogContent>

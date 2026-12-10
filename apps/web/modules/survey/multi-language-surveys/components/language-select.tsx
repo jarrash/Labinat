@@ -50,7 +50,8 @@ export function LanguageSelect({ language, onLanguageChange, disabled, locale }:
   // Most ISO entries don't ship with every locale translation, so fall back to
   // English to keep the dropdown readable for locales such as Dutch that were
   // added recently.
-  const getLabelForLocale = (item: TIso639Language) => item.label[locale] ?? item.label["en-US"];
+  const getLabelForLocale = (item: TIso639Language) =>
+    (item.label as Partial<Record<string, string>>)[locale] ?? item.label["en-US"];
 
   const filteredItems = supportedLanguages.filter((item) =>
     getLabelForLocale(item).toLowerCase().includes(searchTerm.toLowerCase())
@@ -70,13 +71,13 @@ export function LanguageSelect({ language, onLanguageChange, disabled, locale }:
         disabled={disabled}
         onClick={toggleDropdown}
         variant="ghost">
-        <span className="mr-2 min-w-0 truncate">
+        <span className="me-2 min-w-0 truncate">
           {selectedOption ? getLabelForLocale(selectedOption) : t("common.select")}
         </span>
         <ChevronDown className="size-4 shrink-0" />
       </Button>
       <div
-        className={`absolute right-0 z-30 mt-2 space-y-1 rounded-md bg-white p-1 shadow-lg ring-1 ring-black/5 ${isOpen ? "" : "hidden"}`}>
+        className={`absolute end-0 z-30 mt-2 space-y-1 rounded-md bg-white p-1 shadow-lg ring-1 ring-black/5 ${isOpen ? "" : "hidden"}`}>
         <Input
           autoComplete="off"
           onChange={(e) => {
@@ -91,7 +92,7 @@ export function LanguageSelect({ language, onLanguageChange, disabled, locale }:
           {filteredItems.map((item) => (
             <button
               type="button"
-              className="block w-full cursor-pointer rounded-md px-4 py-2 text-left text-slate-700 hover:bg-slate-100 active:bg-blue-100"
+              className="block w-full cursor-pointer rounded-md px-4 py-2 text-start text-slate-700 hover:bg-slate-100 active:bg-blue-100"
               key={item.code}
               onClick={() => {
                 handleOptionSelect(item);

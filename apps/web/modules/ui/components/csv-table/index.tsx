@@ -23,7 +23,7 @@ export const CsvTable = ({ data }: Readonly<CsvTableProps>) => {
 
   return (
     <div className="w-full overflow-x-auto rounded-md">
-      <table className="w-max min-w-full border-separate border-spacing-0 text-left text-xs">
+      <table className="w-max min-w-full border-separate border-spacing-0 text-start text-xs">
         <thead>
           <tr className="bg-slate-100">
             {columns.map((header) => (

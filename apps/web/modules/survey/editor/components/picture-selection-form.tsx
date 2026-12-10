@@ -120,7 +120,7 @@ export const PictureSelectionForm = ({
                 subheader: createI18nString("", surveyLanguageCodes),
               });
             }}>
-            <PlusIcon className="mr-1 size-4" />
+            <PlusIcon className="me-1 size-4" />
             {t("workspace.surveys.edit.add_description")}
           </Button>
         )}
@@ -171,7 +171,7 @@ export const PictureSelectionForm = ({
           }}
         />
         <Label htmlFor="multi-select-toggle" className="cursor-pointer">
-          <div className="ml-2">
+          <div className="ms-2">
             <h3 className="text-sm font-semibold text-slate-700">
               {t("workspace.surveys.edit.allow_multi_select")}
             </h3>

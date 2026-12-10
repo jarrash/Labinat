@@ -41,7 +41,7 @@ export const WebsiteEmbedTab = ({ surveyUrl }: WebsiteEmbedTabProps) => {
         onToggle={setEmbedModeEnabled}
         title={t("workspace.surveys.share.embed_on_website.embed_mode")}
         description={t("workspace.surveys.share.embed_on_website.embed_mode_description")}
-        customContainerClass="pl-1 pr-0 py-0"
+        customContainerClass="ps-1 pe-0 py-0"
       />
       <Button
         className="self-start"

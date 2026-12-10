@@ -37,13 +37,13 @@ const DropdownMenuSubTrigger: React.ComponentType<
     ref={ref as any}
     className={cn(
       "flex cursor-default items-center rounded-lg px-2 py-1.5 text-sm font-medium text-slate-600 outline-hidden select-none hover:text-slate-700 focus:bg-slate-100 data-[state=open]:bg-slate-100",
-      inset && "pl-8",
+      inset && "ps-8",
       className
     )}
     {...props}>
-    {chevronSide === "left" && <ChevronLeft className="mr-2 size-4" />}
+    {chevronSide === "left" && <ChevronLeft className="me-2 size-4 rtl:-scale-x-100" />}
     {children}
-    {chevronSide === "right" && <ChevronRight className="ml-auto size-4" />}
+    {chevronSide === "right" && <ChevronRight className="ms-auto size-4 rtl:-scale-x-100" />}
   </DropdownMenuPrimitive.SubTrigger>
 ));
 DropdownMenuSubTrigger.displayName = DropdownMenuPrimitive.SubTrigger.displayName;
@@ -100,7 +100,7 @@ const DropdownMenuItem: React.ForwardRefExoticComponent<
     ref={ref}
     className={cn(
       "relative flex w-full cursor-pointer items-center gap-x-2 rounded-lg px-2 py-1.5 text-sm font-medium outline-hidden select-none focus:bg-slate-100 data-disabled:pointer-events-none data-disabled:opacity-50",
-      inset && "pl-8",
+      inset && "ps-8",
       className
     )}
     {...props}>
@@ -119,12 +119,12 @@ const DropdownMenuCheckboxItem: React.ComponentType<
   <DropdownMenuPrimitive.CheckboxItem
     ref={ref}
     className={cn(
-      "relative flex cursor-default items-center rounded-lg py-1.5 pr-2 pl-8 text-sm font-medium outline-hidden select-none focus:bg-slate-100 data-disabled:pointer-events-none data-disabled:opacity-50",
+      "relative flex cursor-default items-center rounded-lg py-1.5 ps-8 pe-2 text-sm font-medium outline-hidden select-none focus:bg-slate-100 data-disabled:pointer-events-none data-disabled:opacity-50",
       className
     )}
     checked={checked}
     {...props}>
-    <span className="absolute left-2 flex size-3.5 items-center justify-center">
+    <span className="absolute start-2 flex size-3.5 items-center justify-center">
       <DropdownMenuPrimitive.ItemIndicator>
         <Check className="size-4" />
       </DropdownMenuPrimitive.ItemIndicator>
@@ -143,11 +143,11 @@ const DropdownMenuRadioItem: React.ComponentType<
   <DropdownMenuPrimitive.RadioItem
     ref={ref}
     className={cn(
-      "relative flex cursor-default items-center rounded-lg py-1.5 pr-2 pl-8 text-sm font-medium outline-hidden select-none focus:bg-slate-100 data-disabled:pointer-events-none data-disabled:opacity-50",
+      "relative flex cursor-default items-center rounded-lg py-1.5 ps-8 pe-2 text-sm font-medium outline-hidden select-none focus:bg-slate-100 data-disabled:pointer-events-none data-disabled:opacity-50",
       className
     )}
     {...props}>
-    <span className="absolute left-2 flex size-3.5 items-center justify-center">
+    <span className="absolute start-2 flex size-3.5 items-center justify-center">
       <DropdownMenuPrimitive.ItemIndicator>
         <Circle className="size-2 fill-current" />
       </DropdownMenuPrimitive.ItemIndicator>
@@ -169,7 +169,7 @@ const DropdownMenuLabel: React.ComponentType<
 >(({ className, inset, ...props }, ref) => (
   <DropdownMenuPrimitive.Label
     ref={ref}
-    className={cn("px-2 py-1.5 text-sm font-semibold text-slate-900", inset && "pl-8", className)}
+    className={cn("px-2 py-1.5 text-sm font-semibold text-slate-900", inset && "ps-8", className)}
     {...props}
   />
 ));
@@ -196,7 +196,7 @@ type DropdownMenuShortcutProps = React.HTMLAttributes<HTMLSpanElement> & {
 };
 
 const DropdownMenuShortcut = ({ className, ...props }: DropdownMenuShortcutProps) => {
-  return <span className={cn("ml-auto text-xs tracking-widest text-slate-500", className)} {...props} />;
+  return <span className={cn("ms-auto text-xs tracking-widest text-slate-500", className)} {...props} />;
 };
 DropdownMenuShortcut.displayName = "DropdownMenuShortcut";
 

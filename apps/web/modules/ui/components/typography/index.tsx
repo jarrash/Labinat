@@ -184,7 +184,7 @@ export { InlineCode };
 
 const List = forwardRef<HTMLUListElement, React.HTMLAttributes<HTMLUListElement>>((props, ref) => {
   return (
-    <ul {...props} ref={ref} className={cn("my-6 ml-6 list-disc [&>li]:mt-2", props.className)}>
+    <ul {...props} ref={ref} className={cn("my-6 ms-6 list-disc [&>li]:mt-2", props.className)}>
       {props.children}
     </ul>
   );
@@ -195,7 +195,7 @@ export { List };
 
 const Quote = forwardRef<HTMLQuoteElement, React.HTMLAttributes<HTMLQuoteElement>>((props, ref) => {
   return (
-    <blockquote {...props} ref={ref} className={cn("mt-6 border-l-2 pl-6 italic", props.className)}>
+    <blockquote {...props} ref={ref} className={cn("mt-6 border-s-2 ps-6 italic", props.className)}>
       {props.children}
     </blockquote>
   );

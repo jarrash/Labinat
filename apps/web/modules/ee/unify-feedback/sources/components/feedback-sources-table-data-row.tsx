@@ -93,10 +93,10 @@ export function FeedbackSourcesTableDataRow({
     <div className="grid h-12 min-h-12 grid-cols-12 content-center transition-colors ease-in-out hover:bg-slate-50">
       <button
         type="button"
-        className="col-span-4 grid cursor-pointer grid-cols-4 content-center p-2 text-left"
+        className="col-span-4 grid cursor-pointer grid-cols-4 content-center p-2 text-start"
         onClick={handleRowClick}>
         <div
-          className="col-span-2 flex items-center gap-2 pl-4"
+          className="col-span-2 flex items-center gap-2 ps-4"
           title={t(getFeedbackSourceTypeLabelKey(feedbackSource.type))}>
           {getFeedbackSourceIcon(feedbackSource.type, "h-4 w-4 shrink-0 text-slate-500")}
           <Badge
@@ -129,7 +129,7 @@ export function FeedbackSourcesTableDataRow({
 
       <button
         type="button"
-        className="col-span-5 grid cursor-pointer grid-cols-5 content-center p-2 text-left"
+        className="col-span-5 grid cursor-pointer grid-cols-5 content-center p-2 text-start"
         onClick={handleRowClick}>
         <div className="col-span-2 hidden items-center justify-center sm:flex">
           <Badge
@@ -146,7 +146,7 @@ export function FeedbackSourcesTableDataRow({
         </div>
       </button>
 
-      <div className="col-span-1 flex items-center justify-end pr-2">
+      <div className="col-span-1 flex items-center justify-end pe-2">
         {!isReadOnly && (
           <FeedbackSourceRowDropdown
             feedbackSource={feedbackSource}

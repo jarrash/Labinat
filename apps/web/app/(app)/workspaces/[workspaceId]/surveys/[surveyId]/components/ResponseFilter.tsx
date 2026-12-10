@@ -55,11 +55,11 @@ export const PopoverTriggerButton = React.forwardRef<HTMLButtonElement, PopoverT
       {...props}
       className="flex min-w-32 cursor-pointer items-center justify-between rounded-md border border-slate-300 bg-white p-2 hover:border-slate-400">
       <span className="text-sm text-slate-700">{children}</span>
-      <div className="ml-3">
+      <div className="ms-3">
         {isOpen ? (
-          <ChevronUp className="ml-2 size-4 opacity-50" />
+          <ChevronUp className="ms-2 size-4 opacity-50" />
         ) : (
-          <ChevronDown className="ml-2 size-4 opacity-50" />
+          <ChevronDown className="ms-2 size-4 opacity-50" />
         )}
       </div>
     </button>
@@ -327,7 +327,7 @@ export const ResponseFilter = ({ survey }: ResponseFilterProps) => {
               </div>
               {i !== filterValue.filter.length - 1 && (
                 <div className="my-4 flex items-center">
-                  <p className="mr-4 font-semibold text-slate-800">{t("common.and")}</p>
+                  <p className="me-4 font-semibold text-slate-800">{t("common.and")}</p>
                   <hr className="w-full text-slate-600" />
                 </div>
               )}

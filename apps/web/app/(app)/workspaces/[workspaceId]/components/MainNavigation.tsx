@@ -341,7 +341,7 @@ export const MainNavigation = ({
   );
 
   const switcherTriggerClasses = cn(
-    "w-full border-t px-3 py-3 text-left transition-colors duration-200 hover:bg-slate-50 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-slate-500 focus-visible:ring-inset",
+    "w-full border-t px-3 py-3 text-start transition-colors duration-200 hover:bg-slate-50 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-slate-500 focus-visible:ring-inset",
     isCollapsed ? "flex items-center justify-center" : ""
   );
 
@@ -553,7 +553,10 @@ export const MainNavigation = ({
                             {isPending && (
                               <Loader2 className="size-4 animate-spin text-slate-600" strokeWidth={1.5} />
                             )}
-                            <ChevronRightIcon className="size-4 shrink-0 text-slate-600" strokeWidth={1.5} />
+                            <ChevronRightIcon
+                              className="size-4 shrink-0 text-slate-600 rtl:-scale-x-100"
+                              strokeWidth={1.5}
+                            />
                           </>
                         )}
                       </button>
@@ -572,7 +575,7 @@ export const MainNavigation = ({
                             onClick={handleWorkspaceCreate}
                             className="w-full cursor-pointer justify-between">
                             <span>{t("common.add_new_workspace")}</span>
-                            <PlusIcon className="ml-2 size-4" strokeWidth={1.5} />
+                            <PlusIcon className="ms-2 size-4" strokeWidth={1.5} />
                           </DropdownMenuCheckboxItem>
                         )}
                       </SwitcherDropdownBody>
@@ -600,7 +603,10 @@ export const MainNavigation = ({
                             {isPending && (
                               <Loader2 className="size-4 animate-spin text-slate-600" strokeWidth={1.5} />
                             )}
-                            <ChevronRightIcon className="size-4 shrink-0 text-slate-600" strokeWidth={1.5} />
+                            <ChevronRightIcon
+                              className="size-4 shrink-0 text-slate-600 rtl:-scale-x-100"
+                              strokeWidth={1.5}
+                            />
                           </>
                         )}
                       </button>
@@ -626,7 +632,7 @@ export const MainNavigation = ({
                 publicDomain={publicDomain}
                 isCollapsed={isCollapsed}
                 isTextVisible={isTextVisible}
-                className="rounded-br-xl"
+                className="rounded-ee-xl"
                 isFormbricksSurveysConfigured={isFormbricksSurveysConfigured}
               />
             </div>

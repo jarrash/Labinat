@@ -94,7 +94,7 @@ export const AddElementToBlockButton = ({
         {Object.entries(availableElementTypes).map(([type, name]) => (
           <DropdownMenuItem key={type} className="min-h-8" onClick={() => handleAddElement(type)}>
             {ELEMENTS_ICON_MAP[type as TSurveyElementTypeEnum]}
-            <span className="ml-2">{name}</span>
+            <span className="ms-2">{name}</span>
           </DropdownMenuItem>
         ))}
       </DropdownMenuContent>

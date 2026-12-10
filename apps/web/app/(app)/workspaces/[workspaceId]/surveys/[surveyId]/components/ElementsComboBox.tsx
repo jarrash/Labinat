@@ -218,7 +218,7 @@ export const ElementsComboBox = ({ options, selected, onChangeValue }: ElementCo
             value={inputValue}
             onValueChange={setInputValue}
             placeholder={open ? `${t("common.search")}...` : t("common.select_filter")}
-            className="max-w-full grow border-none p-0 pl-2 text-sm shadow-none ring-offset-transparent outline-hidden focus:border-none focus:shadow-none focus:ring-offset-0 focus:outline-hidden"
+            className="max-w-full grow border-none p-0 ps-2 text-sm shadow-none ring-offset-transparent outline-hidden focus:border-none focus:shadow-none focus:ring-offset-0 focus:outline-hidden"
           />
         )}
         <Button

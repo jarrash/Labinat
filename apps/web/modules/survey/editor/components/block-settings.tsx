@@ -60,7 +60,11 @@ export const BlockSettings = ({
       <Collapsible.CollapsibleTrigger
         className="flex items-center text-sm text-slate-700"
         aria-label="Toggle advanced settings">
-        {open ? <ChevronDownIcon className="mr-1 h-4 w-3" /> : <ChevronRightIcon className="mr-2 h-4 w-3" />}
+        {open ? (
+          <ChevronDownIcon className="me-1 h-4 w-3" />
+        ) : (
+          <ChevronRightIcon className="me-2 h-4 w-3 rtl:-scale-x-100" />
+        )}
         {open
           ? t("workspace.surveys.edit.hide_block_settings")
           : t("workspace.surveys.edit.show_block_settings")}

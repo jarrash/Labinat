@@ -81,7 +81,7 @@ export function FeedbackSourceRowDropdown({
                       setIsDropDownOpen(false);
                       onCsvImport();
                     }}>
-                    <FileSpreadsheetIcon className="mr-2 size-4" />
+                    <FileSpreadsheetIcon className="me-2 size-4" />
                     {t("workspace.unify.import_csv_data")}
                   </button>
                 </DropdownMenuItem>
@@ -102,7 +102,7 @@ export function FeedbackSourceRowDropdown({
                         `/workspaces/${feedbackSource.workspaceId}/surveys/${linkedSurveyId}/summary`
                       );
                     }}>
-                    <EyeIcon className="mr-2 size-4" />
+                    <EyeIcon className="me-2 size-4" />
                     {`${t("common.view")} ${t("common.survey")}`}
                   </button>
                 </DropdownMenuItem>
@@ -119,7 +119,7 @@ export function FeedbackSourceRowDropdown({
                   setIsDropDownOpen(false);
                   onEdit();
                 }}>
-                <SquarePenIcon className="mr-2 size-4" />
+                <SquarePenIcon className="me-2 size-4" />
                 {t("common.edit")}
               </button>
             </DropdownMenuItem>
@@ -133,7 +133,7 @@ export function FeedbackSourceRowDropdown({
                   setIsDropDownOpen(false);
                   await onToggleStatus();
                 }}>
-                {isActive ? <PauseIcon className="mr-2 size-4" /> : <PlayIcon className="mr-2 h-4 w-4" />}
+                {isActive ? <PauseIcon className="me-2 size-4" /> : <PlayIcon className="me-2 h-4 w-4" />}
                 {isActive ? t("common.disable") : t("common.enable")}
               </button>
             </DropdownMenuItem>
@@ -147,7 +147,7 @@ export function FeedbackSourceRowDropdown({
                   setIsDropDownOpen(false);
                   setIsDeleteDialogOpen(true);
                 }}>
-                <TrashIcon className="mr-2 size-4" />
+                <TrashIcon className="me-2 size-4" />
                 {t("common.delete")}
               </button>
             </DropdownMenuItem>

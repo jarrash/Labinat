@@ -236,9 +236,9 @@ export const AddApiKeyModal = ({
                               type="button"
                               className="flex h-10 w-full rounded-md border border-slate-300 bg-transparent px-3 py-2 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-hidden">
                               <span className="flex w-4/5 flex-1">
-                                <span className="w-full truncate text-left">{permission.workspaceName}</span>
+                                <span className="w-full truncate text-start">{permission.workspaceName}</span>
                               </span>
-                              <span className="flex h-full items-center border-l pl-3">
+                              <span className="flex h-full items-center border-s ps-3">
                                 <ChevronDownIcon className="size-4 text-slate-500" />
                               </span>
                             </button>
@@ -265,11 +265,11 @@ export const AddApiKeyModal = ({
                               type="button"
                               className="flex h-10 w-full rounded-md border border-slate-300 bg-transparent px-3 py-2 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-hidden">
                               <span className="flex w-4/5 flex-1">
-                                <span className="w-full truncate text-left capitalize">
+                                <span className="w-full truncate text-start capitalize">
                                   {permission.permission}
                                 </span>
                               </span>
-                              <span className="flex h-full items-center border-l pl-3">
+                              <span className="flex h-full items-center border-s ps-3">
                                 <ChevronDownIcon className="size-4 text-slate-500" />
                               </span>
                             </button>
@@ -303,7 +303,7 @@ export const AddApiKeyModal = ({
                   onClick={addPermission}
                   id="add_permission__button"
                   data-testid="add_permission__button__test">
-                  <span className="mr-2">+</span> {t("workspace.settings.api_keys.add_permission")}
+                  <span className="me-2">+</span> {t("workspace.settings.api_keys.add_permission")}
                 </Button>
               </div>
             </div>

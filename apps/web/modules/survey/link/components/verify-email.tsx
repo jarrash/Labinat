@@ -217,7 +217,7 @@ export const VerifyEmail = ({
               {t("s.check_inbox_or_spam")}
             </p>
             <Button variant="secondary" className="mt-6" size="sm" onClick={handleGoBackClick}>
-              <ArrowLeft />
+              <ArrowLeft className="rtl:-scale-x-100" />
               {t("common.back")}
             </Button>
           </div>

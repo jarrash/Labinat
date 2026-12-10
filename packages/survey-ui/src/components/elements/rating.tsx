@@ -221,7 +221,7 @@ function Rating({
           "text-input-text font-input font-input-weight relative flex w-full cursor-pointer items-center justify-center overflow-hidden transition-colors",
           borderClasses,
           isSelected
-            ? "bg-brand-20 border-brand z-10 -ml-[1px] border-2 first:ml-0"
+            ? "bg-brand-20 border-brand z-10 -ms-[1px] border-2 first:ms-0"
             : "border-input-border bg-input-bg",
           borderRadiusClasses,
           isHovered && !isSelected && "bg-input-selected-bg",
@@ -246,7 +246,7 @@ function Rating({
         }}>
         {colorCoding ? (
           <div
-            className={cn("absolute top-0 left-0 h-[6px] w-full", getRatingNumberOptionColor(range, number))}
+            className={cn("absolute start-0 top-0 h-[6px] w-full", getRatingNumberOptionColor(range, number))}
           />
         ) : null}
         <input
@@ -423,7 +423,7 @@ function Rating({
                 </Label>
               ) : null}
               {upperLabel ? (
-                <Label variant="card" className="max-w-[50%] text-right leading-6" dir={dir}>
+                <Label variant="card" className="max-w-[50%] text-end leading-6" dir={dir}>
                   {upperLabel}
                 </Label>
               ) : null}

@@ -122,8 +122,8 @@ const renderAlert = (args: StoryProps) => {
   return (
     <Alert variant={variant} size={size} className={className}>
       {showIcon && <LightbulbIcon />}
-      <AlertTitle className={showIcon ? "pl-7" : ""}>{title}</AlertTitle>
-      {description && <AlertDescription className={showIcon ? "pl-7" : ""}>{description}</AlertDescription>}
+      <AlertTitle className={showIcon ? "ps-7" : ""}>{title}</AlertTitle>
+      {description && <AlertDescription className={showIcon ? "ps-7" : ""}>{description}</AlertDescription>}
       {showButton && <AlertButton onClick={() => alert("Button clicked")}>{actionButtonText}</AlertButton>}
     </Alert>
   );

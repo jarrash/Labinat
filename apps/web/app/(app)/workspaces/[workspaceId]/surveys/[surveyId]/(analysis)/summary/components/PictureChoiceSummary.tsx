@@ -36,7 +36,7 @@ export const PictureChoiceSummary = ({ elementSummary, survey, setFilter }: Pict
         additionalInfo={
           elementSummary.element.allowMulti ? (
             <div className="flex items-center rounded-lg bg-slate-100 p-2">
-              <InboxIcon className="mr-2 size-4" />
+              <InboxIcon className="me-2 size-4" />
               {t("common.count_selections", { count: elementSummary.selectionCount })}
             </div>
           ) : undefined
@@ -60,7 +60,7 @@ export const PictureChoiceSummary = ({ elementSummary, survey, setFilter }: Pict
                 )
               }>
               <div className="text flex flex-col justify-between px-2 pb-2 sm:flex-row">
-                <div className="mr-8 flex w-full justify-between gap-x-2 sm:justify-normal">
+                <div className="me-8 flex w-full justify-between gap-x-2 sm:justify-normal">
                   <div className="relative h-32 w-[220px]">
                     <Image
                       src={result.imageUrl}

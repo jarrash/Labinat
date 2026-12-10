@@ -137,8 +137,8 @@ export const ElementFilterComboBox = ({
   const renderFilterOptionsDropdown = () => {
     if (!filterOptions || filterOptions.length <= 1) {
       return (
-        <div className="flex h-9 max-w-fit items-center rounded-md rounded-r-none border-r border-slate-300 bg-white px-2 text-sm text-slate-600">
-          <p className="mr-1 max-w-[50px] truncate sm:max-w-[100px]">{filterValue}</p>
+        <div className="flex h-9 max-w-fit items-center rounded-md rounded-e-none border-e border-slate-300 bg-white px-2 text-sm text-slate-600">
+          <p className="me-1 max-w-[50px] truncate sm:max-w-[100px]">{filterValue}</p>
         </div>
       );
     }
@@ -150,7 +150,7 @@ export const ElementFilterComboBox = ({
         <DropdownMenuTrigger
           disabled={disabled}
           className={clsx(
-            "flex h-9 max-w-fit items-center justify-between gap-2 rounded-md rounded-r-none border-r border-slate-300 bg-white px-2 text-sm text-slate-600 focus:ring-0 focus:outline-transparent",
+            "flex h-9 max-w-fit items-center justify-between gap-2 rounded-md rounded-e-none border-e border-slate-300 bg-white px-2 text-sm text-slate-600 focus:ring-0 focus:outline-transparent",
             disabled ? "opacity-50" : "cursor-pointer hover:bg-slate-50"
           )}>
           {filterValue ? (
@@ -248,7 +248,7 @@ export const ElementFilterComboBox = ({
           onChange={(e) => onChangeFilterComboBoxValue(e.target.value)}
           disabled={isComboBoxDisabled}
           placeholder={t("common.enter_url")}
-          className="h-9 rounded-l-none border-none bg-white text-sm focus:ring-offset-0"
+          className="h-9 rounded-s-none border-none bg-white text-sm focus:ring-offset-0"
         />
       ) : (
         <Command ref={commandRef} className="relative h-fit w-full min-w-0 overflow-visible bg-transparent">
@@ -257,7 +257,7 @@ export const ElementFilterComboBox = ({
             role="button"
             tabIndex={isComboBoxDisabled ? -1 : 0}
             className={clsx(
-              "flex min-w-0 items-center gap-2 rounded-md rounded-l-none bg-white pl-2",
+              "flex min-w-0 items-center gap-2 rounded-md rounded-s-none bg-white ps-2",
               isComboBoxDisabled ? "opacity-50" : "cursor-pointer hover:bg-slate-50"
             )}
             onClick={handleOpenDropdown}

@@ -70,7 +70,7 @@ export const EditPublicSurveyAlertDialog = ({
 
         <DialogBody>
           <p>{t("workspace.surveys.edit.caution_explanation_intro")}</p>
-          <ul className="mt-3 list-disc space-y-0.5 pl-5">
+          <ul className="mt-3 list-disc space-y-0.5 ps-5">
             <li>{t("workspace.surveys.edit.caution_explanation_responses_are_safe")}</li>
             <li>{t("workspace.surveys.edit.caution_explanation_new_responses_separated")}</li>
             <li>{t("workspace.surveys.edit.caution_explanation_only_new_responses_in_summary")}</li>

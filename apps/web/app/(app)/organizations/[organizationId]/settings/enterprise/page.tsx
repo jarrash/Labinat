@@ -100,7 +100,7 @@ const Page = async (props: Readonly<{ params: Promise<{ organizationId: string }
                 </radialGradient>
               </defs>
             </svg>
-            <div className="mx-auto text-center lg:mx-0 lg:flex-auto lg:py-16 lg:text-left">
+            <div className="mx-auto text-center lg:mx-0 lg:flex-auto lg:py-16 lg:text-start">
               <h2 className="text-2xl font-bold text-white sm:text-3xl">
                 {t("workspace.settings.enterprise.unlock_the_full_power_of_formbricks_free_for_30_days")}
               </h2>
@@ -174,7 +174,7 @@ const Page = async (props: Readonly<{ params: Promise<{ organizationId: string }
                     <div className="rounded-full border border-green-300 bg-green-100 p-0.5 dark:bg-green-800">
                       <CheckIcon className="size-5 p-0.5 text-green-500 dark:text-green-400" />
                     </div>
-                    <span className="ml-2 text-sm text-slate-500 dark:text-slate-400">{feature}</span>
+                    <span className="ms-2 text-sm text-slate-500 dark:text-slate-400">{feature}</span>
                   </li>
                 ))}
               </ul>

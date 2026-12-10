@@ -8,7 +8,7 @@ const LoadingCard = () => {
   const { t } = useTranslation();
   return (
     <div className="w-full max-w-4xl rounded-xl border border-slate-200 bg-white py-4 shadow-xs">
-      <div className="grid content-center border-b border-slate-200 px-4 pb-4 text-left text-slate-900">
+      <div className="grid content-center border-b border-slate-200 px-4 pb-4 text-start text-slate-900">
         <h3 className="h-6 w-full max-w-56 animate-pulse rounded-lg bg-slate-100 text-lg leading-6 font-medium">
           <span className="sr-only">{t("common.loading")}</span>
         </h3>
@@ -19,7 +19,7 @@ const LoadingCard = () => {
       <div className="w-full">
         <div className="rounded-lg px-4 pt-4">
           <div className="rounded-lg border border-slate-200">
-            <div className="grid h-12 grid-cols-10 content-center rounded-t-lg bg-slate-100 px-6 text-left text-sm font-semibold text-slate-900">
+            <div className="grid h-12 grid-cols-10 content-center rounded-t-lg bg-slate-100 px-6 text-start text-sm font-semibold text-slate-900">
               <div className="col-span-4 sm:col-span-2">{t("common.label")}</div>
               <div className="col-span-4 hidden sm:col-span-5 sm:block">
                 {t("workspace.api_keys.api_key")}

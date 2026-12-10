@@ -177,7 +177,7 @@ export function TargetingCard({
         asChild
         className="h-full w-full cursor-pointer rounded-lg hover:bg-slate-50">
         <div className="inline-flex px-4 py-4">
-          <div className="flex items-center pl-2 pr-5">
+          <div className="flex items-center ps-2 pe-5">
             <CheckIcon
               className="size-7 rounded-full border border-green-300 bg-green-100 p-1.5 text-green-600"
               strokeWidth={3}
@@ -327,9 +327,9 @@ export function TargetingCard({
                       ? t("workspace.segments.hide_filters")
                       : t("workspace.segments.view_filters")}
                     {segmentEditorViewOnly ? (
-                      <ChevronUpIcon className="ml-2 size-3" />
+                      <ChevronUpIcon className="ms-2 size-3" />
                     ) : (
-                      <ChevronDownIcon className="ml-2 size-3" />
+                      <ChevronDownIcon className="ms-2 size-3" />
                     )}
                   </Button>
 
@@ -347,19 +347,19 @@ export function TargetingCard({
                       size="sm"
                       variant={isSegmentUsedInOtherSurveys ? "ghost" : "secondary"}>
                       {t("workspace.segments.edit_segment")}
-                      <PencilIcon className="ml-2 size-3" />
+                      <PencilIcon className="ms-2 size-3" />
                     </Button>
                   )}
                 </div>
                 {isSegmentUsedInOtherSurveys ? (
                   <p className="mt-1 flex items-center text-xs text-slate-500">
-                    <AlertCircle className="mr-1 inline size-3" />
+                    <AlertCircle className="me-1 inline size-3" />
                     <Trans
                       i18nKey="workspace.segments.segment_used_in_other_surveys_make_changes_here"
                       components={{
                         segmentsLink: (
                           <Link
-                            className="ml-1 underline"
+                            className="ms-1 underline"
                             href={`${workspaceBasePath}/segments`}
                             target="_blank"
                           />
@@ -432,8 +432,8 @@ export function TargetingCard({
 
         <div>
           <Alert className="flex items-center rounded-none bg-slate-50">
-            <AlertDescription className="ml-2">
-              <span className="mr-1 text-slate-600">
+            <AlertDescription className="ms-2">
+              <span className="me-1 text-slate-600">
                 <Trans
                   i18nKey="workspace.segments.user_targeting_only_available_when_identifying_users"
                   components={{

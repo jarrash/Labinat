@@ -597,11 +597,11 @@ export const SurveyMenuBar = ({
             onClick={() => {
               handleBack();
             }}>
-            <ArrowLeftIcon />
+            <ArrowLeftIcon className="rtl:-scale-x-100" />
             {t("common.back")}
           </Button>
         )}
-        <p className="hidden pl-4 font-semibold md:block">{workspace.name} / </p>
+        <p className="hidden ps-4 font-semibold md:block">{workspace.name} / </p>
         <Input
           defaultValue={localSurvey.name}
           onChange={(e) => {
@@ -612,7 +612,7 @@ export const SurveyMenuBar = ({
         />
       </div>
 
-      <div className="mt-3 flex items-center gap-2 sm:mt-0 sm:ml-4">
+      <div className="mt-3 flex items-center gap-2 sm:ms-4 sm:mt-0">
         <AutoSaveIndicator isDraft={localSurvey.status === "draft"} lastSaved={lastAutoSaved} />
         {!isStorageConfigured && (
           <div>
@@ -653,7 +653,7 @@ export const SurveyMenuBar = ({
         {localSurvey.status !== "draft" && (
           <Button
             disabled={disableSave}
-            className="mr-3"
+            className="me-3"
             size="sm"
             loading={isSurveySaving}
             onClick={() => handleSaveAndGoBack()}>

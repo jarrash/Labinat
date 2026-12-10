@@ -167,7 +167,7 @@ export function ConditionalLogic({
             {isOpen ? (
               <ChevronDownIcon className="size-4 text-slate-500" />
             ) : (
-              <ChevronRightIcon className="size-4 text-slate-500" />
+              <ChevronRightIcon className="size-4 text-slate-500 rtl:-scale-x-100" />
             )}
             {t("workspace.surveys.edit.conditional_logic")}
             <SplitIcon className="size-4 rotate-90" />
@@ -206,7 +206,7 @@ export function ConditionalLogic({
                         <Button
                           variant="secondary"
                           aria-label="More options"
-                          className="absolute top-3 right-3 flex size-10 items-center justify-center rounded-md">
+                          className="absolute end-3 top-3 flex size-10 items-center justify-center rounded-md">
                           <EllipsisVerticalIcon className="size-4 text-slate-700 hover:text-slate-950" />
                         </Button>
                       </DropdownMenuTrigger>

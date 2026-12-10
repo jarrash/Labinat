@@ -28,7 +28,7 @@ const PasswordInput = forwardRef<HTMLInputElement, PasswordInputProps>(
         />
         <button
           type="button"
-          className={cn("absolute top-1/2 right-3 -translate-y-1/2 transform")}
+          className={cn("absolute end-3 top-1/2 -translate-y-1/2 transform")}
           onClick={togglePasswordVisibility}>
           {showPassword ? (
             <EyeOff className="size-5 text-slate-400" />

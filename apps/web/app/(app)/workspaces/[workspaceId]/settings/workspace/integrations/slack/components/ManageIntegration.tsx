@@ -84,8 +84,8 @@ export const ManageIntegration = ({
         </div>
       )}
       <div className="flex w-full justify-end gap-x-4">
-        <div className="mr-6 flex items-center">
-          <span className="mr-4 size-4 rounded-full bg-green-600"></span>
+        <div className="me-6 flex items-center">
+          <span className="me-4 size-4 rounded-full bg-green-600"></span>
           <span className="text-slate-500">
             {t("workspace.integrations.slack.connected_with_team", {
               team: slackIntegration.config.key.team?.name,
@@ -108,7 +108,7 @@ export const ManageIntegration = ({
       ) : (
         <div className="mt-4 flex w-full flex-col items-center justify-center">
           <div className="mt-6 w-full rounded-lg border border-slate-200">
-            <div className="grid h-12 grid-cols-8 content-center rounded-lg bg-slate-100 text-left text-sm font-semibold text-slate-900">
+            <div className="grid h-12 grid-cols-8 content-center rounded-lg bg-slate-100 text-start text-sm font-semibold text-slate-900">
               <div className="col-span-2 hidden text-center sm:block">{t("common.survey")}</div>
               <div className="col-span-2 hidden text-center sm:block">
                 {t("workspace.integrations.slack.channel_name")}

@@ -65,7 +65,7 @@ export const ElementToggleTable = ({
   return (
     <table className="mt-4 w-full table-fixed">
       <thead>
-        <tr className="text-left text-slate-800">
+        <tr className="text-start text-slate-800">
           <th className="w-1/4 text-sm font-semibold">
             {type === "address"
               ? t("workspace.surveys.edit.address_fields")

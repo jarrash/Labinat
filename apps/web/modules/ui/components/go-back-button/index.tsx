@@ -25,7 +25,7 @@ export const GoBackButton = ({ url }: Readonly<GoBackButtonProps>) => {
 
         router.back();
       }}>
-      <ArrowLeftIcon />
+      <ArrowLeftIcon className="rtl:-scale-x-100" />
       {t("common.back")}
     </Button>
   );

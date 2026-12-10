@@ -157,7 +157,7 @@ export const ThemeStyling = ({
       <form onSubmit={form.handleSubmit(onSubmit)}>
         <div className="flex">
           {/* Styling settings */}
-          <div className="relative flex w-1/2 flex-col pr-6">
+          <div className="relative flex w-1/2 flex-col pe-6">
             <div className="flex flex-1 flex-col gap-4">
               <div className="flex flex-col gap-4 rounded-lg bg-slate-50 p-4">
                 <div className="flex items-center gap-6">
@@ -216,7 +216,7 @@ export const ThemeStyling = ({
                       variant="default"
                       className="h-10 justify-center gap-1"
                       onClick={() => setConfirmSuggestColorsOpen(true)}>
-                      <SparklesIcon className="mr-2 size-4" />
+                      <SparklesIcon className="me-2 size-4" />
                       {t("workspace.look.suggest_colors")}
                     </Button>
                   </div>

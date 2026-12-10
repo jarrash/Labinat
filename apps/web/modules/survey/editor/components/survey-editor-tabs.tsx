@@ -93,12 +93,12 @@ export const SurveyEditorTabs = ({
                 "flex h-full items-center border-b-2 px-3 text-sm font-medium"
               )}
               aria-current={tab.id === activeId ? "page" : undefined}>
-              {tab.icon && <div className="mr-2 size-5">{tab.icon}</div>}
+              {tab.icon && <div className="me-2 size-5">{tab.icon}</div>}
               {tab.label}
-              {tab.alert && <AlertTriangleIcon className="ml-1.5 size-4 text-amber-500" />}
+              {tab.alert && <AlertTriangleIcon className="ms-1.5 size-4 text-amber-500" />}
             </button>
             {index < tabsToDisplay.length - 1 && (
-              <ChevronRightIcon className="size-4 text-slate-300" aria-hidden="true" />
+              <ChevronRightIcon className="size-4 text-slate-300 rtl:-scale-x-100" aria-hidden="true" />
             )}
           </Fragment>
         ))}

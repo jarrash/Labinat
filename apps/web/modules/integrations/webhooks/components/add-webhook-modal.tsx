@@ -242,7 +242,7 @@ export const AddWebhookModal = ({
                   type="button"
                   variant="secondary"
                   loading={hittingEndpoint}
-                  className="ml-2 whitespace-nowrap"
+                  className="ms-2 whitespace-nowrap"
                   disabled={testEndpointInput.trim() === ""}
                   onClick={() => {
                     handleTestEndpoint(true);

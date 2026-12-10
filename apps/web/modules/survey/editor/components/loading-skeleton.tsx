@@ -17,7 +17,7 @@ export const LoadingSkeleton = () => (
       </div>
 
       {/* Right Part - Simple Box */}
-      <div className="ml-4 flex h-full w-1/2 flex-col">
+      <div className="ms-4 flex h-full w-1/2 flex-col">
         <div className="ph-no-capture h-full animate-pulse rounded-lg bg-slate-200"></div>
       </div>
     </div>

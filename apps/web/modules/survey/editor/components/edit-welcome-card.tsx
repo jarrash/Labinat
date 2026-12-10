@@ -72,7 +72,7 @@ export const EditWelcomeCard = ({
       <div
         className={cn(
           open ? "bg-slate-50" : "",
-          "flex w-10 items-center justify-center rounded-l-lg border-b border-l border-t group-aria-expanded:rounded-bl-none",
+          "flex w-10 items-center justify-center rounded-s-lg border-s border-t border-b group-aria-expanded:rounded-es-none",
           isInvalid ? "bg-red-400" : "bg-white group-hover:bg-slate-50"
         )}>
         <Hand className="size-4" />
@@ -80,10 +80,10 @@ export const EditWelcomeCard = ({
       <Collapsible.Root
         open={open}
         onOpenChange={setOpen}
-        className="flex-1 rounded-r-lg border border-slate-200 transition-all duration-200 ease-in-out">
+        className="flex-1 rounded-e-lg border border-slate-200 transition-all duration-200 ease-in-out">
         <Collapsible.CollapsibleTrigger
           asChild
-          className="flex cursor-pointer justify-between rounded-r-lg p-4 hover:bg-slate-50">
+          className="flex cursor-pointer justify-between rounded-e-lg p-4 hover:bg-slate-50">
           <div>
             <div className="inline-flex">
               <div>
@@ -188,7 +188,7 @@ export const EditWelcomeCard = ({
               </div>
             </div>
             <div className="mt-8 flex items-center">
-              <div className="mr-2">
+              <div className="me-2">
                 <Switch
                   id="timeToFinish"
                   name="timeToFinish"
@@ -207,7 +207,7 @@ export const EditWelcomeCard = ({
             </div>
             {localSurvey?.type === "link" && (
               <div className="mt-6 flex items-center">
-                <div className="mr-2">
+                <div className="me-2">
                   <Switch
                     id="showResponseCount"
                     name="showResponseCount"

@@ -96,7 +96,7 @@ export const ShareView = ({ tabs, activeId, setActiveId }: ShareViewProps) => {
             } as React.CSSProperties
           }>
           <Sidebar className="relative h-full p-0" variant="inset" collapsible="icon">
-            <SidebarContent className="h-full rounded-l-lg border-r border-slate-200 bg-white p-4">
+            <SidebarContent className="h-full rounded-s-lg border-e border-slate-200 bg-white p-4">
               {sideBarGroups.map((group) => (
                 <SidebarGroup className="p-0" key={group.id}>
                   <SidebarGroupLabel>
@@ -130,7 +130,7 @@ export const ShareView = ({ tabs, activeId, setActiveId }: ShareViewProps) => {
           </Sidebar>
         </SidebarProvider>
         <div
-          className={`h-full w-full grow overflow-y-auto rounded-lg bg-slate-50 px-4 py-6 md:rounded-l-lg lg:col-span-3 lg:p-6`}>
+          className={`h-full w-full grow overflow-y-auto rounded-lg bg-slate-50 px-4 py-6 md:rounded-s-lg lg:col-span-3 lg:p-6`}>
           {renderActiveTab()}
           <div className="flex justify-center gap-2 rounded-md pt-6 text-center md:hidden">
             {tabs.map((tab) => (

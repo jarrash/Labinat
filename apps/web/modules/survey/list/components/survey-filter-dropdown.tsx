@@ -37,7 +37,7 @@ export const SurveyFilterDropdown = ({
       <DropdownMenuTrigger asChild className={triggerClasses}>
         <div className="flex w-full items-center justify-between">
           <span className="text-sm">{title}</span>
-          <ChevronDownIcon className="ml-2 size-4" />
+          <ChevronDownIcon className="ms-2 size-4" />
         </div>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="start" className="bg-slate-900">

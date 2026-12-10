@@ -259,7 +259,7 @@ export const BlockCard = ({
         className={cn(
           // isBlockInvalid ? "bg-red-400" : isBlockOpen ? "bg-slate-700" : "bg-slate-400",
           blockSidebarColorClass,
-          "top-0 w-10 rounded-l-lg p-2 text-center text-sm text-white hover:cursor-grab hover:bg-slate-600",
+          "top-0 w-10 rounded-s-lg p-2 text-center text-sm text-white hover:cursor-grab hover:bg-slate-600",
           "flex flex-col items-center justify-between gap-2"
         )}>
         <div className="mt-3 flex w-full items-center justify-center rounded-full bg-white p-1 text-xs font-medium text-slate-900">
@@ -273,7 +273,7 @@ export const BlockCard = ({
           <GripIcon className="size-4" />
         </button>
       </div>
-      <div className="flex-1 rounded-r-lg border border-slate-200">
+      <div className="flex-1 rounded-e-lg border border-slate-200">
         <Collapsible.Root
           open={!isBlockCollapsed}
           onOpenChange={() => setIsBlockCollapsed(!isBlockCollapsed)}
@@ -413,9 +413,9 @@ export const BlockCard = ({
                               className="flex items-center text-sm text-slate-700"
                               aria-label="Toggle advanced settings">
                               {openAdvanced ? (
-                                <ChevronDownIcon className="mr-1 h-4 w-3" />
+                                <ChevronDownIcon className="me-1 h-4 w-3" />
                               ) : (
-                                <ChevronRightIcon className="mr-2 h-4 w-3" />
+                                <ChevronRightIcon className="me-2 h-4 w-3 rtl:-scale-x-100" />
                               )}
                               {openAdvanced
                                 ? t("workspace.surveys.edit.hide_question_settings")

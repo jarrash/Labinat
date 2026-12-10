@@ -48,7 +48,7 @@ export const ActionActivityTab = ({ actionClass }: ActivityTabProps) => {
 
   return (
     <div className="grid grid-cols-3 pb-2">
-      <div className="col-span-2 space-y-4 pr-6">
+      <div className="col-span-2 space-y-4 pe-6">
         <div>
           <Label className="text-slate-500">{t("common.active_surveys")}</Label>
           {activeSurveys?.length === 0 && <p className="text-sm text-slate-900">-</p>}
@@ -80,8 +80,8 @@ export const ActionActivityTab = ({ actionClass }: ActivityTabProps) => {
         <div>
           <Label className="block text-xs font-normal text-slate-500">{t("common.type")}</Label>
           <div className="mt-1 flex items-center">
-            <div className="mr-1.5 size-4 text-slate-600">{ACTION_TYPE_ICON_LOOKUP[actionClass.type]}</div>
-            <p className="text-sm capitalize text-slate-700">{actionClass.type}</p>
+            <div className="me-1.5 size-4 text-slate-600">{ACTION_TYPE_ICON_LOOKUP[actionClass.type]}</div>
+            <p className="text-sm text-slate-700 capitalize">{actionClass.type}</p>
           </div>
         </div>
       </div>

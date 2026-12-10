@@ -118,7 +118,7 @@ export const MediaBackground: React.FC<MediaBackgroundProps> = ({
                 onLoadingComplete={() => setBackgroundLoaded(true)}
               />
               {authorDetailsForUnsplash.authorName && (
-                <div className="absolute right-6 bottom-4 z-10 ml-auto hidden w-max text-xs text-slate-400 md:block">
+                <div className="absolute end-6 bottom-4 z-10 ms-auto hidden w-max text-xs text-slate-400 md:block">
                   <span>{t("common.photo_by")}</span>
                   <Link
                     href={authorDetailsForUnsplash.authorURL + "?utm_source=formbricks&utm_medium=referral"}

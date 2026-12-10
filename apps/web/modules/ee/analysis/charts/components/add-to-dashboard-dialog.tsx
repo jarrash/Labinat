@@ -92,7 +92,7 @@ export function AddToDashboardDialog({
                     <SelectItem key={dashboard.id} value={dashboard.id} disabled={dashboard.containsChart}>
                       {dashboard.name}
                       {dashboard.containsChart && (
-                        <span className="ml-2 text-xs text-gray-500">
+                        <span className="ms-2 text-xs text-gray-500">
                           ({t("workspace.analysis.charts.already_on_dashboard")})
                         </span>
                       )}

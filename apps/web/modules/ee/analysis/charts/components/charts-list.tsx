@@ -25,8 +25,8 @@ export const ChartsList = async ({
 
   return (
     <div className="rounded-xl border border-slate-200 bg-white shadow-xs">
-      <div className="grid h-12 grid-cols-7 content-center border-b text-left text-sm font-semibold text-slate-900">
-        <div className="col-span-3 pl-6">{t("common.title")}</div>
+      <div className="grid h-12 grid-cols-7 content-center border-b text-start text-sm font-semibold text-slate-900">
+        <div className="col-span-3 ps-6">{t("common.title")}</div>
         <div className="col-span-1 hidden text-center sm:block">{t("common.created_by")}</div>
         <div className="col-span-1 hidden text-center sm:block">{t("common.created_at")}</div>
         <div className="col-span-1 hidden text-center sm:block">{t("common.updated_at")}</div>

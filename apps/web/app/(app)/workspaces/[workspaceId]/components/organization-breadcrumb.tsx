@@ -95,7 +95,7 @@ export const OrganizationBreadcrumb = ({
             {isOrganizationDropdownOpen ? (
               <ChevronDownIcon className="size-3" strokeWidth={1.5} />
             ) : (
-              <ChevronRightIcon className="size-3" strokeWidth={1.5} />
+              <ChevronRightIcon className="size-3 rtl:-scale-x-100" strokeWidth={1.5} />
             )}
           </div>
         </DropdownMenuTrigger>
@@ -120,7 +120,7 @@ export const OrganizationBreadcrumb = ({
                   handleSettingChange(`/organizations/${currentOrganizationId}/settings/general`)
                 }
                 className="cursor-pointer">
-                <SettingsIcon className="mr-2 size-4" />
+                <SettingsIcon className="me-2 size-4" />
                 {t("common.settings")}
               </DropdownMenuCheckboxItem>
             </>

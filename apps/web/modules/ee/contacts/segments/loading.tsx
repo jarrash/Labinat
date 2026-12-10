@@ -12,8 +12,8 @@ const Loading = async () => {
         <ContactsSecondaryNavigation activeId="segments" loading />
       </PageHeader>
       <div className="rounded-xl border border-slate-200 bg-white shadow-xs">
-        <div className="grid h-12 grid-cols-7 content-center border-b text-left text-sm font-semibold text-slate-900">
-          <div className="col-span-4 pl-6">{t("common.title")}</div>
+        <div className="grid h-12 grid-cols-7 content-center border-b text-start text-sm font-semibold text-slate-900">
+          <div className="col-span-4 ps-6">{t("common.title")}</div>
           <div className="col-span-1 hidden text-center sm:block">{t("common.surveys")}</div>
           <div className="col-span-1 hidden text-center sm:block">{t("common.updated_at")}</div>
           <div className="col-span-1 hidden text-center sm:block">{t("common.created_at")}</div>
@@ -23,7 +23,7 @@ const Loading = async () => {
             <div
               key={`${index.toString()}-segment-loading`}
               className="m-2 grid h-16 grid-cols-7 content-center rounded-lg transition-colors ease-in-out hover:bg-slate-100">
-              <div className="col-span-4 flex items-center pl-6 text-sm">
+              <div className="col-span-4 flex items-center ps-6 text-sm">
                 <div className="flex items-center gap-4">
                   <UsersIcon className="size-5 shrink-0 animate-pulse text-slate-500" />
                   <div className="flex flex-col">

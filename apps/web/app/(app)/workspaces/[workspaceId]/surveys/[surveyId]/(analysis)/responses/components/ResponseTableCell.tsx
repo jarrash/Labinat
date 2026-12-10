@@ -49,8 +49,8 @@ const ResponseTableCellComponent = ({
         "border-slate-200 bg-white shadow-none group-hover:bg-slate-100",
         row.getIsSelected() && "bg-slate-100",
         {
-          "border-r": !cell.column.getIsLastColumn(),
-          "border-l": !cell.column.getIsFirstColumn(),
+          "border-e": !cell.column.getIsLastColumn(),
+          "border-s": !cell.column.getIsFirstColumn(),
         }
       )}
       style={cellStyles}

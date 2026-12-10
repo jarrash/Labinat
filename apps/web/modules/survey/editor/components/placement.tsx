@@ -59,7 +59,7 @@ export const Placement = ({
           data-testid="placement-preview"
           className={cn(
             hasOverlay && !clickOutsideClose ? "cursor-not-allowed" : "",
-            "relative ml-8 h-40 w-full rounded-sm",
+            "relative ms-8 h-40 w-full rounded-sm",
             getOverlayStyle()
           )}>
           <div

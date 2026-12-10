@@ -30,7 +30,7 @@ export const WorkspaceLookSettingsLoading = () => {
         description={t("workspace.look.theme_settings_description")}>
         <div className="flex animate-pulse">
           <div className="w-1/2">
-            <div className="flex flex-col gap-4 pr-6">
+            <div className="flex flex-col gap-4 pe-6">
               <div className="flex flex-col gap-4 rounded-lg bg-slate-50 p-4">
                 <div className="flex items-center gap-6">
                   <Switch />
@@ -89,15 +89,15 @@ export const WorkspaceLookSettingsLoading = () => {
             <div className="relative mb-3 flex h-fit w-5/6 items-center justify-center rounded-lg border border-slate-300 bg-slate-200">
               <div className="flex h-[90%] max-h-[90%] w-4/6 flex-1 flex-col">
                 <div className="flex h-8 w-full items-center rounded-t-lg bg-slate-100">
-                  <div className="ml-6 flex gap-x-2">
+                  <div className="ms-6 flex gap-x-2">
                     <div className="size-3 rounded-full bg-red-500"></div>
                     <div className="size-3 rounded-full bg-amber-500"></div>
                     <div className="size-3 rounded-full bg-emerald-500"></div>
                   </div>
-                  <div className="ml-4 flex w-full justify-between font-mono text-sm text-slate-400">
+                  <div className="ms-4 flex w-full justify-between font-mono text-sm text-slate-400">
                     <p>{t("common.preview")}</p>
 
-                    <div className="flex items-center pr-6">{t("common.restart")}</div>
+                    <div className="flex items-center pe-6">{t("common.restart")}</div>
                   </div>
                 </div>
 
@@ -142,7 +142,7 @@ export const WorkspaceLookSettingsLoading = () => {
                 </div>
               ))}
             </RadioGroup>
-            <div className="relative ml-8 h-40 w-full rounded-sm bg-slate-200">
+            <div className="relative ms-8 h-40 w-full rounded-sm bg-slate-200">
               <div className={cn("absolute bottom-3 h-16 w-16 rounded-sm bg-slate-700 sm:right-3")}></div>
             </div>
           </div>

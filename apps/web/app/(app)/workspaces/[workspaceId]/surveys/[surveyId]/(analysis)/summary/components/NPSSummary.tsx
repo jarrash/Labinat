@@ -125,7 +125,7 @@ export const NPSSummary = ({ elementSummary, survey, setFilter }: NPSSummaryProp
                   onClick={() => applyFilter(group)}>
                   <div
                     className={`mb-2 flex justify-between ${group === "dismissed" ? "mb-2 border-t bg-white pt-4 text-sm md:text-base" : ""}`}>
-                    <div className="mr-8 flex gap-x-1">
+                    <div className="me-8 flex gap-x-1">
                       <p
                         className={`font-semibold text-slate-700 capitalize ${group === "dismissed" ? "" : "text-slate-700"}`}>
                         {group}

@@ -97,7 +97,7 @@ export const MultipleChoiceSummary = ({
         additionalInfo={
           elementSummary.type === "multipleChoiceMulti" ? (
             <div className="flex items-center rounded-lg bg-slate-100 p-2">
-              <InboxIcon className="mr-2 size-4" />
+              <InboxIcon className="me-2 size-4" />
               {t("common.count_selections", { count: elementSummary.selectionCount })}
             </div>
           ) : undefined
@@ -116,7 +116,7 @@ export const MultipleChoiceSummary = ({
                   onClick={() => applyChoiceFilter(result)}
                   onKeyDown={(event) => handleChoiceKeyDown(event, result)}>
                   <div className="text flex flex-col justify-between px-2 pb-2 sm:flex-row">
-                    <div className="mr-8 flex w-full justify-between gap-x-2 sm:justify-normal">
+                    <div className="me-8 flex w-full justify-between gap-x-2 sm:justify-normal">
                       <p className="font-semibold text-slate-700 underline-offset-4 group-hover:underline">
                         {result.value}
                       </p>
@@ -137,11 +137,11 @@ export const MultipleChoiceSummary = ({
                 </div>
                 {result.others && result.others.length > 0 && (
                   <div className="mt-4 rounded-lg border border-slate-200">
-                    <div className="grid h-12 grid-cols-2 content-center rounded-t-lg bg-slate-100 text-left text-sm font-semibold text-slate-900">
-                      <div className="col-span-1 pl-6">
+                    <div className="grid h-12 grid-cols-2 content-center rounded-t-lg bg-slate-100 text-start text-sm font-semibold text-slate-900">
+                      <div className="col-span-1 ps-6">
                         {t("workspace.surveys.summary.other_values_found")}
                       </div>
-                      <div className="col-span-1 pl-6">{surveyType === "app" && t("common.user")}</div>
+                      <div className="col-span-1 ps-6">{surveyType === "app" && t("common.user")}</div>
                     </div>
                     {result.others
                       .filter((otherValue) => otherValue.value !== "")
@@ -149,7 +149,7 @@ export const MultipleChoiceSummary = ({
                       .map((otherValue, idx) => (
                         <div key={`${idx}-${otherValue}`} dir="auto">
                           {surveyType === "link" && (
-                            <div className="ph-no-capture col-span-1 m-2 flex h-10 items-center rounded-lg pl-4 text-sm font-medium text-slate-900">
+                            <div className="ph-no-capture col-span-1 m-2 flex h-10 items-center rounded-lg ps-4 text-sm font-medium text-slate-900">
                               <span>{otherValue.value}</span>
                             </div>
                           )}
@@ -161,10 +161,10 @@ export const MultipleChoiceSummary = ({
                                   : { pathname: null }
                               }
                               className="m-2 grid h-16 grid-cols-2 items-center rounded-lg text-sm hover:bg-slate-100">
-                              <div className="ph-no-capture col-span-1 pl-4 font-medium text-slate-900">
+                              <div className="ph-no-capture col-span-1 ps-4 font-medium text-slate-900">
                                 <span>{otherValue.value}</span>
                               </div>
-                              <div className="ph-no-capture col-span-1 flex items-center gap-x-4 pl-6 font-medium text-slate-900">
+                              <div className="ph-no-capture col-span-1 flex items-center gap-x-4 ps-6 font-medium text-slate-900">
                                 {otherValue.contact.id && <PersonAvatar personId={otherValue.contact.id} />}
                                 <span>
                                   {getContactIdentifier(otherValue.contact, otherValue.contactAttributes)}

@@ -50,7 +50,7 @@ export const SurveyStatusDropdown = () => {
     <>
       {survey.status === "draft" ? (
         <div className="flex items-center">
-          <p className="text-sm italic text-slate-600">{t("common.draft")}</p>
+          <p className="text-sm text-slate-600 italic">{t("common.draft")}</p>
         </div>
       ) : (
         <Select
@@ -62,7 +62,7 @@ export const SurveyStatusDropdown = () => {
             <SelectValue>
               <div className="flex items-center">
                 <SurveyStatusIndicator status={survey.status} isScheduled={isScheduled} />
-                <span className="ml-2 text-sm text-slate-700">
+                <span className="ms-2 text-sm text-slate-700">
                   {survey.status === "inProgress" && t("common.in_progress")}
                   {survey.status === "paused" && (isScheduled ? t("common.scheduled") : t("common.paused"))}
                   {survey.status === "completed" && t("common.completed")}

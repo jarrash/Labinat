@@ -53,7 +53,7 @@ export const WebhookCreatedModal = ({ open, webhook, onClose }: WebhookCreatedMo
               <Button
                 type="button"
                 variant="secondary"
-                className="ml-2 whitespace-nowrap"
+                className="ms-2 whitespace-nowrap"
                 onClick={() => copyToClipboard(webhook.secret ?? "")}>
                 {copied ? (
                   <>

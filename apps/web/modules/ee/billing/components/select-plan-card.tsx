@@ -136,7 +136,7 @@ export const SelectPlanCard = ({
             <p className="mt-2 text-slate-600">{copy.subheader}</p>
           </div>
 
-          <ul className="my-3 w-full space-y-3 text-left">
+          <ul className="my-3 w-full space-y-3 text-start">
             {SELECT_PLAN_FEATURE_KEYS.map((key) => (
               <li key={key} className="flex items-center gap-3 text-slate-700">
                 <CheckIcon className="size-5 shrink-0 text-slate-900" />

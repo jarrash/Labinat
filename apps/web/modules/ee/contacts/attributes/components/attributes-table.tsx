@@ -294,7 +294,7 @@ export const AttributesTable = ({
                             key={cell.id}
                             style={getCommonPinningStyles(cell.column)}
                             className="bg-white px-4 py-2">
-                            <div className="flex w-full items-center justify-center pr-4">
+                            <div className="flex w-full items-center justify-center pe-4">
                               {/* Empty checkbox space for system attributes */}
                             </div>
                           </TableCell>

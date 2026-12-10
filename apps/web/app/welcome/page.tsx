@@ -191,7 +191,7 @@ const Page = async () => {
           <Button asChild size="lg" className="rounded-2xl px-8 py-6 text-base">
             <Link href="/auth/signup">
               {t("marketing.landing.cta_primary")}
-              <ArrowRightIcon className="size-4" />
+              <ArrowRightIcon className="size-4 rtl:-scale-x-100" />
             </Link>
           </Button>
           <Button

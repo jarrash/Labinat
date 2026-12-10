@@ -74,7 +74,7 @@ function ElementMedia({ imgUrl, videoUrl, altText = "Image" }: Readonly<ElementM
         target="_blank"
         rel="noreferrer"
         aria-label="Open in new tab"
-        className="bg-opacity-40 hover:bg-opacity-65 absolute right-2 bottom-2 flex items-center gap-2 rounded-md bg-slate-800 p-1.5 text-white opacity-0 backdrop-blur-lg transition duration-300 ease-in-out group-hover/image:opacity-100">
+        className="bg-opacity-40 hover:bg-opacity-65 absolute end-2 bottom-2 flex items-center gap-2 rounded-md bg-slate-800 p-1.5 text-white opacity-0 backdrop-blur-lg transition duration-300 ease-in-out group-hover/image:opacity-100">
         {imgUrl ? <Download size={20} /> : <ExternalLink size={20} />}
       </a>
     </div>

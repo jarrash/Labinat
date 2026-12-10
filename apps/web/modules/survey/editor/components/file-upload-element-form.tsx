@@ -123,7 +123,7 @@ export const FileUploadElementForm = ({
                 subheader: createI18nString("", surveyLanguageCodes),
               });
             }}>
-            <PlusIcon className="mr-1 size-4" />
+            <PlusIcon className="me-1 size-4" />
             {t("workspace.surveys.edit.add_description")}
           </Button>
         )}
@@ -173,7 +173,7 @@ export const FileUploadElementForm = ({
 
                         updateElement(elementIdx, { maxSizeInMB: Number.parseInt(e.target.value, 10) });
                       }}
-                      className="mr-2 ml-2 inline w-20 bg-white text-center text-sm"
+                      className="ms-2 me-2 inline w-20 bg-white text-center text-sm"
                     />
                   ),
                 }}

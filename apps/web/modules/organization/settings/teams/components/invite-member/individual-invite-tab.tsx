@@ -187,7 +187,7 @@ export const IndividualInviteTab = ({
             <AlertDescription className="flex">
               {t("workspace.settings.teams.upgrade_plan_notice_message")}
               <Link
-                className="ml-1 underline"
+                className="ms-1 underline"
                 target="_blank"
                 href={
                   isFormbricksCloud

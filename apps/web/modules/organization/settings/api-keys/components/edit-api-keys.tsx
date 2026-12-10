@@ -168,7 +168,7 @@ export const EditAPIKeys = ({
   return (
     <div className="space-y-4">
       <div className="rounded-lg border border-slate-200">
-        <div className="grid h-12 grid-cols-10 content-center rounded-t-lg bg-slate-100 px-6 text-left text-sm font-semibold text-slate-900">
+        <div className="grid h-12 grid-cols-10 content-center rounded-t-lg bg-slate-100 px-6 text-start text-sm font-semibold text-slate-900">
           <div className="col-span-4 sm:col-span-2">{t("common.label")}</div>
           <div className="col-span-4 hidden sm:col-span-5 sm:block">{t("workspace.api_keys.api_key")}</div>
           <div className="col-span-4 sm:col-span-2">{t("common.created_at")}</div>
@@ -183,7 +183,7 @@ export const EditAPIKeys = ({
             apiKeysLocal?.map((apiKey) => (
               <div
                 role="button"
-                className="grid h-12 w-full grid-cols-10 content-center items-center rounded-lg px-6 text-left text-sm text-slate-900 hover:bg-slate-50 focus:bg-slate-50 focus:outline-hidden"
+                className="grid h-12 w-full grid-cols-10 content-center items-center rounded-lg px-6 text-start text-sm text-slate-900 hover:bg-slate-50 focus:bg-slate-50 focus:outline-hidden"
                 onClick={() => {
                   setActiveKey(apiKey);
                   setViewPermissionsOpen(true);
@@ -199,7 +199,7 @@ export const EditAPIKeys = ({
                 data-testid="api-key-row"
                 key={apiKey.id}>
                 <div className="col-span-4 font-semibold sm:col-span-2">{apiKey.label}</div>
-                <div className="col-span-4 hidden pr-4 sm:col-span-5 sm:block">
+                <div className="col-span-4 hidden pe-4 sm:col-span-5 sm:block">
                   <ApiKeyDisplay apiKey={apiKey.actualKey ?? ""} />
                 </div>
                 <div className="col-span-4 sm:col-span-2">

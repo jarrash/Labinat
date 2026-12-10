@@ -59,7 +59,7 @@ export function WorkspaceRow(props: Readonly<WorkspaceRowProps>) {
                   emptyDropdownText={t("workspace.surveys.edit.no_option_found")}
                 />
               </div>
-              {error?.message && <FormError className="text-left">{error.message}</FormError>}
+              {error?.message && <FormError className="text-start">{error.message}</FormError>}
             </FormItem>
           );
         }}

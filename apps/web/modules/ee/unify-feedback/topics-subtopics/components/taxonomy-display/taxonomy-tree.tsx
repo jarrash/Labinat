@@ -134,7 +134,7 @@ const TaxonomyTreeRow = ({
     <>
       <div
         className={cn(
-          "group flex min-h-9 items-center gap-1 rounded-md pr-2 text-sm transition-colors",
+          "group flex min-h-9 items-center gap-1 rounded-md pe-2 text-sm transition-colors",
           rowStateClass
         )}
         style={{ paddingLeft: `${depth * 16 + 4}px` }}>
@@ -147,7 +147,13 @@ const TaxonomyTreeRow = ({
           )}
           disabled={!hasChildren}
           onClick={() => hasChildren && onToggleExpand(node.id)}>
-          <ChevronRightIcon className={cn("size-4 transition-transform", isExpanded && "rotate-90")} />
+          <ChevronRightIcon
+            className={cn(
+              "size-4 transition-transform",
+              isExpanded && "rotate-90",
+              !isExpanded && "rtl:-scale-x-100"
+            )}
+          />
         </button>
 
         {isRenaming ? (
@@ -156,7 +162,7 @@ const TaxonomyTreeRow = ({
           <>
             <button
               type="button"
-              className="min-w-0 flex-1 truncate py-2 text-left font-medium"
+              className="min-w-0 flex-1 truncate py-2 text-start font-medium"
               onClick={() => onSelect(node)}>
               {node.label}
             </button>

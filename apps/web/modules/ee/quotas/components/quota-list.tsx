@@ -28,7 +28,7 @@ export const QuotaList = ({ quotas, onEdit, deleteQuota, duplicateQuota }: Quota
           onClick={() => onEdit(quota)}
           role="button"
           tabIndex={0}>
-          <div className="text-left">
+          <div className="text-start">
             <Label className="text-sm font-medium text-slate-800">{quota.name}</Label>
             <div className="mt-1 text-sm text-slate-500">
               {t("workspace.surveys.edit.quotas.limited_to_x_responses", {

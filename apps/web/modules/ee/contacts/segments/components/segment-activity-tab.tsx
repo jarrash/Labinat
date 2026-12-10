@@ -20,7 +20,7 @@ export const SegmentActivityTab = ({ currentSegment, activitySummary }: SegmentA
 
   return (
     <div className="grid grid-cols-3 pb-2">
-      <div className="col-span-2 space-y-4 pr-6">
+      <div className="col-span-2 space-y-4 pe-6">
         <div>
           <Label className="text-slate-500">{t("common.active_surveys")}</Label>
           {!activeSurveys?.length && <p className="text-sm text-slate-900">-</p>}

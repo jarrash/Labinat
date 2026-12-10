@@ -48,7 +48,7 @@ export const ElementSkip = ({
                   <CheckCircle2Icon className="absolute top-0 w-6 min-w-6 rounded-full bg-white p-0.25 text-slate-400" />
                 </div>
               }
-              <div className="ml-6 flex flex-col text-slate-700">{t("common.welcome_card")}</div>
+              <div className="ms-6 flex flex-col text-slate-700">{t("common.welcome_card")}</div>
             </div>
           )}
           {status === "skipped" && (
@@ -74,7 +74,7 @@ export const ElementSkip = ({
                   </TooltipProvider>
                 )}
               </div>
-              <div className="ml-6 flex flex-col">
+              <div className="ms-6 flex flex-col">
                 {skippedElements?.map((questionId) => {
                   return (
                     <p className="my-2" key={questionId}>
@@ -111,7 +111,7 @@ export const ElementSkip = ({
                   <XCircleIcon className="min-h-6 min-w-6 rounded-full bg-white text-slate-400" />
                 </div>
               </div>
-              <div className="mb-2 ml-4 flex flex-col">
+              <div className="ms-4 mb-2 flex flex-col">
                 <p
                   data-testid="tooltip-survey_closed"
                   className="mb-2 w-fit rounded-lg bg-slate-100 px-2 font-medium text-slate-700">

@@ -238,7 +238,7 @@ export const TeamSettingsModal = ({
                         disabled={!isOwnerOrManager && !isTeamAdminMember}
                       />
                     </FormControl>
-                    {error?.message && <FormError className="text-left">{error.message}</FormError>}
+                    {error?.message && <FormError className="text-start">{error.message}</FormError>}
                   </FormItem>
                 )}
               />
@@ -280,7 +280,7 @@ export const TeamSettingsModal = ({
                         ))}
                       </div>
                       {error?.root?.message && (
-                        <FormError className="text-left">{error.root.message}</FormError>
+                        <FormError className="text-start">{error.root.message}</FormError>
                       )}
                     </FormItem>
                   )}
@@ -338,7 +338,7 @@ export const TeamSettingsModal = ({
                         ))}
                       </div>
                       {error?.root?.message && (
-                        <FormError className="text-left">{error.root.message}</FormError>
+                        <FormError className="text-start">{error.root.message}</FormError>
                       )}
                     </FormItem>
                   )}
