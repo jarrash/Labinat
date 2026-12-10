@@ -77,7 +77,7 @@ function UploadedFileItem({
       className={cn(
         "border-input-border bg-accent-selected text-input-text rounded-input relative m-1 rounded-md border"
       )}>
-      <div className="absolute top-0 right-0 m-2">
+      <div className="absolute end-0 top-0 m-2">
         <button
           type="button"
           onClick={(e) => {

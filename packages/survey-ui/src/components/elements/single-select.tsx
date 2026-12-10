@@ -226,7 +226,7 @@ function SingleSelectDropdownVariant({
             aria-invalid={Boolean(errorMessage)}
             aria-label={headline}>
             <span className="font-input font-input-weight text-input-text truncate">{displayText}</span>
-            <ChevronDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
+            <ChevronDown className="ms-2 h-4 w-4 shrink-0 opacity-50" />
           </Button>
         </DropdownMenuTrigger>
         <DropdownMenuContent
@@ -570,7 +570,7 @@ function OtherOptionLabel({
           }}
         />
         <RadioIndicator />
-        <span className={cn("mr-3 ml-3 grow", OPTION_LABEL_CLASS)}>{otherOptionLabel}</span>
+        <span className={cn("ms-3 me-3 grow", OPTION_LABEL_CLASS)}>{otherOptionLabel}</span>
       </label>
       {isOtherSelected ? (
         <Input

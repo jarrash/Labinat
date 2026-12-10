@@ -156,7 +156,10 @@ export const SecondaryNavigation = ({
         {visibleNavigation.map((navElem, index) => (
           <Fragment key={navElem.id}>
             {isSteps && index > 0 && (
-              <ChevronRightIcon className="size-4 shrink-0 text-slate-400" aria-hidden="true" />
+              <ChevronRightIcon
+                className="size-4 shrink-0 text-slate-400 rtl:-scale-x-100"
+                aria-hidden="true"
+              />
             )}
             {renderTab(navElem)}
           </Fragment>

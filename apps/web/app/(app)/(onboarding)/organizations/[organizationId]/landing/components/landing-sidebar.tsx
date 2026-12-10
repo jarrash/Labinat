@@ -83,7 +83,10 @@ export const LandingSidebar = ({
                 <p className="text-sm text-slate-500">{t("common.organization")}</p>
               </div>
               {isPending && <Loader2 className="size-4 animate-spin text-slate-600" strokeWidth={1.5} />}
-              <ChevronRightIcon className="size-4 shrink-0 text-slate-600" strokeWidth={1.5} />
+              <ChevronRightIcon
+                className="size-4 shrink-0 text-slate-600 rtl:-scale-x-100"
+                strokeWidth={1.5}
+              />
             </button>
           </DropdownMenuTrigger>
           <DropdownMenuContent side="right" sideOffset={10} alignOffset={5} align="end">

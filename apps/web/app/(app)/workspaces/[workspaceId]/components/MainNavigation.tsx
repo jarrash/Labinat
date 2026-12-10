@@ -553,7 +553,10 @@ export const MainNavigation = ({
                             {isPending && (
                               <Loader2 className="size-4 animate-spin text-slate-600" strokeWidth={1.5} />
                             )}
-                            <ChevronRightIcon className="size-4 shrink-0 text-slate-600" strokeWidth={1.5} />
+                            <ChevronRightIcon
+                              className="size-4 shrink-0 text-slate-600 rtl:-scale-x-100"
+                              strokeWidth={1.5}
+                            />
                           </>
                         )}
                       </button>
@@ -600,7 +603,10 @@ export const MainNavigation = ({
                             {isPending && (
                               <Loader2 className="size-4 animate-spin text-slate-600" strokeWidth={1.5} />
                             )}
-                            <ChevronRightIcon className="size-4 shrink-0 text-slate-600" strokeWidth={1.5} />
+                            <ChevronRightIcon
+                              className="size-4 shrink-0 text-slate-600 rtl:-scale-x-100"
+                              strokeWidth={1.5}
+                            />
                           </>
                         )}
                       </button>

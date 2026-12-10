@@ -76,7 +76,7 @@ export function ElementMedia({ imgUrl, videoUrl, altText = "Image", className }:
         rel="noreferrer"
         aria-label={t("common.open_in_new_tab")}
         className={cn(
-          "absolute right-2 bottom-2 flex items-center gap-2 rounded-md bg-slate-800/40 p-1.5",
+          "absolute end-2 bottom-2 flex items-center gap-2 rounded-md bg-slate-800/40 p-1.5",
           "text-white backdrop-blur-lg transition duration-300 ease-in-out",
           "opacity-0 group-hover/image:opacity-100 hover:bg-slate-800/65 focus:opacity-100"
         )}>

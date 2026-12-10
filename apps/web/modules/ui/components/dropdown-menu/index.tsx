@@ -41,9 +41,9 @@ const DropdownMenuSubTrigger: React.ComponentType<
       className
     )}
     {...props}>
-    {chevronSide === "left" && <ChevronLeft className="me-2 size-4" />}
+    {chevronSide === "left" && <ChevronLeft className="me-2 size-4 rtl:-scale-x-100" />}
     {children}
-    {chevronSide === "right" && <ChevronRight className="ms-auto size-4" />}
+    {chevronSide === "right" && <ChevronRight className="ms-auto size-4 rtl:-scale-x-100" />}
   </DropdownMenuPrimitive.SubTrigger>
 ));
 DropdownMenuSubTrigger.displayName = DropdownMenuPrimitive.SubTrigger.displayName;

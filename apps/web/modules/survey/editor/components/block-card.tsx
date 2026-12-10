@@ -415,7 +415,7 @@ export const BlockCard = ({
                               {openAdvanced ? (
                                 <ChevronDownIcon className="me-1 h-4 w-3" />
                               ) : (
-                                <ChevronRightIcon className="me-2 h-4 w-3" />
+                                <ChevronRightIcon className="me-2 h-4 w-3 rtl:-scale-x-100" />
                               )}
                               {openAdvanced
                                 ? t("workspace.surveys.edit.hide_question_settings")

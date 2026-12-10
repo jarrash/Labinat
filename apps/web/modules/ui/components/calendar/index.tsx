@@ -43,9 +43,9 @@ export const Calendar = ({ className, classNames, showOutsideDays = true, ...pro
       components={{
         Chevron: (props) => {
           if (props.orientation === "left") {
-            return <ChevronLeft className="size-4" />;
+            return <ChevronLeft className="size-4 rtl:-scale-x-100" />;
           } else if (props.orientation === "right") {
-            return <ChevronRight className="size-4" />;
+            return <ChevronRight className="size-4 rtl:-scale-x-100" />;
           }
           return <Chevron {...props} />;
         },

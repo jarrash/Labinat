@@ -98,7 +98,7 @@ export const SurveyEditorTabs = ({
               {tab.alert && <AlertTriangleIcon className="ms-1.5 size-4 text-amber-500" />}
             </button>
             {index < tabsToDisplay.length - 1 && (
-              <ChevronRightIcon className="size-4 text-slate-300" aria-hidden="true" />
+              <ChevronRightIcon className="size-4 text-slate-300 rtl:-scale-x-100" aria-hidden="true" />
             )}
           </Fragment>
         ))}

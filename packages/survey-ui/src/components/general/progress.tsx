@@ -21,7 +21,7 @@ function Progress({ className, value, ...props }: Readonly<ProgressProps>): Reac
     <ProgressPrimitive.Root
       data-slot="progress"
       value={progressValue}
-      className={cn("progress-track relative w-full overflow-hidden", className)}
+      className={cn("progress-track relative w-full overflow-hidden rtl:-scale-x-100", className)}
       {...props}>
       <ProgressPrimitive.Indicator
         ref={indicatorRef}

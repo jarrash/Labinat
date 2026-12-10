@@ -23,7 +23,7 @@ export const BackButton = ({ path }: BackButtonProps) => {
           router.back();
         }
       }}>
-      <ArrowLeftIcon />
+      <ArrowLeftIcon className="rtl:-scale-x-100" />
       {t("common.back")}
     </Button>
   );

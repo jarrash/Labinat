@@ -167,7 +167,7 @@ export function ConditionalLogic({
             {isOpen ? (
               <ChevronDownIcon className="size-4 text-slate-500" />
             ) : (
-              <ChevronRightIcon className="size-4 text-slate-500" />
+              <ChevronRightIcon className="size-4 text-slate-500 rtl:-scale-x-100" />
             )}
             {t("workspace.surveys.edit.conditional_logic")}
             <SplitIcon className="size-4 rotate-90" />

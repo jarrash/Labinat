@@ -142,7 +142,7 @@ export const WorkspaceBreadcrumb = ({
             <span>{workspaceName}</span>
             {isPending && <Loader2 className="size-3 animate-spin" strokeWidth={1.5} />}
             {isEnvironmentBreadcrumbVisible && !isWorkspaceDropdownOpen ? (
-              <ChevronRightIcon className="size-3" strokeWidth={1.5} />
+              <ChevronRightIcon className="size-3 rtl:-scale-x-100" strokeWidth={1.5} />
             ) : (
               <ChevronDownIcon className="size-3" strokeWidth={1.5} />
             )}

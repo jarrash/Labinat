@@ -147,7 +147,13 @@ const TaxonomyTreeRow = ({
           )}
           disabled={!hasChildren}
           onClick={() => hasChildren && onToggleExpand(node.id)}>
-          <ChevronRightIcon className={cn("size-4 transition-transform", isExpanded && "rotate-90")} />
+          <ChevronRightIcon
+            className={cn(
+              "size-4 transition-transform",
+              isExpanded && "rotate-90",
+              !isExpanded && "rtl:-scale-x-100"
+            )}
+          />
         </button>
 
         {isRenaming ? (

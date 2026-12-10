@@ -257,7 +257,7 @@ function DropdownVariant({
             aria-invalid={Boolean(errorMessage)}
             aria-label={headline}>
             <span className="font-input font-input-weight text-input-text truncate">{displayText}</span>
-            <ChevronDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
+            <ChevronDown className="ms-2 h-4 w-4 shrink-0 opacity-50" />
           </Button>
         </DropdownMenuTrigger>
         <DropdownMenuContent

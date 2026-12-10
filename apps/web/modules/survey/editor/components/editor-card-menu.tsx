@@ -316,7 +316,7 @@ export const EditorCardMenu = ({
                           e.stopPropagation();
                           moveElementToBlock(card.id, block.id);
                         }}
-                        icon={<ArrowRightIcon className="size-4" />}>
+                        icon={<ArrowRightIcon className="size-4 rtl:-scale-x-100" />}>
                         <span className="ms-2">{blockName}</span>
                       </DropdownMenuItem>
                     );

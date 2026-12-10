@@ -95,7 +95,7 @@ export const OrganizationBreadcrumb = ({
             {isOrganizationDropdownOpen ? (
               <ChevronDownIcon className="size-3" strokeWidth={1.5} />
             ) : (
-              <ChevronRightIcon className="size-3" strokeWidth={1.5} />
+              <ChevronRightIcon className="size-3 rtl:-scale-x-100" strokeWidth={1.5} />
             )}
           </div>
         </DropdownMenuTrigger>

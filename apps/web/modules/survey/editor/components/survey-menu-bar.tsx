@@ -597,7 +597,7 @@ export const SurveyMenuBar = ({
             onClick={() => {
               handleBack();
             }}>
-            <ArrowLeftIcon />
+            <ArrowLeftIcon className="rtl:-scale-x-100" />
             {t("common.back")}
           </Button>
         )}

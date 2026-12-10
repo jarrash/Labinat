@@ -82,7 +82,8 @@ const SKIP_DIRS = new Set(["node_modules", ".next", "email", "__mocks__"]);
  * Files whose left/right classes are intentionally physical:
  * - sheet/sidebar pair insets with physical `side="left|right"` props and slide animations;
  * - client-logo and the look-settings skeleton mirror the survey widget's placement on the customer's site;
- * - the enterprise page's decorative glow mixes insets with a physical `-translate-x`.
+ * - the enterprise page's decorative glow mixes insets with a physical `-translate-x`;
+ * - survey-container places the widget on the customer's page; language-switch and element-error already branch on `dir`.
  */
 const SKIP_FILES = new Set([
   "modules/ui/components/sheet/index.tsx",
@@ -90,13 +91,17 @@ const SKIP_FILES = new Set([
   "modules/ui/components/client-logo/index.tsx",
   "modules/workspaces/settings/look/loading.tsx",
   "organizations/[organizationId]/settings/enterprise/page.tsx",
+  "surveys/src/components/wrappers/survey-container.tsx",
+  "surveys/src/components/general/language-switch.tsx",
+  "survey-ui/src/components/general/element-error.tsx",
 ]);
 
 const collectFiles = (target: string, acc: string[] = []): string[] => {
   const stats = statSync(target);
   if (stats.isFile()) {
     const isSkipped = [...SKIP_FILES].some((skip) => target.endsWith(skip));
-    if (target.endsWith(".tsx") && !target.endsWith(".test.tsx") && !isSkipped) acc.push(target);
+    const isTestOrStory = /\.(test|stories)\.tsx$/.test(target);
+    if (target.endsWith(".tsx") && !isTestOrStory && !isSkipped) acc.push(target);
     return acc;
   }
   for (const entry of readdirSync(target)) {
@@ -110,7 +115,10 @@ const run = () => {
   const args = process.argv.slice(2);
   const check = args.includes("--check");
   const targets = args.filter((a) => a !== "--check");
-  const roots = targets.length > 0 ? targets : ["app", "modules"];
+  const roots =
+    targets.length > 0
+      ? targets
+      : ["app", "modules", "../../packages/surveys/src", "../../packages/survey-ui/src"];
 
   const changed: string[] = [];
   for (const file of roots.flatMap((root) => collectFiles(root))) {

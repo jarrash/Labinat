@@ -137,7 +137,7 @@ function PictureSelect({
                   </div>
                   {/* Selection indicator - Checkbox for multi select */}
                   <div
-                    className="absolute top-[5%] right-[5%]"
+                    className="absolute end-[5%] top-[5%]"
                     onPointerDown={(e) => {
                       e.stopPropagation();
                     }}>
@@ -189,7 +189,7 @@ function PictureSelect({
                   </div>
                   {/* Selection indicator - Radio button for single select */}
                   <div
-                    className="absolute top-[5%] right-[5%]"
+                    className="absolute end-[5%] top-[5%]"
                     onPointerDown={(e) => {
                       e.stopPropagation();
                     }}>
