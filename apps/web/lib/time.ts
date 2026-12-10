@@ -1,10 +1,11 @@
 import { type Locale, formatDistance } from "date-fns";
-import { de, enUS, es, fr, hu, ja, nl, pt, ptBR, ro, ru, sv, tr, zhCN, zhTW } from "date-fns/locale";
+import { arEG, de, enUS, es, fr, hu, ja, nl, pt, ptBR, ro, ru, sv, tr, zhCN, zhTW } from "date-fns/locale";
 import { TUserLocale } from "@formbricks/types/user";
 import { formatDateForDisplay } from "./utils/datetime";
 
 const DEFAULT_LOCALE: TUserLocale = "en-US";
 const TIME_SINCE_LOCALES: Record<TUserLocale, Locale> = {
+  "ar-EG": arEG,
   "de-DE": de,
   "en-US": enUS,
   "es-ES": es,
